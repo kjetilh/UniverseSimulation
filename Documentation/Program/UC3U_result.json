@@ -1,0 +1,121 @@
+{
+  "analysis": {
+    "choices": 207,
+    "difference": -0.009386679117369467,
+    "interval": [
+      -0.016697279911180772,
+      -0.002389667672273345
+    ],
+    "rates": {
+      "new": 0.2701207040259981,
+      "old": 0.2607340249086286
+    },
+    "sign_p": 0.9970376938581467,
+    "signs": [
+      7,
+      4,
+      20
+    ],
+    "verdict": "advantage_not_demonstrated",
+    "worlds": 31
+  },
+  "evidence_sha256": {
+    "UC3U_choices.jsonl": "6d858c92ba9ac6aa37fedf193f11b7ee319d44a876c2de03ea9895bf294fbb76",
+    "UC3U_followups.csv.gz": "5b363ea5aa466eb52c90ad1f2a993a3b7c5f44b556fc74991f2465c88f93b620",
+    "UC3U_observations.csv": "648e519bb9b2326867d7071955f0e91bab028b42d9fa8a49e41b1af54c518c3b",
+    "UC3U_worlds.csv": "8db1efec0dd671011d0c037b269c1f8ba570d30500304738093380aa2697f95d"
+  },
+  "metrics": {
+    "natural/new": {
+      "fates": {
+        "collapse": 5164,
+        "core": 3419,
+        "outside": 2824,
+        "split": 1841
+      },
+      "hits": 3419,
+      "stops": {
+        "isolated": 1716,
+        "window": 11532
+      },
+      "total": 13248
+    },
+    "natural/old": {
+      "fates": {
+        "collapse": 5316,
+        "core": 3312,
+        "outside": 2787,
+        "split": 1833
+      },
+      "hits": 3312,
+      "stops": {
+        "isolated": 1729,
+        "window": 11519
+      },
+      "total": 13248
+    },
+    "null/new": {
+      "fates": {
+        "collapse": 13248
+      },
+      "hits": 0,
+      "stops": {
+        "window": 13248
+      },
+      "total": 13248
+    },
+    "null/old": {
+      "fates": {
+        "collapse": 13248
+      },
+      "hits": 0,
+      "stops": {
+        "window": 13248
+      },
+      "total": 13248
+    },
+    "positive/new": {
+      "fates": {
+        "core": 13248
+      },
+      "hits": 13248,
+      "stops": {
+        "window": 13248
+      },
+      "total": 13248
+    },
+    "positive/old": {
+      "fates": {
+        "core": 13248
+      },
+      "hits": 13248,
+      "stops": {
+        "window": 13248
+      },
+      "total": 13248
+    }
+  },
+  "source_sha256": {
+    "Documentation/Program/UC3I_result.json": "cffb6c5ea17dfd1e39cec3d4c3cfce694128adc79ced000cbe6c3d72937f5c15",
+    "Documentation/Program/UC3U_protocol.md": "7f19527d9d9c163becaf9efa45849ff52dcc824cb17cc40968b9908d249f46db",
+    "Tools/run_uc3u.py": "299c3409721267ba8188335f830898d1205dd678ee54c0c53fd63e4b2dfd5340"
+  },
+  "usage": {
+    "preserved": {
+      "either": 87,
+      "eligible": 94,
+      "first": 39,
+      "inherited": 430,
+      "same": 2,
+      "second": 54
+    },
+    "rewired": {
+      "either": 94,
+      "eligible": 113,
+      "first": 52,
+      "inherited": 446,
+      "same": 2,
+      "second": 47
+    }
+  }
+}

@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC3U — direkte bruk av arvede forbindelser (2026-12-12)
+
+Av 876 UC3I-forløp med kantarv brukte 181 en arvet kant til knoppskyting etter minst ett tap. Fire brukte samme gamle kant etter begge tap. I 207 parvise valgsituasjoner fra 31 tidligere studerte verdener var den nye noden i kjernen etter 16 lokale endringer i 26,07 % med arvet og 27,01 % med nyere anker, med lik vekt per verden. Forskjellen var −0,94 prosentpoeng (95 % intervall −1,67 til −0,24). Ingen påvist fordel av arvet anker. Etteranalysen peker mot hyppigere kollaps ved arvet anker. Retningen krever nye verdener. [Rapport](Documentation/Program/UC3U_report.md) · [Protokoll](Documentation/Program/UC3U_protocol.md).
+
 ## UC3I — samme gamle forbindelser gjennom to tap
 
 I 32 av 512 nye verdener hadde begge armene samme gamle kanter å følge og like umiddelbare vekstmuligheter. Minst én uavbrutt forbindelse fra den tidligere toppen var i kjernen ved tre påfølgende vekstepisoder med to tap mellom i 430/1024 fortsettelser med bevart rest og 446/1024 med lovlig omkoblet rest. Verdensvis forskjell var −1,56 prosentpoeng (95 % intervall −5,47 til +2,64). Kantarv forekom i begge armer i alle 32 verdener. Ingen påvist fordel av å bevare restens organisering. Kantens betydning for selve veksttrekket står åpen. [Rapport](Documentation/Program/UC3I_report.md) · [Protokoll](Documentation/Program/UC3I_protocol.md).

@@ -26,6 +26,21 @@ ROOT = Path(__file__).resolve().parents[1]
 DATASET_SPECS: list[dict[str, str]] = [
     *[
         {"source": "Documentation/Program/" + name,
+         "category": "uc3u_anchor_choice", "title": title,
+         "description": "UC3U paired test of anchor choice and newborn core membership after loss."}
+        for name, title in (
+            ("UC3U_report.md", "UC3U findings on reuse of inherited core edges"),
+            ("UC3U_protocol.md", "UC3U preregistered comparison and decisions"),
+            ("UC3U_diagnostics.json", "UC3U exploratory checks after analysis"),
+            ("UC3U_result.json", "UC3U aggregate outcomes and gate results"),
+            ("UC3U_observations.csv", "UC3U archived bud observations"),
+            ("UC3U_worlds.csv", "UC3U observations by world"),
+            ("UC3U_choices.jsonl", "UC3U paired anchor choices and starting states"),
+            ("UC3U_followups.csv.gz", "UC3U follow-up outcomes (compressed CSV)"),
+        )
+    ],
+    *[
+        {"source": "Documentation/Program/" + name,
          "category": "uc3i_edge_inheritance", "title": title,
          "description": "UC3I paired test of uninterrupted edge inheritance across repeated core growth and loss."}
         for name, title in (
@@ -2876,9 +2891,13 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC3I follows individual edges through two losses and three episodes of core growth in the same lineage.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC3U compares growth on an inherited edge with growth on a newer edge from the same node.</p>
   </header>
   <main>
+    <section>
+      <h2>UC3U — does the choice of edge affect new growth?</h2>
+      <p><a href="data/uc3u_anchor_choice/UC3U_report.md">Results and limitations</a> · <a href="data/uc3u_anchor_choice/UC3U_protocol.md">Preregistered protocol</a> · <a href="data/uc3u_anchor_choice/UC3U_result.json">Measured outcomes</a>.</p>
+    </section>
     <section>
       <h2>UC3I — which edges survive repeated core loss?</h2>
       <p><a href="data/uc3i_edge_inheritance/UC3I_report.md">Findings on inherited edges</a> · <a href="data/uc3i_edge_inheritance/UC3I_protocol.md">Preregistered protocol</a> · <a href="data/uc3i_edge_inheritance/UC3I_result.json">Measured outcomes</a>.</p>
