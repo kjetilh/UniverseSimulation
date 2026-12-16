@@ -87,6 +87,7 @@ def simulate(start, record, y, rep, mode, keep=None):
     rng = random.Random(seed)
     on = s.units[actor] == w
     instructions = null_steps(on,w,u,y)
+    initially_exposed = on and len(s.adjacency[w]) == 2 and s.units.count(w) == 1
     initial = q(s,w)
     previous = initial
     result = dict(seed=seed, initial_q=initial, third=0 if len(s.adjacency[w])==3 else -1,
@@ -134,7 +135,7 @@ def simulate(start, record, y, rep, mode, keep=None):
                 result["third"] = t
             if result["departure"]<0 and e.source==w:
                 result["departure"] = t
-            if not result["first_relief"] and on and initial == 1:
+            if not result["first_relief"] and initially_exposed:
                 neighbors = s.adjacency[w]
                 if len(neighbors)!=2 or s.units.count(w)!=1 or max(neighbors) not in s.adjacency[min(neighbors)]:
                     result["first_relief"] = ("departure_"+e.kind if e.source==w else "external_"+e.kind)
