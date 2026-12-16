@@ -86,7 +86,7 @@ def null_case(start,c,y,rep):
     projected=dict(c,actor=actor)
     row=simulate(local,projected,None,rep,"null")
     assert row["ticks"]==row["collapse"]==1
-    row.update(initial_q=len(s.adjacency[c["w"]])-1,third=0 if first.carried==c["w"] else -1,
+    row.update(initial_q=len(start.adjacency[c["w"]])-1,third=0 if first.carried==c["w"] else -1,
                flip=1 if first.carried==c["w"] else -1,collapse=2,attempts=2,ticks=2)
     last=law.apply_event(local,actor,"collapse",c["u"])
     row["trace_sha256"]=sha("".join(compact(astuple(e))+"\n" for e in (first,last)).encode())
