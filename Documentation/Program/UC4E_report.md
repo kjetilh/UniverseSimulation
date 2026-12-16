@@ -1,8 +1,18 @@
 # UC4E — hvordan unnslipper en ny node sin egen nedbrytning?
 
-I 95 nye bekreftelsesverdener økte andelen nyfødte noder i aktiv 2-kjerne etter 16 lokale endringer fra 22,1 % til 74,7 % da noden fikk en tredje nabo med én endringsenhet på seg. Forskjellen var 52,6 prosentpoeng (95 % intervall 48,8–56,6). Når enheten allerede hadde flyttet, var forskjellen 2,0 prosentpoeng. Ved senere fødsler i 79 større verdener løftet en annen enhets knopp andelen fra 31,6 % til 68,0 %. I en separat prøve med identiske grafer og tre naboer kollapset 3,8 % med én enhet og 28,2 % med to innen 16 endringer. Virkningene gjelder styrte, lovlige inngrep i UC3. Varig selvopprettholdelse og kumulativ vekst står åpne.
+I 95 nye bekreftelsesverdener økte andelen nyfødte noder i aktiv 2-kjerne etter 16 lokale endringer fra 22,1 % til 74,7 % da noden fikk en tredje nabo med én endringsenhet på seg. Forskjellen var 52,6 prosentpoeng (95 % intervall 48,8–56,6). Når enheten allerede hadde flyttet, var forskjellen 2,0 prosentpoeng. I en separat prøve med identiske grafer og tre naboer kollapset 3,8 % med én enhet og 28,2 % med to innen 16 endringer.
+
+I UC4E er q antall naboer minus antall enheter på noden. Ved partall er egen kollaps umulig inntil noden er anker for en knopp eller den naboen som ikke mottar enheten ved en annens kollaps. Bare disse to rollene kan skifte pariteten. Egen kollaps krever to sammenkoblede naboer og én enhet på noden. Virkningene gjelder styrte, lovlige inngrep i UC3. Varig selvopprettholdelse og kumulativ vekst står åpne.
 
 [Illustrert rapport med hendelsesforløp](UC4E_illustrated.html) · [Åtte sider som PDF](UC4E_illustrated.pdf)
+
+## UC4E ved senere fødsler etter 16 og 48 lokale endringer
+
+I 79 større verdener fikk en annen enhet lage én knopp. Vi sammenlignet den samme nyfødte noden W med knoppen festet til U–V eller til U–W. Hver gruppe har 632 forløp. Egen kollaps fjerner W. Aktiv kjerne krever W i 2-kjernen og en mulig endring i komponenten. Enheten som kan gjøre trekket kan stå et annet sted enn W.
+
+- Innen 16 endringer kollapset W i 264/632 mot 35/632 forløp. Ved 16 var W i aktiv kjerne i 200/632 (31,6 %) mot 430/632 (68,0 %).
+- Ved 48 endringer var W i aktiv kjerne i 84/632 (13,3 %) mot 245/632 (38,8 %).
+- Ved 48 endringer var W i aktiv kjerne og også brukt i 66/632 (10,4 %) mot 155/632 (24,5 %). Bruk betyr at W var kilde, mål eller anker for knopp minst én gang ved tikk 25–48. Begge utfall ved 48 er beskrivende.
 
 ## Spørsmål og observatør
 
