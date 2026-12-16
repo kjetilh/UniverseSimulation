@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4P — lokal vekst i neste generasjon (2026-12-16)
+
+UC4P fulgte alle delene av en opprinnelig grafkomponent i 48 endringer. I 254 parverdener økte en lovlig flytting av festepunktet fra V til W andelen forløp med minst ett direkte treff fra 112/4064 (2,76 %) til 191/4064 (4,70 %). Barnet må fødes med W som kilde eller anker i tikk 1–24, brukes i 25–48 og ha partalls-q i aktiv kjerne ved 48. For hele grafdelen var det 1130 mot 1145 ulike nye noder med treff i like mange forløp per gruppe. Ingen sikker samlet økning. Ved identisk graf ga to mot én enhet på W 187 mot 191 forløp med direkte treff, uten sikker forskjell. Bare én av fire tester fikk støtte. Det er fortsatt åpent om beskyttelse og aktivitet videreføres over flere ledd. Neste valg er å teste gjenbruk av en gjenværende forbindelse med like lang oppfølging fra fødsel. [Illustrasjon](Documentation/Program/UC4P_illustrated.html) · [Fagrapport og data](Documentation/Program/UC4P_report.md).
+
 ## UC4E — fødsel, kollaps og plassering av endringsenheter (2026-12-16)
 
 I 95 bekreftelsesverdener økte tredje nabo andelen i aktiv kjerne ved 16 lokale endringer fra 22,1 % til 74,7 % med én enhet på W. Med enheten flyttet var forskjellen 2,0 prosentpoeng. Ved senere fødsler løftet en annen enhets knopp andelen i aktiv kjerne fra 31,6 % til 68,0 % ved 16 endringer og fra 13,3 % til 38,8 % ved 48. Andelen i aktiv kjerne ved 48 med bruk av W i tikk 25–48 var 10,4 % mot 24,5 %. I en egen prøve med tre naboer og identisk graf ga to enheter på W 28,2 % kollaps innen 16 endringer mot 3,8 % med én. Partall for q (grad minus antall enheter på W) sperrer egen kollaps frem til W er anker for en knopp eller naboen som ikke mottar enheten ved en annens kollaps. Egen kollaps krever to sammenkoblede naboer og én enhet på W. Neste spørsmål er om beskyttelsen føres videre før aktiviteten stilner. [Illustrert rapport](Documentation/Program/UC4E_illustrated.html) · [Fagrapport og data](Documentation/Program/UC4E_report.md).

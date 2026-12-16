@@ -1,0 +1,116 @@
+{
+  "controls_separated": true,
+  "evidence": {
+    "UC4P_births.jsonl": "87bbd537f59765514dc6d855ad91a78ad3c7f52e15707b7fd51a755c8a8a2713",
+    "UC4P_paths.csv.gz": "0328ced42173735b99c706ff53cadf4adda224c4decf55c821b0231adeedc52e",
+    "UC4P_worlds.csv": "0dcae00f7fd416580827dd60c1dcd2abbc59101079fa8eb17a997e9179c3cf3c"
+  },
+  "searched": 256,
+  "sources": {
+    "Documentation/Program/UC4P_protocol.md": "e4e4acc1712eda9e20f37c35e00d62b5663034921e627de2ddc4ed972c69c4ea",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/observe_uc3_remnants.py": "c4d4b784fbd41be33550db122479f0fc6f0b287d3984ad41ee55c9e979a8e129",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4p.py": "8ca4617c7fed1a58ec3ea127aa884dfe8d652b810484a5ba56ad9e9d2e9a6630",
+    "Tools/uc3g_followup.py": "180c20a7cca9a6d0fbc508af75e069080d0a8fcc134e9e41be5823373c425c3c",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "77090b0517ebc7deec9124d8ed9366a98b0d35ae1ffebbd6e5062239e78255b0",
+    "Tools/uc4e_later.py": "1d11bc37b9b0d90c96e4ea8f34de98fb19be76824dabaca55464f05a9a24d65f",
+    "Tools/units_of_change_conformance.py": "65b2a4eda73fdbfd2c22bd2c4387f19cfa4314df1bdf1824a7fa6e81e617bc3e",
+    "Tools/verify_uc3g.py": "e7808dd1eaea4521ccad9149dcbcf9b2c73e47a75f586817b86d89bf0cbd3a79"
+  },
+  "stages": {
+    "natural": {
+      "double": 4064,
+      "free": 4096,
+      "help": 4064,
+      "other": 4064
+    },
+    "null": {
+      "double": 4064,
+      "free": 4096,
+      "help": 4064,
+      "other": 4064
+    },
+    "positive": {
+      "double": 4064,
+      "free": 4096,
+      "help": 4064,
+      "other": 4064
+    }
+  },
+  "tests": {
+    "all": {
+      "control": "other",
+      "difference": 0.0036909448818897637,
+      "interval": [
+        -0.015501968503937008,
+        0.022637795275590553
+      ],
+      "metric": "all_count",
+      "p": 0.39105010192245904,
+      "signs": [
+        107,
+        45,
+        102
+      ],
+      "verdict": "not_demonstrated",
+      "worlds": 254
+    },
+    "direct": {
+      "control": "other",
+      "difference": 0.019438976377952756,
+      "interval": [
+        0.011811023622047244,
+        0.027066929133858268
+      ],
+      "metric": "w_hit",
+      "p": 1.2361325514897734e-06,
+      "signs": [
+        95,
+        119,
+        40
+      ],
+      "verdict": "supported",
+      "worlds": 254
+    },
+    "placement": {
+      "control": "double",
+      "difference": 0.000984251968503937,
+      "interval": [
+        -0.006889763779527559,
+        0.008858267716535433
+      ],
+      "metric": "w_hit",
+      "p": 0.5979898177431134,
+      "signs": [
+        72,
+        108,
+        74
+      ],
+      "verdict": "not_demonstrated",
+      "worlds": 254
+    },
+    "union": {
+      "control": "other",
+      "difference": 0.01328740157480315,
+      "interval": [
+        0.002952755905511811,
+        0.02386811023622047
+      ],
+      "metric": "union_count",
+      "p": 0.05393886019193818,
+      "signs": [
+        88,
+        99,
+        67
+      ],
+      "verdict": "not_demonstrated",
+      "worlds": 254
+    }
+  }
+}

@@ -25,6 +25,25 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4P_" + name,
+         "category": "uc4p_propagation", "title": "UC4P " + title,
+         "description": "UC4P tracks protected, active and reused offspring after a local intervention."}
+        for name, title in (
+            ("report.md", "Findings, limitations and data"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and contrasts"),
+            ("births.jsonl", "World seeds and initial states"),
+            ("paths.csv.gz", "Reference and natural trajectories"),
+            ("worlds.csv", "World-level counts by arm"),
+            ("results.json", "Prespecified tests, calibration and hashes"),
+            ("audit.json", "Independent replay checks"),
+            ("summary.json", "Recomputed contrasts and descriptive subgroups"),
+            ("timing.json", "Exploratory ordering of protection and later use"),
+            ("chain.json", "Third-node timing and illustrated spontaneous trajectory"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4E_" + name,
          "category": "uc4e_local_escape", "title": "UC4E " + title,
          "description": "UC4E examines how degree and unit placement affect collapse in UC3."}
@@ -2918,9 +2937,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4E examines how a newborn node can escape collapse.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4P asks if local protection extends to new nodes in the next generation.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4P — does protection reach the next generation?</h2>
+      <p>We followed new nodes through two observation windows. Three paired setups distinguish the effect at a single node from changes across the entire initial component.</p>
+      <p><a href="data/uc4p_propagation/UC4P_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4p_propagation/UC4P_illustrated.pdf">PDF</a> · <a href="data/uc4p_propagation/UC4P_report.md">Results and data</a> · <a href="data/uc4p_propagation/UC4P_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4E — how a newborn node escapes collapse</h2>
       <p>The same extra connection had very different effects depending on where the moving unit stood. The illustrated report follows one pair of trajectories through the actual local edits.</p>

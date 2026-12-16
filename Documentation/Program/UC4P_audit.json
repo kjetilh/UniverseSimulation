@@ -1,0 +1,39 @@
+{
+  "attempts": 3122723,
+  "attempts_by_mode": {
+    "natural": 1559075,
+    "null": 781824,
+    "positive": 781824
+  },
+  "by_mode": {
+    "natural": 16288,
+    "null": 16288,
+    "positive": 16288
+  },
+  "paths": 48864,
+  "prefix_attempts": 31465,
+  "prefixes": 256,
+  "replays_by_mode": {
+    "natural": 16288,
+    "null": 1018,
+    "positive": 1018
+  },
+  "sha256": {
+    "UC4P_births.jsonl": "87bbd537f59765514dc6d855ad91a78ad3c7f52e15707b7fd51a755c8a8a2713",
+    "UC4P_paths.csv.gz": "0328ced42173735b99c706ff53cadf4adda224c4decf55c821b0231adeedc52e",
+    "UC4P_worlds.csv": "0dcae00f7fd416580827dd60c1dcd2abbc59101079fa8eb17a997e9179c3cf3c"
+  },
+  "starts": {
+    "double": 254,
+    "free": 256,
+    "help": 254,
+    "other": 254
+  },
+  "verified": true,
+  "w_hits": {
+    "natural": 576,
+    "null": 0,
+    "positive": 16288
+  },
+  "world_rows": 1018
+}
