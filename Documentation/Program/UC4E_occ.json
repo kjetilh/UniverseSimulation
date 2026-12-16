@@ -1,0 +1,83 @@
+{
+  "by_size": [
+    39,
+    40
+  ],
+  "censored": 0,
+  "delta": 0.24367088607594936,
+  "interval": [
+    0.20411392405063292,
+    0.28164556962025317
+  ],
+  "metrics": {
+    "double/collapse": {
+      "collapse16": 632,
+      "total": 632
+    },
+    "double/natural": {
+      "collapse16": 178,
+      "collapse_before_flip16": 177,
+      "state16": {
+        "collapsed": 178,
+        "core": 293,
+        "inactive": 43,
+        "outside": 118
+      },
+      "state48": {
+        "collapsed": 231,
+        "core": 126,
+        "inactive": 159,
+        "outside": 116
+      },
+      "total": 632,
+      "used16": 201,
+      "used48": 99
+    },
+    "double/no_collapse": {
+      "collapse16": 0,
+      "total": 632
+    },
+    "single/collapse": {
+      "collapse16": 632,
+      "total": 632
+    },
+    "single/natural": {
+      "collapse16": 24,
+      "collapse_before_flip16": 0,
+      "state16": {
+        "collapsed": 24,
+        "core": 405,
+        "inactive": 99,
+        "outside": 104
+      },
+      "state48": {
+        "collapsed": 46,
+        "core": 205,
+        "inactive": 265,
+        "outside": 116
+      },
+      "total": 632,
+      "used16": 222,
+      "used48": 150
+    },
+    "single/no_collapse": {
+      "collapse16": 0,
+      "total": 632
+    }
+  },
+  "p": 9.0801931945661e-19,
+  "passes_six": true,
+  "signs": [
+    65,
+    13,
+    1
+  ],
+  "sources": {
+    "Documentation/Program/UC4E_occupancy.md": "904cdafdfb6d07b79aaaada2237685ad8a7c93b0f5ce5fdb3d3adbcc79c39a96",
+    "Tools/uc4e.py": "77090b0517ebc7deec9124d8ed9366a98b0d35ae1ffebbd6e5062239e78255b0",
+    "Tools/uc4e_later.py": "1d11bc37b9b0d90c96e4ea8f34de98fb19be76824dabaca55464f05a9a24d65f",
+    "Tools/uc4e_occupancy.py": "402802607fe25d2371c60f720949ccd3fd9d73d9639a93d8b57eab72940ee9fc"
+  },
+  "verdict": "supported",
+  "worlds": 79
+}

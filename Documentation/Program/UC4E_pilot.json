@@ -1,0 +1,365 @@
+{
+  "censored": 0,
+  "controls": {
+    "bare_off/null": {
+      "states16": {
+        "collapsed": 256
+      },
+      "states48": {
+        "collapsed": 256
+      },
+      "total": 256,
+      "used16": 0,
+      "used48": 0
+    },
+    "bare_off/positive": {
+      "states16": {
+        "core": 256
+      },
+      "states48": {
+        "core": 256
+      },
+      "total": 256,
+      "used16": 256,
+      "used48": 256
+    },
+    "bare_on/null": {
+      "states16": {
+        "collapsed": 256
+      },
+      "states48": {
+        "collapsed": 256
+      },
+      "total": 256,
+      "used16": 0,
+      "used48": 0
+    },
+    "bare_on/positive": {
+      "states16": {
+        "core": 256
+      },
+      "states48": {
+        "core": 256
+      },
+      "total": 256,
+      "used16": 256,
+      "used48": 256
+    },
+    "three_off/null": {
+      "states16": {
+        "collapsed": 256
+      },
+      "states48": {
+        "collapsed": 256
+      },
+      "total": 256,
+      "used16": 0,
+      "used48": 0
+    },
+    "three_off/positive": {
+      "states16": {
+        "core": 256
+      },
+      "states48": {
+        "core": 256
+      },
+      "total": 256,
+      "used16": 256,
+      "used48": 256
+    },
+    "three_on/null": {
+      "states16": {
+        "collapsed": 256
+      },
+      "states48": {
+        "collapsed": 256
+      },
+      "total": 256,
+      "used16": 0,
+      "used48": 0
+    },
+    "three_on/positive": {
+      "states16": {
+        "core": 256
+      },
+      "states48": {
+        "core": 256
+      },
+      "total": 256,
+      "used16": 256,
+      "used48": 256
+    },
+    "two_off/null": {
+      "states16": {
+        "collapsed": 256
+      },
+      "states48": {
+        "collapsed": 256
+      },
+      "total": 256,
+      "used16": 0,
+      "used48": 0
+    },
+    "two_off/positive": {
+      "states16": {
+        "core": 256
+      },
+      "states48": {
+        "core": 256
+      },
+      "total": 256,
+      "used16": 256,
+      "used48": 256
+    },
+    "two_on/null": {
+      "states16": {
+        "collapsed": 256
+      },
+      "states48": {
+        "collapsed": 256
+      },
+      "total": 256,
+      "used16": 0,
+      "used48": 0
+    },
+    "two_on/positive": {
+      "states16": {
+        "core": 256
+      },
+      "states48": {
+        "core": 256
+      },
+      "total": 256,
+      "used16": 256,
+      "used48": 256
+    }
+  },
+  "outcomes": {
+    "bare_off": {
+      "departure16": 149,
+      "flip16": 98,
+      "states16": {
+        "collapsed": 9,
+        "core": 107,
+        "inactive": 74,
+        "outside": 66
+      },
+      "states48": {
+        "collapsed": 17,
+        "core": 36,
+        "inactive": 161,
+        "outside": 42
+      },
+      "third16": 130,
+      "total": 256,
+      "used16": 55,
+      "used48": 27
+    },
+    "bare_on": {
+      "departure16": 135,
+      "flip16": 35,
+      "relief16": {
+        "collapse_first": 113,
+        "departure_bud": 56,
+        "departure_cut": 41,
+        "external_bud": 5,
+        "external_collapse": 6,
+        "external_cut": 6,
+        "external_slide": 25,
+        "other": 4
+      },
+      "states16": {
+        "collapsed": 130,
+        "core": 44,
+        "inactive": 34,
+        "outside": 48
+      },
+      "states48": {
+        "collapsed": 138,
+        "core": 15,
+        "inactive": 84,
+        "outside": 19
+      },
+      "third16": 80,
+      "total": 256,
+      "used16": 22,
+      "used48": 11
+    },
+    "three_off": {
+      "departure16": 131,
+      "flip16": 82,
+      "states16": {
+        "collapsed": 10,
+        "core": 172,
+        "inactive": 34,
+        "outside": 40
+      },
+      "states48": {
+        "collapsed": 22,
+        "core": 83,
+        "inactive": 117,
+        "outside": 34
+      },
+      "third16": 256,
+      "total": 256,
+      "used16": 85,
+      "used48": 58
+    },
+    "three_on": {
+      "departure16": 254,
+      "flip16": 81,
+      "states16": {
+        "collapsed": 3,
+        "core": 179,
+        "inactive": 36,
+        "outside": 38
+      },
+      "states48": {
+        "collapsed": 15,
+        "core": 80,
+        "inactive": 135,
+        "outside": 26
+      },
+      "third16": 256,
+      "total": 256,
+      "used16": 81,
+      "used48": 53
+    },
+    "two_off": {
+      "departure16": 176,
+      "flip16": 62,
+      "states16": {
+        "collapsed": 4,
+        "core": 162,
+        "inactive": 43,
+        "outside": 47
+      },
+      "states48": {
+        "collapsed": 16,
+        "core": 72,
+        "inactive": 131,
+        "outside": 37
+      },
+      "third16": 167,
+      "total": 256,
+      "used16": 85,
+      "used48": 51
+    },
+    "two_on": {
+      "departure16": 139,
+      "flip16": 38,
+      "relief16": {
+        "collapse_first": 113,
+        "departure_bud": 56,
+        "departure_cut": 39,
+        "external_bud": 5,
+        "external_cut": 14,
+        "external_slide": 25,
+        "other": 4
+      },
+      "states16": {
+        "collapsed": 130,
+        "core": 52,
+        "inactive": 27,
+        "outside": 47
+      },
+      "states48": {
+        "collapsed": 136,
+        "core": 30,
+        "inactive": 72,
+        "outside": 18
+      },
+      "third16": 87,
+      "total": 256,
+      "used16": 32,
+      "used48": 22
+    }
+  },
+  "sources": {
+    "Documentation/Program/UC4E_protocol.md": "27ded7e2a1ee6e29ff77c62311b0855fb5205bba65e4a0ebfdfcbd1ce7c0eb76",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4e.py": "2097cd3332e7c2ff02f2fa3374165b4eb047d9e7c92d71d2e10dea563e6e0f4a",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "9802dcecec3e99865b8a4115b9d4199cb35da94a227bbed313dde7ee29b62f6e"
+  },
+  "tests": {
+    "bare_move": {
+      "by_size": [
+        0.203125,
+        0.2890625
+      ],
+      "delta": 0.24609375,
+      "interval": [
+        0.171875,
+        0.3203125
+      ],
+      "p": 5.245208740234375e-06,
+      "signs": [
+        24,
+        6,
+        2
+      ],
+      "verdict": "exploratory"
+    },
+    "extra": {
+      "by_size": [
+        0.4765625,
+        0.515625
+      ],
+      "delta": 0.49609375,
+      "interval": [
+        0.421875,
+        0.5703125
+      ],
+      "p": 9.313225746154785e-10,
+      "signs": [
+        30,
+        2,
+        0
+      ],
+      "verdict": "exploratory"
+    },
+    "interaction": {
+      "by_size": [
+        0.484375,
+        0.4296875
+      ],
+      "delta": 0.45703125,
+      "interval": [
+        0.34765625,
+        0.5625
+      ],
+      "p": 2.3245811462402344e-06,
+      "signs": [
+        28,
+        1,
+        3
+      ],
+      "verdict": "exploratory"
+    },
+    "move": {
+      "by_size": [
+        0.4921875,
+        0.3671875
+      ],
+      "delta": 0.4296875,
+      "interval": [
+        0.3671875,
+        0.4921875
+      ],
+      "p": 7.683411240577698e-09,
+      "signs": [
+        31,
+        0,
+        1
+      ],
+      "verdict": "exploratory"
+    }
+  },
+  "worlds": 32
+}

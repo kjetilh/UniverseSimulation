@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4E — fødsel, kollaps og plassering av endringsenheter (2026-12-16)
+
+I 95 bekreftelsesverdener økte tredje nabo andelen i aktiv kjerne ved 16 lokale endringer fra 22,1 % til 74,7 % med én enhet på W. Med enheten flyttet var forskjellen 2,0 prosentpoeng. Ved senere fødsler løftet en annen enhets knopp andelen fra 31,6 % til 68,0 %. Ved tre naboer og identisk graf ga to enheter på W 28,2 % kollaps mot 3,8 % med én. Partall for grad minus antall enheter sperrer egen kollaps frem til noden er passiv nabo ved knopp eller kollaps. Kjerne og aktivitet kan likevel gå tapt. Neste spørsmål er om beskyttelsen føres videre før aktiviteten stilner. [Illustrert rapport](Documentation/Program/UC4E_illustrated.html) · [Fagrapport og data](Documentation/Program/UC4E_report.md).
+
 ## UC3U — direkte bruk av arvede forbindelser (2026-12-12)
 
 Av 876 UC3I-forløp med kantarv brukte 181 en arvet kant til knoppskyting etter minst ett tap. Fire brukte samme gamle kant etter begge tap. I 207 parvise valgsituasjoner fra 31 tidligere studerte verdener var den nye noden i kjernen etter 16 lokale endringer i 26,07 % med arvet og 27,01 % med nyere anker, med lik vekt per verden. Forskjellen var −0,94 prosentpoeng (95 % intervall −1,67 til −0,24). Ingen påvist fordel av arvet anker. Etteranalysen peker mot hyppigere kollaps ved arvet anker. Retningen krever nye verdener. [Rapport](Documentation/Program/UC3U_report.md) · [Protokoll](Documentation/Program/UC3U_protocol.md).

@@ -25,6 +25,33 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4E_" + name,
+         "category": "uc4e_local_escape", "title": "UC4E " + title,
+         "description": "UC4E examines how degree and unit placement affect collapse in UC3."}
+        for name, title in (
+            ("report.md", "Results, limits and data"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "First birth protocol"),
+            ("extension.md", "Later birth protocol"),
+            ("occupancy.md", "Same graph protocol"),
+            ("audit.json", "World contrasts and illustrated trajectories"),
+            ("pilot.json", "Pilot results"),
+            ("confirm.json", "First birth confirmation"),
+            ("later.json", "Later birth results"),
+            ("occ.json", "Same graph results"),
+            ("births.jsonl", "First birth initial states"),
+            ("worlds.csv", "First birth world contrasts"),
+            ("paths.csv.gz", "First birth paths and reference outcomes"),
+            ("later_births.jsonl", "Later birth initial states"),
+            ("later_worlds.csv", "Later birth world contrasts"),
+            ("later_paths.csv.gz", "Later birth paths and reference outcomes"),
+            ("occ_births.jsonl", "Same graph initial states"),
+            ("occ_worlds.csv", "Same graph world contrasts"),
+            ("occ_paths.csv.gz", "Same graph paths and reference outcomes"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/" + name,
          "category": "uc3u_anchor_choice", "title": title,
          "description": "UC3U paired test of anchor choice and newborn core membership after loss."}
@@ -2891,9 +2918,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC3U compares growth on an inherited edge with growth on a newer edge from the same node.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4E examines how a newborn node can escape collapse.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4E — how a newborn node escapes collapse</h2>
+      <p>The same extra connection had very different effects depending on where the moving unit stood. The illustrated report follows one pair of trajectories through the actual local edits.</p>
+      <p><a href="data/uc4e_local_escape/UC4E_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4e_local_escape/UC4E_illustrated.pdf">PDF</a> · <a href="data/uc4e_local_escape/UC4E_report.md">Results and data</a> · <a href="data/uc4e_local_escape/UC4E_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC3U — does the choice of edge affect new growth?</h2>
       <p><a href="data/uc3u_anchor_choice/UC3U_report.md">Results and limitations</a> · <a href="data/uc3u_anchor_choice/UC3U_protocol.md">Preregistered protocol</a> · <a href="data/uc3u_anchor_choice/UC3U_result.json">Measured outcomes</a>.</p>

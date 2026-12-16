@@ -1,0 +1,170 @@
+{
+  "analysis": {
+    "by_size": [
+      39,
+      40
+    ],
+    "censored": 0,
+    "difference": 0.3639240506329114,
+    "interval": [
+      0.31962025316455694,
+      0.40664556962025317
+    ],
+    "p": 7.835054762102278e-21,
+    "signs": [
+      72,
+      6,
+      1
+    ],
+    "verdict": "supported",
+    "worlds": 79
+  },
+  "metrics": {
+    "free/natural": {
+      "external_third": {
+        "bud": 11,
+        "slide": 39
+      },
+      "states16": {
+        "collapsed": 245,
+        "core": 204,
+        "inactive": 60,
+        "outside": 131
+      },
+      "states48": {
+        "collapsed": 306,
+        "core": 81,
+        "inactive": 139,
+        "outside": 114
+      },
+      "third16": 157,
+      "total": 640,
+      "used16": 67,
+      "used48": 54
+    },
+    "free/null": {
+      "external_third": {},
+      "states16": {
+        "collapsed": 640
+      },
+      "states48": {
+        "collapsed": 640
+      },
+      "third16": 0,
+      "total": 640,
+      "used16": 0,
+      "used48": 0
+    },
+    "free/positive": {
+      "external_third": {},
+      "states16": {
+        "core": 640
+      },
+      "states48": {
+        "core": 640
+      },
+      "third16": 640,
+      "total": 640,
+      "used16": 640,
+      "used48": 640
+    },
+    "help/natural": {
+      "external_third": {},
+      "states16": {
+        "collapsed": 35,
+        "core": 430,
+        "inactive": 63,
+        "outside": 104
+      },
+      "states48": {
+        "collapsed": 62,
+        "core": 245,
+        "inactive": 213,
+        "outside": 112
+      },
+      "third16": 632,
+      "total": 632,
+      "used16": 224,
+      "used48": 155
+    },
+    "help/null": {
+      "external_third": {},
+      "states16": {
+        "collapsed": 632
+      },
+      "states48": {
+        "collapsed": 632
+      },
+      "third16": 632,
+      "total": 632,
+      "used16": 0,
+      "used48": 0
+    },
+    "help/positive": {
+      "external_third": {},
+      "states16": {
+        "core": 632
+      },
+      "states48": {
+        "core": 632
+      },
+      "third16": 632,
+      "total": 632,
+      "used16": 632,
+      "used48": 632
+    },
+    "other/natural": {
+      "external_third": {
+        "bud": 12,
+        "slide": 26
+      },
+      "states16": {
+        "collapsed": 264,
+        "core": 200,
+        "inactive": 28,
+        "outside": 140
+      },
+      "states48": {
+        "collapsed": 308,
+        "core": 84,
+        "inactive": 110,
+        "outside": 130
+      },
+      "third16": 155,
+      "total": 632,
+      "used16": 82,
+      "used48": 66
+    },
+    "other/null": {
+      "external_third": {},
+      "states16": {
+        "collapsed": 632
+      },
+      "states48": {
+        "collapsed": 632
+      },
+      "third16": 0,
+      "total": 632,
+      "used16": 0,
+      "used48": 0
+    },
+    "other/positive": {
+      "external_third": {},
+      "states16": {
+        "core": 632
+      },
+      "states48": {
+        "core": 632
+      },
+      "third16": 632,
+      "total": 632,
+      "used16": 632,
+      "used48": 632
+    }
+  },
+  "sources": {
+    "Documentation/Program/UC4E_extension.md": "9284668a66a9973b2803aa48290bf5f6bb64ef0656bfad306092d7429f5b1dd7",
+    "Tools/uc4e.py": "9802dcecec3e99865b8a4115b9d4199cb35da94a227bbed313dde7ee29b62f6e",
+    "Tools/uc4e_later.py": "f62d37dad036293288dc6caea209dc9f9d9dbeeae3cfe4003e63394add35fc2b"
+  }
+}

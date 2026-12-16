@@ -1,0 +1,371 @@
+{
+  "censored": 0,
+  "controls": {
+    "bare_off/null": {
+      "states16": {
+        "collapsed": 760
+      },
+      "states48": {
+        "collapsed": 760
+      },
+      "total": 760,
+      "used16": 0,
+      "used48": 0
+    },
+    "bare_off/positive": {
+      "states16": {
+        "core": 760
+      },
+      "states48": {
+        "core": 760
+      },
+      "total": 760,
+      "used16": 760,
+      "used48": 760
+    },
+    "bare_on/null": {
+      "states16": {
+        "collapsed": 760
+      },
+      "states48": {
+        "collapsed": 760
+      },
+      "total": 760,
+      "used16": 0,
+      "used48": 0
+    },
+    "bare_on/positive": {
+      "states16": {
+        "core": 760
+      },
+      "states48": {
+        "core": 760
+      },
+      "total": 760,
+      "used16": 760,
+      "used48": 760
+    },
+    "three_off/null": {
+      "states16": {
+        "collapsed": 760
+      },
+      "states48": {
+        "collapsed": 760
+      },
+      "total": 760,
+      "used16": 0,
+      "used48": 0
+    },
+    "three_off/positive": {
+      "states16": {
+        "core": 760
+      },
+      "states48": {
+        "core": 760
+      },
+      "total": 760,
+      "used16": 760,
+      "used48": 760
+    },
+    "three_on/null": {
+      "states16": {
+        "collapsed": 760
+      },
+      "states48": {
+        "collapsed": 760
+      },
+      "total": 760,
+      "used16": 0,
+      "used48": 0
+    },
+    "three_on/positive": {
+      "states16": {
+        "core": 760
+      },
+      "states48": {
+        "core": 760
+      },
+      "total": 760,
+      "used16": 760,
+      "used48": 760
+    },
+    "two_off/null": {
+      "states16": {
+        "collapsed": 760
+      },
+      "states48": {
+        "collapsed": 760
+      },
+      "total": 760,
+      "used16": 0,
+      "used48": 0
+    },
+    "two_off/positive": {
+      "states16": {
+        "core": 760
+      },
+      "states48": {
+        "core": 760
+      },
+      "total": 760,
+      "used16": 760,
+      "used48": 760
+    },
+    "two_on/null": {
+      "states16": {
+        "collapsed": 760
+      },
+      "states48": {
+        "collapsed": 760
+      },
+      "total": 760,
+      "used16": 0,
+      "used48": 0
+    },
+    "two_on/positive": {
+      "states16": {
+        "core": 760
+      },
+      "states48": {
+        "core": 760
+      },
+      "total": 760,
+      "used16": 760,
+      "used48": 760
+    }
+  },
+  "evidence": {
+    "UC4E_births.jsonl": "fee614a48b2ef61444bbfb80820f51aed907eb691befbd5189c7b4ba0417866c",
+    "UC4E_paths.csv.gz": "dd97818bf1d4ee61974c7ea3d86baa691b634a7c6c780470fe95f5ae52d9b295",
+    "UC4E_pilot.json": "4374f3c6127d4c0867402ac9a06d701898b90b04f653744cce737ec74ad6286d",
+    "UC4E_worlds.csv": "31d5a4af769ec932b67b10892fec05ecd3553de53f4cda5126dbbe5886550385"
+  },
+  "outcomes": {
+    "bare_off": {
+      "departure16": 387,
+      "flip16": 238,
+      "states16": {
+        "collapsed": 19,
+        "core": 362,
+        "inactive": 182,
+        "outside": 197
+      },
+      "states48": {
+        "collapsed": 38,
+        "core": 139,
+        "inactive": 479,
+        "outside": 104
+      },
+      "third16": 339,
+      "total": 760,
+      "used16": 164,
+      "used48": 90
+    },
+    "bare_on": {
+      "departure16": 409,
+      "flip16": 102,
+      "relief16": {
+        "collapse_first": 321,
+        "departure_bud": 165,
+        "departure_cut": 150,
+        "external_bud": 14,
+        "external_collapse": 14,
+        "external_cut": 12,
+        "external_slide": 63,
+        "other": 21
+      },
+      "states16": {
+        "collapsed": 366,
+        "core": 154,
+        "inactive": 87,
+        "outside": 153
+      },
+      "states48": {
+        "collapsed": 383,
+        "core": 58,
+        "inactive": 232,
+        "outside": 87
+      },
+      "third16": 223,
+      "total": 760,
+      "used16": 90,
+      "used48": 41
+    },
+    "three_off": {
+      "departure16": 326,
+      "flip16": 206,
+      "states16": {
+        "collapsed": 37,
+        "core": 563,
+        "inactive": 67,
+        "outside": 93
+      },
+      "states48": {
+        "collapsed": 77,
+        "core": 241,
+        "inactive": 332,
+        "outside": 110
+      },
+      "third16": 760,
+      "total": 760,
+      "used16": 265,
+      "used48": 166
+    },
+    "three_on": {
+      "departure16": 754,
+      "flip16": 165,
+      "states16": {
+        "collapsed": 16,
+        "core": 568,
+        "inactive": 85,
+        "outside": 91
+      },
+      "states48": {
+        "collapsed": 35,
+        "core": 264,
+        "inactive": 356,
+        "outside": 105
+      },
+      "third16": 760,
+      "total": 760,
+      "used16": 305,
+      "used48": 175
+    },
+    "two_off": {
+      "departure16": 418,
+      "flip16": 143,
+      "states16": {
+        "collapsed": 16,
+        "core": 548,
+        "inactive": 98,
+        "outside": 98
+      },
+      "states48": {
+        "collapsed": 38,
+        "core": 256,
+        "inactive": 354,
+        "outside": 112
+      },
+      "third16": 436,
+      "total": 760,
+      "used16": 253,
+      "used48": 159
+    },
+    "two_on": {
+      "departure16": 402,
+      "flip16": 87,
+      "relief16": {
+        "collapse_first": 335,
+        "departure_bud": 161,
+        "departure_cut": 153,
+        "external_bud": 16,
+        "external_cut": 15,
+        "external_slide": 58,
+        "other": 22
+      },
+      "states16": {
+        "collapsed": 378,
+        "core": 168,
+        "inactive": 59,
+        "outside": 155
+      },
+      "states48": {
+        "collapsed": 401,
+        "core": 73,
+        "inactive": 189,
+        "outside": 97
+      },
+      "third16": 236,
+      "total": 760,
+      "used16": 98,
+      "used48": 55
+    }
+  },
+  "sources": {
+    "Documentation/Program/UC4E_protocol.md": "27ded7e2a1ee6e29ff77c62311b0855fb5205bba65e4a0ebfdfcbd1ce7c0eb76",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4e.py": "2097cd3332e7c2ff02f2fa3374165b4eb047d9e7c92d71d2e10dea563e6e0f4a",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "9802dcecec3e99865b8a4115b9d4199cb35da94a227bbed313dde7ee29b62f6e"
+  },
+  "tests": {
+    "bare_move": {
+      "by_size": [
+        0.23138297872340424,
+        0.3151041666666667
+      ],
+      "delta": 0.2736842105263158,
+      "interval": [
+        0.225,
+        0.3236842105263158
+      ],
+      "p": 1.36054667152722e-19,
+      "signs": [
+        76,
+        16,
+        3
+      ],
+      "verdict": "supported"
+    },
+    "extra": {
+      "by_size": [
+        0.4734042553191489,
+        0.578125
+      ],
+      "delta": 0.5263157894736842,
+      "interval": [
+        0.4881578947368421,
+        0.5657894736842105
+      ],
+      "p": 5.048709793414476e-29,
+      "signs": [
+        94,
+        1,
+        0
+      ],
+      "verdict": "supported"
+    },
+    "interaction": {
+      "by_size": [
+        0.4734042553191489,
+        0.5390625
+      ],
+      "delta": 0.506578947368421,
+      "interval": [
+        0.45526315789473687,
+        0.5578947368421052
+      ],
+      "p": 2.6224816202520415e-23,
+      "signs": [
+        89,
+        3,
+        3
+      ],
+      "verdict": "supported"
+    },
+    "move": {
+      "by_size": [
+        0.48404255319148937,
+        0.515625
+      ],
+      "delta": 0.5,
+      "interval": [
+        0.45657894736842103,
+        0.5421052631578948
+      ],
+      "p": 4.796274303743752e-27,
+      "signs": [
+        93,
+        1,
+        1
+      ],
+      "verdict": "supported"
+    }
+  },
+  "worlds": 95
+}

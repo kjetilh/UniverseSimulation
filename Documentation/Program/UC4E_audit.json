@@ -1,0 +1,590 @@
+{
+  "revisions": {
+    "confirm": "4a116a7a3adc4e5c21487c76814e93a9ce209bd3",
+    "later": "867f4dc84261cb12e78d42007fd031f3252f0780",
+    "occ": "8604b9865399af1950ef0ec755d08111e21f0bcf"
+  },
+  "stats": {
+    "pilot/extra": {
+      "n": 32,
+      "p": 9.313225746154785e-10,
+      "interval": [
+        0.421875,
+        0.5703125
+      ]
+    },
+    "pilot/move": {
+      "n": 32,
+      "p": 7.683411240577698e-09,
+      "interval": [
+        0.3671875,
+        0.4921875
+      ]
+    },
+    "pilot/bare_move": {
+      "n": 32,
+      "p": 5.245208740234375e-06,
+      "interval": [
+        0.171875,
+        0.3203125
+      ]
+    },
+    "pilot/interaction": {
+      "n": 32,
+      "p": 2.3245811462402344e-06,
+      "interval": [
+        0.34765625,
+        0.5625
+      ]
+    },
+    "confirm/extra": {
+      "n": 95,
+      "p": 5.048709793414476e-29,
+      "interval": [
+        0.4881578947368421,
+        0.5657894736842105
+      ]
+    },
+    "confirm/move": {
+      "n": 95,
+      "p": 4.796274303743752e-27,
+      "interval": [
+        0.45657894736842103,
+        0.5421052631578948
+      ]
+    },
+    "confirm/bare_move": {
+      "n": 95,
+      "p": 1.36054667152722e-19,
+      "interval": [
+        0.225,
+        0.3236842105263158
+      ]
+    },
+    "confirm/interaction": {
+      "n": 95,
+      "p": 2.6224816202520415e-23,
+      "interval": [
+        0.45526315789473687,
+        0.5578947368421052
+      ]
+    },
+    "later/delta": {
+      "n": 79,
+      "p": 7.835054762102278e-21,
+      "interval": [
+        0.31962025316455694,
+        0.40664556962025317
+      ]
+    },
+    "occ/delta": {
+      "n": 79,
+      "p": 9.0801931945661e-19,
+      "interval": [
+        0.20411392405063292,
+        0.28164556962025317
+      ]
+    }
+  },
+  "exploratory": {
+    "first_departure_before_double_collapse": {
+      "cut": 38,
+      "slide": 132,
+      "bud": 8
+    },
+    "illustration": {
+      "single": {
+        "world": "occ64-05",
+        "rep": 5,
+        "w": 68,
+        "u": 3,
+        "v": 49,
+        "y": 69,
+        "events": [
+          [
+            1,
+            true,
+            "bud",
+            2,
+            69,
+            71,
+            3,
+            71,
+            null,
+            "bud"
+          ],
+          [
+            2,
+            true,
+            "slide",
+            0,
+            68,
+            69,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            3,
+            true,
+            "collapse",
+            2,
+            71,
+            3,
+            69,
+            null,
+            71,
+            "collapse"
+          ],
+          [
+            4,
+            true,
+            "cut",
+            0,
+            69,
+            3,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            5,
+            true,
+            "bud",
+            2,
+            3,
+            72,
+            49,
+            72,
+            null,
+            "bud"
+          ],
+          [
+            6,
+            true,
+            "cut",
+            1,
+            34,
+            21,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            7,
+            true,
+            "bud",
+            3,
+            29,
+            73,
+            38,
+            73,
+            null,
+            "bud"
+          ],
+          [
+            8,
+            true,
+            "slide",
+            0,
+            3,
+            68,
+            72,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            9,
+            true,
+            "slide",
+            0,
+            68,
+            72,
+            3,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            10,
+            true,
+            "slide",
+            0,
+            72,
+            68,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            11,
+            true,
+            "bud",
+            1,
+            21,
+            74,
+            49,
+            74,
+            null,
+            "bud"
+          ],
+          [
+            12,
+            true,
+            "slide",
+            0,
+            68,
+            72,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            13,
+            true,
+            "slide",
+            0,
+            72,
+            68,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            14,
+            true,
+            "cut",
+            1,
+            74,
+            49,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            15,
+            true,
+            "cut",
+            3,
+            73,
+            38,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            16,
+            true,
+            "slide",
+            1,
+            49,
+            33,
+            68,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            17,
+            true,
+            "slide",
+            2,
+            72,
+            3,
+            68,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            18,
+            true,
+            "slide",
+            1,
+            33,
+            49,
+            50,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            19,
+            true,
+            "cut",
+            3,
+            38,
+            29,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            20,
+            true,
+            "slide",
+            2,
+            3,
+            72,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            21,
+            true,
+            "slide",
+            2,
+            72,
+            3,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            22,
+            true,
+            "cut",
+            2,
+            3,
+            49,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            23,
+            true,
+            "slide",
+            0,
+            68,
+            3,
+            33,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            24,
+            true,
+            "cut",
+            0,
+            3,
+            72,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            25,
+            true,
+            "slide",
+            0,
+            49,
+            22,
+            50,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            26,
+            true,
+            "slide",
+            1,
+            49,
+            22,
+            69,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            27,
+            true,
+            "slide",
+            1,
+            22,
+            52,
+            50,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            28,
+            true,
+            "cut",
+            0,
+            22,
+            69,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            29,
+            true,
+            "cut",
+            0,
+            69,
+            68,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            30,
+            true,
+            "bud",
+            0,
+            68,
+            75,
+            3,
+            75,
+            null,
+            "bud"
+          ],
+          [
+            31,
+            true,
+            "cut",
+            1,
+            52,
+            22,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            32,
+            true,
+            "slide",
+            1,
+            22,
+            15,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            33,
+            true,
+            "bud",
+            1,
+            15,
+            76,
+            49,
+            76,
+            null,
+            "bud"
+          ],
+          [
+            34,
+            true,
+            "cut",
+            1,
+            76,
+            49,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            35,
+            true,
+            "slide",
+            1,
+            49,
+            15,
+            21,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            36,
+            true,
+            "cut",
+            0,
+            75,
+            68,
+            null,
+            null,
+            null,
+            "cut"
+          ],
+          [
+            37,
+            true,
+            "cut",
+            0,
+            68,
+            3,
+            null,
+            null,
+            null,
+            "cut"
+          ]
+        ],
+        "state16": "core",
+        "state48": "inactive"
+      },
+      "double": {
+        "world": "occ64-05",
+        "rep": 5,
+        "w": 68,
+        "u": 3,
+        "v": 49,
+        "y": 69,
+        "events": [
+          [
+            1,
+            true,
+            "slide",
+            2,
+            68,
+            69,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          [
+            2,
+            true,
+            "collapse",
+            0,
+            68,
+            69,
+            3,
+            null,
+            68,
+            "collapse"
+          ]
+        ],
+        "state16": "collapsed",
+        "state48": "collapsed"
+      }
+    }
+  }
+}
