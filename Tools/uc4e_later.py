@@ -21,9 +21,9 @@ SIZES=(64,96)
 ARMS=("free","other","help")
 
 
-def select(n,i):
-    seed=202612180000+1000*n+i
-    name=f"late{n}-{i:02d}"
+def select(n,i,offset=202612180000,prefix="late"):
+    seed=offset+1000*n+i
+    name=f"{prefix}{n}-{i:02d}"
     s,rng,_=initialize(dict(run_id=name,n=n,seed=seed,role="candidate",units=n//4))
     log=hashlib.sha256()
     found={}
