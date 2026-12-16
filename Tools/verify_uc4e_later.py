@@ -17,9 +17,9 @@ from Tools.verify_uc3g import check, compact, core, pack, sha
 from Tools.verify_uc4e import MODES, log_event, project, replay
 
 
-def extract(record, n, i):
-    name = f"late{n}-{i:02d}"
-    seed = 202612180000 + 1000*n + i
+def extract(record, n, i, offset=202612180000, prefix="late"):
+    name = f"{prefix}{n}-{i:02d}"
+    seed = offset + 1000*n + i
     check(record["n"] == n and record["seed"] == seed, f"{name}: wrong seed or size")
     state, rng, _ = initialize(dict(run_id=name, role="candidate", n=n, seed=seed, units=n//4))
     digest = hashlib.sha256()
