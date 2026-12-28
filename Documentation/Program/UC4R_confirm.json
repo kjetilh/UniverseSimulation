@@ -1,0 +1,120 @@
+{
+  "censored": 0,
+  "counts": {
+    "natural": {
+      "core_both": 2,
+      "core_paths": 4576,
+      "core_return": 1,
+      "core_stops": 948,
+      "core_total": 8181,
+      "core_traversal": 3,
+      "core_x_hit": 55,
+      "leaf_both": 27,
+      "leaf_paths": 4576,
+      "leaf_return": 8,
+      "leaf_stops": 906,
+      "leaf_total": 8310,
+      "leaf_traversal": 53,
+      "leaf_x_hit": 316
+    },
+    "null": {
+      "core_both": 0,
+      "core_paths": 4576,
+      "core_return": 0,
+      "core_stops": 0,
+      "core_total": 0,
+      "core_traversal": 0,
+      "core_x_hit": 0,
+      "leaf_both": 0,
+      "leaf_paths": 4576,
+      "leaf_return": 0,
+      "leaf_stops": 0,
+      "leaf_total": 0,
+      "leaf_traversal": 0,
+      "leaf_x_hit": 0
+    },
+    "positive": {
+      "core_both": 0,
+      "core_paths": 4576,
+      "core_return": 4576,
+      "core_stops": 0,
+      "core_total": 6992,
+      "core_traversal": 4576,
+      "core_x_hit": 4576,
+      "leaf_both": 0,
+      "leaf_paths": 4576,
+      "leaf_return": 4576,
+      "leaf_stops": 0,
+      "leaf_total": 6992,
+      "leaf_traversal": 4576,
+      "leaf_x_hit": 4576
+    }
+  },
+  "evidence": {
+    "UC4R_confirm_paths.csv.gz": "048a13f2310c202d81c5187186baeba09a25ce47fde5ef890dbfe129a27bbf2d",
+    "UC4R_confirm_starts.jsonl": "270550fd997ac919a7845b0f66b66983913c322a8bd76fadeec5a2d1ffa22d3a",
+    "UC4R_confirm_worlds.csv": "3714278ae660ed3f10dead825ebb1af0e8e8905027c98d415571ba221d95d0d3"
+  },
+  "pairs": 286,
+  "screened": 320,
+  "separated": true,
+  "sizes": {
+    "32": 136,
+    "64": 150
+  },
+  "sources": {
+    "Documentation/Program/UC4R_extension.md": "62ae7717c47d9b82b21103f91a7918518ff175d674af97a7a5032803b4d3bd52",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/observe_uc3_remnants.py": "c4d4b784fbd41be33550db122479f0fc6f0b287d3984ad41ee55c9e979a8e129",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4p.py": "8ca4617c7fed1a58ec3ea127aa884dfe8d652b810484a5ba56ad9e9d2e9a6630",
+    "Tools/run_uc4r.py": "cfd1a88dfbf6e2c805e82843c309394881e13f8ff384e92b6f7c61dae272d824",
+    "Tools/uc3g_followup.py": "180c20a7cca9a6d0fbc508af75e069080d0a8fcc134e9e41be5823373c425c3c",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "77090b0517ebc7deec9124d8ed9366a98b0d35ae1ffebbd6e5062239e78255b0",
+    "Tools/uc4e_later.py": "1d11bc37b9b0d90c96e4ea8f34de98fb19be76824dabaca55464f05a9a24d65f",
+    "Tools/uc4r_confirm.py": "c738bffb70dd49da874fb9e19e17b6fbc53bfbd854ce5699bf5126d71faccd91",
+    "Tools/units_of_change_conformance.py": "65b2a4eda73fdbfd2c22bd2c4387f19cfa4314df1bdf1824a7fa6e81e617bc3e",
+    "Tools/verify_uc3g.py": "e7808dd1eaea4521ccad9149dcbcf9b2c73e47a75f586817b86d89bf0cbd3a79",
+    "Tools/verify_uc4e.py": "4fc572196bb7ed448adaf5d4298b5c979684579d443d7360b441bd7c7ff17951",
+    "Tools/verify_uc4e_later.py": "bd128e0b48777345fd8476789b621345f3d49353a1daa31f8743c0ee523843b3",
+    "Tools/verify_uc4p.py": "aded0dfc2243d2deed6da4af9dafd9d5442f30815154d9b212c08c97def7c8a9",
+    "Tools/verify_uc4r.py": "63cfa47ab24cf90713cf66e636941c5808f629cfb2714aecc64332df95e77ee0",
+    "relational_universe_sim.py": "9f6fae9d0910fd5fded1b30bd6927a9235c9adc40838980c125c25da4074bbdb"
+  },
+  "tests": {
+    "traversal": {
+      "difference": 0.010926573426573426,
+      "interval": [
+        0.008085664335664336,
+        0.013986013986013986
+      ],
+      "p": 4.529709940470639e-14,
+      "signs": [
+        49,
+        236,
+        1
+      ],
+      "verdict": "supported"
+    },
+    "x_hit": {
+      "difference": 0.05703671328671329,
+      "interval": [
+        0.04895104895104895,
+        0.06534090909090909
+      ],
+      "p": 6.168512530170084e-34,
+      "signs": [
+        161,
+        112,
+        13
+      ],
+      "verdict": "supported"
+    }
+  },
+  "verified": true
+}

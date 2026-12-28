@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4R — gjenbruk etter kjernetap (2026-12-28)
+
+I UC4R laget samme enhet på U en ny node Y med feste på den gamle resten X eller på kjernenaboen V (kontroll). I 454 parverdener fikk vi 223 mot 235 treff på Y og 11 987 mot 12 223 treff totalt i 7 264 forløp per valg. Ingen sikker fordel. I en separat bekreftelse med 286 nye parverdener fikk vi 316 mot 55 treff på X og 53 mot 3 med et faktisk hopp langs ubrutt X–U i 4 576 forløp per valg. Treff krever hopp i tikk 25–48 etter siste paritetsskifte og partalls-q i aktiv 2-kjerne ved 48. Begge lokale utslag fikk støtte. Dette viser lokal reaktivering ved valgt vekststed. Varig vekst og selvopprettholdende sløyfer er fortsatt åpne spørsmål. Neste skille er en retur som gjenoppretter samme forbindelse mot en retur som bytter naboer. [Illustrasjon](Documentation/Program/UC4R_illustrated.html) · [Fagrapport og data](Documentation/Program/UC4R_report.md).
+
 ## UC4P — lokal vekst i neste generasjon (2026-12-16)
 
 UC4P fulgte alle delene av en opprinnelig grafkomponent i 48 endringer. I 254 parverdener økte en lovlig flytting av festepunktet fra V til W andelen forløp med minst ett direkte treff fra 112/4064 (2,76 %) til 191/4064 (4,70 %). Barnet må fødes med W som kilde eller anker i tikk 1–24, brukes i 25–48 og ha partalls-q i aktiv kjerne ved 48. For hele grafdelen var det 1130 mot 1145 ulike nye noder med treff i like mange forløp per gruppe. Ingen sikker samlet økning. Ved identisk graf ga to mot én enhet på W 187 mot 191 forløp med direkte treff, uten sikker forskjell. Bare én av fire tester fikk støtte. Det er fortsatt åpent om beskyttelse og aktivitet videreføres over flere ledd. Neste valg er å teste gjenbruk av en gjenværende forbindelse med like lang oppfølging fra fødsel. [Illustrasjon](Documentation/Program/UC4P_illustrated.html) · [Fagrapport og data](Documentation/Program/UC4P_report.md).

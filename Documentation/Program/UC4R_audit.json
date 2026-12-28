@@ -1,0 +1,48 @@
+{
+  "attempts": 2818483,
+  "attempts_by_mode": {
+    "natural": 1423795,
+    "null": 697344,
+    "positive": 697344
+  },
+  "by_mode": {
+    "natural": 14528,
+    "null": 14528,
+    "positive": 14528
+  },
+  "matched_by_size": {
+    "32": 209,
+    "64": 245
+  },
+  "pairs": 454,
+  "paths": 43584,
+  "prefix_attempts": 81816,
+  "prefixes": 512,
+  "replays_by_mode": {
+    "natural": 14528,
+    "null": 908,
+    "positive": 908
+  },
+  "sha256": {
+    "UC4R_paths.csv.gz": "789f0c30ea33e49e43da014e5f92dd81500b8315b5ae293802495575e0f751a3",
+    "UC4R_starts.jsonl": "fc1edcd8c66cf1a5f7c73b4ce02b100fbe482347194eb6663c85862504a70f9c"
+  },
+  "starts": 908,
+  "totals": {
+    "natural/core": 12223,
+    "natural/leaf": 11987,
+    "null/core": 0,
+    "null/leaf": 0,
+    "positive/core": 10992,
+    "positive/leaf": 10992
+  },
+  "verified": true,
+  "y_hits": {
+    "natural/core": 235,
+    "natural/leaf": 223,
+    "null/core": 0,
+    "null/leaf": 0,
+    "positive/core": 7264,
+    "positive/leaf": 7264
+  }
+}

@@ -25,6 +25,28 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4R_" + name,
+         "category": "uc4r_remnant", "title": "UC4R " + title,
+         "description": "UC4R compares building on a surviving leaf edge with building inside the core."}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered selection and contrasts"),
+            ("starts.jsonl", "Seeds and checkpoints"),
+            ("paths.csv.gz", "Paired follow-ups including controls"),
+            ("worlds.csv", "World-level counts by arm"),
+            ("results.json", "Tests, calibration and hashes"),
+            ("audit.json", "Independent replay"),
+            ("summary.json", "Recomputed contrasts and descriptive subgroups"),
+            ("extension.md", "Preregistered independent confirmation"),
+            ("confirm.json", "Confirmation results, checks and hashes"),
+            ("confirm_starts.jsonl", "Confirmation seeds and checkpoints"),
+            ("confirm_paths.csv.gz", "Confirmation paths including controls"),
+            ("confirm_worlds.csv", "Confirmation counts per world"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4P_" + name,
          "category": "uc4p_propagation", "title": "UC4P " + title,
          "description": "UC4P tracks protected, active and reused offspring after a local intervention."}
@@ -2937,9 +2959,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4P asks if local protection extends to new nodes in the next generation.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4R compares two ways to grow after a local loss.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4R — can a surviving edge lead to sustained activity?</h2>
+      <p>We compare two legal choices for a newborn node, then track later hops in the original component and all its fragments.</p>
+      <p><a href="data/uc4r_remnant/UC4R_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4r_remnant/UC4R_illustrated.pdf">PDF</a> · <a href="data/uc4r_remnant/UC4R_report.md">Results and data</a> · <a href="data/uc4r_remnant/UC4R_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4P — does protection reach the next generation?</h2>
       <p>We followed new nodes through two observation windows. Three paired setups distinguish the effect at a single node from changes across the entire initial component.</p>
