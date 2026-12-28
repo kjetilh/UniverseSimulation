@@ -1,0 +1,77 @@
+{
+  "counts": {
+    "swap_common": 51867,
+    "swap_common_openings": 203,
+    "swap_expected": 0.036106038333898645,
+    "swap_fresh_openings": 234,
+    "swap_positive_worlds": 39,
+    "swap_starts": 76602,
+    "undo0": 3,
+    "undo1": 3,
+    "undo2": 1,
+    "undo_common": 51867,
+    "undo_common_actual": 1,
+    "undo_common_openings": 3266,
+    "undo_expected": 0.6191614403884268,
+    "undo_fresh_openings": 3326,
+    "undo_positive_worlds": 67,
+    "undo_starts": 61719
+  },
+  "eligible": 68,
+  "fresh_hits": [
+    [
+      "t64-6809",
+      56,
+      "undo",
+      1,
+      5,
+      30,
+      8,
+      102
+    ]
+  ],
+  "lock": "c64269bd0f0cd77e80b3bda7a8166ca469ff95bd",
+  "tests_and_descriptive_life": {
+    "life": {
+      "diff": 2.397390463917526,
+      "interval": [
+        2.0351159793814433,
+        2.76159793814433
+      ],
+      "p": 2.5032559976926476e-20,
+      "signs": [
+        90,
+        1,
+        6
+      ]
+    },
+    "rate": {
+      "diff": -1.6882408415274905e-05,
+      "interval": [
+        -3.198893516748612e-05,
+        -6.081998008295598e-06
+      ],
+      "p": 4.042104433067337e-09,
+      "signs": [
+        10,
+        30,
+        57
+      ]
+    },
+    "total": {
+      "diff": -9.39200067742474e-05,
+      "interval": [
+        -0.0001523430580263635,
+        -4.6727764665117414e-05
+      ],
+      "p": 6.26942884485106e-08,
+      "signs": [
+        13,
+        26,
+        58
+      ]
+    }
+  },
+  "verified": true,
+  "worlds": 97
+}

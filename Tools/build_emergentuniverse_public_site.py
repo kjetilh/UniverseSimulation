@@ -25,6 +25,29 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4V_" + name,
+         "category": "uc4v_renewal", "title": "UC4V " + title,
+         "description": "Two-step recurrence, paired exposure and extra lifetime under UC3."}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and decisions"),
+            ("sampling.md", "Locked fresh cohorts"),
+            ("age.json", "Exploratory time windows and sensitivity"),
+            ("examples.json", "Both realized fresh exchanges and their histories"),
+            ("ceiling.json", "Exploratory comparison of cut score transitions"),
+            *((str(i)+"_"+suffix, "Sample "+str(i+1)+" "+title)
+              for i in (0,1) for suffix,title in (
+                  ("starts.jsonl","seeds and eligible states"),
+                  ("paths.jsonl.gz","per-tick probabilities, references and realized exchanges"),
+                  ("worlds.csv","paired outcomes by world"),
+                  ("results.json","tests and source digests"),
+                  ("audit.json","independent recount"),
+              )),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4U_" + name,
          "category": "uc4u_selection", "title": "UC4U " + title,
          "description": "Unforced returns and matched continuations under ordinary UC3 dynamics."}
@@ -3027,9 +3050,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4U tests spontaneous returns and selective persistence.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4V separates recurrence per change from extra lifetime.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4V — do favorable exchanges encourage new exchanges?</h2>
+      <p>We compare recurrence during equal exposure and additional time alive in two independent samples.</p>
+      <p><a href="data/uc4v_renewal/UC4V_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4v_renewal/UC4V_illustrated.pdf">PDF</a> · <a href="data/uc4v_renewal/UC4V_report.md">Results and data</a> · <a href="data/uc4v_renewal/UC4V_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4U — do favorable exchanges occur spontaneously and persist?</h2>
       <p>We follow free choices from observed departures and compare all immediate return options without imposing damage.</p>

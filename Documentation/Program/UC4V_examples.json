@@ -1,0 +1,417 @@
+[
+  {
+    "a": 37,
+    "arm": "undo",
+    "b": 29,
+    "d": 102,
+    "from_tick": 1,
+    "history": [
+      {
+        "event": {
+          "born": null,
+          "carried": null,
+          "changed": true,
+          "kind": "cut",
+          "reason": "cut",
+          "removed": null,
+          "source": 67,
+          "target": 63,
+          "unit_index": 3
+        },
+        "scores": {
+          "102": 0
+        },
+        "t": 0
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 30,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 59,
+          "target": 57,
+          "unit_index": 5
+        },
+        "scores": {
+          "102": 0
+        },
+        "t": 1
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 8,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 57,
+          "target": 59,
+          "unit_index": 5
+        },
+        "scores": {
+          "102": 0
+        },
+        "t": 2
+      },
+      {
+        "scores": {
+          "102": 2
+        },
+        "t": 3
+      }
+    ],
+    "rep": 56,
+    "u": 59,
+    "world": "t64-6809",
+    "x": 57
+  },
+  {
+    "a": 12,
+    "arm": "swap",
+    "b": 8,
+    "d": 7,
+    "from_tick": 18,
+    "history": [
+      {
+        "event": {
+          "born": null,
+          "carried": 39,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 34,
+          "target": 5,
+          "unit_index": 2
+        },
+        "scores": {
+          "34": 2
+        },
+        "t": 0
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 0,
+          "changed": true,
+          "kind": "collapse",
+          "reason": "collapse",
+          "removed": 40,
+          "source": 40,
+          "target": 18,
+          "unit_index": 3
+        },
+        "scores": {},
+        "t": 1
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 7,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 39,
+          "target": 5,
+          "unit_index": 4
+        },
+        "scores": {},
+        "t": 2
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 6,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 18,
+          "target": 0,
+          "unit_index": 3
+        },
+        "scores": {},
+        "t": 3
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 39,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 5,
+          "target": 8,
+          "unit_index": 4
+        },
+        "scores": {},
+        "t": 4
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": null,
+          "changed": true,
+          "kind": "cut",
+          "reason": "cut",
+          "removed": null,
+          "source": 0,
+          "target": 18,
+          "unit_index": 3
+        },
+        "scores": {},
+        "t": 5
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 34,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 5,
+          "target": 8,
+          "unit_index": 1
+        },
+        "scores": {},
+        "t": 6
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 39,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 8,
+          "target": 7,
+          "unit_index": 1
+        },
+        "scores": {},
+        "t": 7
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": null,
+          "changed": true,
+          "kind": "cut",
+          "reason": "cut",
+          "removed": null,
+          "source": 37,
+          "target": 36,
+          "unit_index": 0
+        },
+        "scores": {
+          "7": 2
+        },
+        "t": 8
+      },
+      {
+        "event": {
+          "born": 41,
+          "carried": 11,
+          "changed": true,
+          "kind": "bud",
+          "reason": "bud",
+          "removed": null,
+          "source": 36,
+          "target": 41,
+          "unit_index": 0
+        },
+        "scores": {
+          "7": 2
+        },
+        "t": 9
+      },
+      {
+        "event": {
+          "born": 42,
+          "carried": 36,
+          "changed": true,
+          "kind": "bud",
+          "reason": "bud",
+          "removed": null,
+          "source": 41,
+          "target": 42,
+          "unit_index": 0
+        },
+        "scores": {
+          "7": 2
+        },
+        "t": 10
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 32,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 7,
+          "target": 8,
+          "unit_index": 1
+        },
+        "scores": {
+          "7": 2
+        },
+        "t": 11
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 32,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 8,
+          "target": 7,
+          "unit_index": 4
+        },
+        "scores": {
+          "8": 2
+        },
+        "t": 12
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 8,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 5,
+          "target": 32,
+          "unit_index": 2
+        },
+        "scores": {
+          "7": 2
+        },
+        "t": 13
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": null,
+          "changed": true,
+          "kind": "cut",
+          "reason": "cut",
+          "removed": null,
+          "source": 8,
+          "target": 7,
+          "unit_index": 1
+        },
+        "scores": {
+          "7": 1
+        },
+        "t": 14
+      },
+      {
+        "event": {
+          "born": 43,
+          "carried": 12,
+          "changed": true,
+          "kind": "bud",
+          "reason": "bud",
+          "removed": null,
+          "source": 32,
+          "target": 43,
+          "unit_index": 2
+        },
+        "scores": {
+          "7": 0
+        },
+        "t": 15
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 39,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 7,
+          "target": 5,
+          "unit_index": 4
+        },
+        "scores": {
+          "7": 0
+        },
+        "t": 16
+      },
+      {
+        "event": {
+          "born": 44,
+          "carried": 41,
+          "changed": true,
+          "kind": "bud",
+          "reason": "bud",
+          "removed": null,
+          "source": 42,
+          "target": 44,
+          "unit_index": 0
+        },
+        "scores": {
+          "7": 0
+        },
+        "t": 17
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 39,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 5,
+          "target": 32,
+          "unit_index": 4
+        },
+        "scores": {
+          "7": 0
+        },
+        "t": 18
+      },
+      {
+        "event": {
+          "born": null,
+          "carried": 43,
+          "changed": true,
+          "kind": "slide",
+          "reason": "slide",
+          "removed": null,
+          "source": 32,
+          "target": 5,
+          "unit_index": 4
+        },
+        "scores": {
+          "7": 0
+        },
+        "t": 19
+      },
+      {
+        "scores": {
+          "7": 2
+        },
+        "t": 20
+      }
+    ],
+    "rep": 62,
+    "u": 5,
+    "world": "t32-8685",
+    "x": 32
+  }
+]

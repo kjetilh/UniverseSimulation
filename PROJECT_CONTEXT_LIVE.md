@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4V — mer tid eller flere gunstige bytter? (2026-12-28)
+
+UC4V fant lengre levetid, men lavere beregnet sannsynlighet for et nytt gunstig bytte på samme forbindelse. I to prøver med 97 og 82 parverdener varte kjernen med gunstig startbytte i snitt 2,40 og 2,10 flere endringer innen 24. Per million felles levende endringer var forventet antall nye forbedringer 0,48 mot 17,36 og 0,50 mot 11,31 (bytte mot gjenoppretting). Også forventet antall per startet bane falt i begge prøver. Bare to nye gunstige bytter ble faktisk observert, ett i hver arm totalt. Alle 179 startbytter tålte allerede begge prøvekuttene. Resultatet gjelder to andre naboer på samme kant, ikke vekst i resten av grafen. Neste prøve bør følge reparasjon fra likt tap av beskyttelse og undersøke nabokanter. [Illustrasjon](Documentation/Program/UC4V_illustrated.html) · [Fagrapport](Documentation/Program/UC4V_report.md).
+
 ## UC4U — spontane returer og selektiv bevaring (2026-12-28)
 
 UC4U fant spontane gunstige returbytter og støtte for kortvarig selektiv bevaring i UC3. Første prøve og ny prøve ga henholdsvis 0 av 875 og 1 av 839 gunstige ved opprinnelig neste valg. I nye frie fortsettelser oppsto 146 av 112 000 og 109 av 107 392. Paret mot gjenoppretting etter 12 lokale endringer var fordelen for ubrutt aktiv kjerne 7,14 og 8,50 prosentpoeng. For kjerne med begge forbindelsene intakte var fordelen 4,02 og 6,37 prosentpoeng. Gunstig andel økte blant frie overlevende i begge prøver, men de frie tallene alene er usikre. Ingen påvist preferanse, arv eller opphopning over flere sykluser. Neste prøve bør telle nye muligheter i samme linje per start og per aktiv endring. [Illustrasjon](Documentation/Program/UC4U_illustrated.html) · [Fagrapport](Documentation/Program/UC4U_report.md).
