@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4S — retur med bytte ved neste lokale tap (2026-12-28)
+
+UC4S fant ingen sikker generell fordel for sen trafikk. I 440 parverdener ga bytte mot kontroll 67 mot 64 treff etter felles kutt og 58 mot 61 ved fritt tap, av 3 520 forløp per valg i hvert forsøk. Treff krevde ubrutt U–X, begge ender i aktiv 2-kjerne ved slutt og hopp langs U–X i tikk 13–24 etter tapet. I en ny prøve der A var et blad og B hadde flere naboer, holdt kjernen etter samme kutt ved U i 70 mot 58 av 162 verdener. Gjennom seks endringer holdt den i 245 mot 212 av 1 296 forløp per valg. Begge tidlige mål fikk støtte. Det viser kortvarig lokal motstand ved en bestemt skade. Varig gevinst er uavklart. Neste spørsmål er om motstand ved U kjøpes med større sårbarhet ved X. [Illustrasjon](Documentation/Program/UC4S_illustrated.html) · [Fagrapport](Documentation/Program/UC4S_report.md).
+
 ## UC4R — gjenbruk etter kjernetap (2026-12-28)
 
 I UC4R laget samme enhet på U en ny node Y med feste på den gamle resten X eller på kjernenaboen V (kontroll). I 454 parverdener fikk vi 223 mot 235 treff på Y og 11 987 mot 12 223 treff totalt i 7 264 forløp per valg. Ingen sikker fordel. I en separat bekreftelse med 286 nye parverdener fikk vi 316 mot 55 treff på X og 53 mot 3 med et faktisk hopp langs ubrutt X–U i 4 576 forløp per valg. Treff krever hopp i tikk 25–48 etter siste paritetsskifte og partalls-q i aktiv 2-kjerne ved 48. Begge lokale utslag fikk støtte. Dette viser lokal reaktivering ved valgt vekststed. Varig vekst og selvopprettholdende sløyfer er fortsatt åpne spørsmål. Neste skille er en retur som gjenoppretter samme forbindelse mot en retur som bytter naboer. [Illustrasjon](Documentation/Program/UC4R_illustrated.html) · [Fagrapport og data](Documentation/Program/UC4R_report.md).

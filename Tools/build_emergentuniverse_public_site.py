@@ -25,6 +25,28 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4S_" + name,
+         "category": "uc4s_return", "title": "UC4S " + title,
+         "description": "Matched return hops followed by a common cut or the next local loss."}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and decisions"),
+            ("starts.jsonl", "Seeds and departure states"),
+            ("paths.csv.gz", "Matched continuations and controls"),
+            ("worlds.csv", "World-level outcomes by arm and experiment"),
+            ("results.json", "Tests, calibration and hashes"),
+            ("audit.json", "Independent replay, size strata and decisions"),
+            ("extension.md", "Preregistered directional follow-up"),
+            ("early.json", "Early survival, calibration and hashes"),
+            ("early_starts.jsonl", "Follow-up seeds and checkpoints"),
+            ("early_paths.csv.gz", "Follow-up paths with controls"),
+            ("early_worlds.csv", "Follow-up counts by world"),
+            ("recount.json", "Independent recount and exploratory stratum"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4R_" + name,
          "category": "uc4r_remnant", "title": "UC4R " + title,
          "description": "UC4R compares building on a surviving leaf edge with building inside the core."}
@@ -2959,9 +2981,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4R compares two ways to grow after a local loss.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4S tests whether a return hop that exchanges neighbours helps a connection survive the next loss.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4S — can an exchange on the way back protect a connection?</h2>
+      <p>We compare two legal returns from one departure. After a common cut or a spontaneous loss, we check whether the same edge survives and still carries traffic.</p>
+      <p><a href="data/uc4s_return/UC4S_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4s_return/UC4S_illustrated.pdf">PDF</a> · <a href="data/uc4s_return/UC4S_report.md">Results and data</a> · <a href="data/uc4s_return/UC4S_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4R — can a surviving edge lead to sustained activity?</h2>
       <p>We compare two legal choices for a newborn node, then track later hops in the original component and all its fragments.</p>
