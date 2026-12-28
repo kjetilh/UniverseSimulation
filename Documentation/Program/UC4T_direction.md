@@ -1,0 +1,9 @@
+# UC4T — egen prøve av et lokalt valg
+
+Låst etter UC4T. I første utvalg var det 47 verdener med nettogevinst og 3 med tap når U hadde færre naboer enn X. Ved motsatt grad var det 1 mot 13. Valget ble funnet i etterkant. Nå holdes alle disse verdenene utenfor.
+
+Bruk samme prøve som UC4T med 1 024 nye starttrær per størrelse, i=2000..3023. Ingen endring av lov eller returutvalg. Samme fire kombinasjoner, kontrollforløp, åtte repetisjoner og 12 endringer. Observer graden ved retur, før kutt. Den er identisk etter begge returer og kan også avledes ved X straks etter utreisen ved å legge én til graden ved U og trekke én fra ved X. Velg bytte bare når U har færre naboer enn X. Ellers velg kontroll. Ingen kjennskap til kuttets side eller utfall brukes.
+
+To forhåndsvalgte sammenligninger av denne regelen med hver fast handling (alltid kontroll, alltid bytte). Mål umiddelbar overlevelse som i hovedprøven med lik vekt ved hver skade. Ta med alle par, også lik grad og der regel og fast handling sammenfaller. Krev minst 240 par, 60 per gradretning utenom like par og 60 per størrelse, full kalibrering, verifisert avspilling og null sensurering. Bruk samme tosidige fortegnstest, intervall og grense som i hovedprøven. For begge sammenligninger må vi ha positiv nedre grense og p ≤ 0,025 med flere positive verdener for å si at regelen slår begge faste valg. Bare de to umiddelbare sammenligningene brukes som porter. Beskriv seks endringer og senere trafikk separat.
+
+Kontrollerte null- og positivforløp som i hovedprøven må være fullstendig separert på begge sider i begge handlinger. Sjekk i tillegg at regelen gjenvinner de kjente utfallene i målte kombinasjoner med fordel kun for valgt handling og kun for alternativet. Kjør `python3 -B Tools/uc4t_direction.py NY_MAPPE` på den låste revisjonen. Lagre rådata og kontroll av alle par. Det er en analyse av hva et valg kunne oppnå i dette utvalget. Den stokastiske simulatoren har ingen slik preferanse.
