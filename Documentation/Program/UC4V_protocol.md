@@ -21,3 +21,7 @@ Kjør en kjent trekant U,X,D med blad U–C og firkant X–E–W–F–X med én
 Bruk samme tosidige tester og grenser som i UC4U på verdensforskjeller, minst 80 verdener og 20 per størrelse, fortegnstest uten like p ≤ 0,025 og 97,5 % stratifisert verdensbootstrap (20 000, Random(28122655), indeks 249 og 19749) i samme retning. Krev også minst 20 verdener med positiv referanse i fellesvinduet i minst én arm. Utilstrekkelig ved for lite utvalg. Manglende utslag gir ingen likhetskonklusjon. Lengre levetid som eneste forklaring får bare praktisk støtte hvis totalen øker, ekstratiden bidrar positivt og hele rateintervallet ligger innen ±10 % av kontrollens felles rate, i begge prøver. Toleransen er en eksplisitt praktisk vurdering. Ingen generalisering til andre kanter, andre skader eller varig vekst.
 
 Kjør python3 -B Tools/sample_uc4v.py NY_MAPPE og python3 -B Tools/run_uc4v.py NY_MAPPE med Python 3.12.
+
+## Teknisk rettelse før fullført måling
+
+Første kjøring 390e614698e748889f8501bb4d9decb599901903 stoppet med KeyError 29 i den separate kontrollen før noen resultattabell var klar. Beregn gjenoppretting med C før andre skårer sammenlignes med den, uansett nodenummer. Begge utvalg kjøres fra de samme startene i en ny katalog. Ingen endring av regler eller frø.

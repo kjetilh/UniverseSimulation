@@ -72,7 +72,7 @@ def measure(s,ends,old):
             options=sorted(e for t,e in back if t==h)
             assert c in options
             scores={}
-            for e in options:
+            for e in [c]+[v for v in options if v!=c]:
                 r=law.clone_state(after)
                 law.apply_event(r,i,"slide",h,e)
                 scores[e]=[score(r,h,y,d) for d in ds]
