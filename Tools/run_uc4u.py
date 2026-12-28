@@ -59,18 +59,21 @@ def trials(r,m,starts,mode):
                 yield dict(world=w,mode=mode,kind="pair",rep=i,b=b,fav=int(b in m["fav"]),**obs)
 
 
-def run(d):
+def run(d,fresh=None):
     if not __debug__:
         raise RuntimeError("Assertions required")
-    d.mkdir(exist_ok=False)
-    records=[r for f in INPUTS for r in map(json.loads,f.read_text().splitlines())]
+    if fresh is None:
+        d.mkdir(exist_ok=False)
+    inputs = INPUTS if fresh is None else [fresh]
+    records=[r for f in inputs for r in map(json.loads,f.read_text().splitlines())]
     assert len(records)==5120 and len({r["world"] for r in records})==5120
     cases=[]
     for r in records:
         if "state" in r:
             m,starts=classify(r)
             cases.append((r,m,starts))
-    assert len(cases)==875
+    if fresh is None:
+        assert len(cases)==875
     (d/"UC4U_choices.jsonl").write_text("".join(compact(m)+"\n" for _,m,_ in cases))
     print("worlds",len(cases),"with opportunity",sum(bool(m["F"]) for _,m,_ in cases),flush=True)
     with gzip.open(d/"UC4U_paths.jsonl.gz","wt") as out:
@@ -81,13 +84,19 @@ def run(d):
                     out.write(compact(row)+"\n")
                     ct[row["kind"]]+=1
             print(mode,dict(ct),flush=True)
-    sources=INPUTS+[PROGRAM/"UC4U_protocol.md",Path(__file__).resolve()]+[
+    prefix="UC4U_"
+    if fresh is not None:
+        prefix="UC4U_rep_"
+    sources=(INPUTS if fresh is None else [PROGRAM/"UC4U_replication.md",ROOT/"Tools/replicate_uc4u.py"])+[PROGRAM/"UC4U_protocol.md",Path(__file__).resolve()]+[
         Path(mod.__file__) for name,mod in sys.modules.items()
         if (name.startswith("Tools.") or name=="relational_universe_sim") and getattr(mod,"__file__",None)]
-    result=analyze(d)
+    result=analyze(d,len(cases))
+    if fresh is not None:
+        for suffix in ('choices.jsonl','paths.jsonl.gz','worlds.csv'):
+            (d/('UC4U_'+suffix)).rename(d/(prefix+suffix))
     result.update(sources={str(p.relative_to(ROOT)):sha(p.read_bytes()) for p in sources},
                   evidence={p.name:sha(p.read_bytes()) for p in d.glob("UC4U_*")})
-    (d/"UC4U_results.json").write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
+    (d/(prefix+"results.json")).write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
     print(result["tests"],flush=True)
 
 

@@ -24,7 +24,7 @@ def test(rows,key):
                         "loss" if p<n and prob<=.025 and hi<0 else "unresolved")
 
 
-def analyze(d):
+def analyze(d,expected=875):
     meta={m["world"]:m for m in map(json.loads,(d/"UC4U_choices.jsonl").read_text().splitlines())}
     counts=defaultdict(Counter)
     free=defaultdict(Counter)
@@ -82,7 +82,7 @@ def analyze(d):
             c["fav_pattern12"]+=int(bool(row["pattern12"]))
             c["fav_traffic"]+=row["traffic"]
             c["fav_used"]+=int(bool(row["used"]))
-    assert len(meta)==875 and len(pairs)==sum(m["F"]>0 for m in meta.values())
+    assert len(meta)==expected and len(pairs)==sum(m["F"]>0 for m in meta.values())
     assert all(refs[k]["choice"]==129*len(meta) and refs[k]["pair"]==sum(
         16*m["K"] for m in meta.values() if m["F"]) for k in ("null","positive","natural"))
     assert refs["positive"]["core"]==refs["positive"]["pattern"]==refs["positive"]["pair"]
