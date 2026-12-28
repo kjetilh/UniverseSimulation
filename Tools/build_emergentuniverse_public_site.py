@@ -25,6 +25,29 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4U_" + name,
+         "category": "uc4u_selection", "title": "UC4U " + title,
+         "description": "Unforced returns and matched continuations under ordinary UC3 dynamics."}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and decisions"),
+            ("choices.jsonl", "Legal moves, probabilities and hypothetical cut scores"),
+            ("paths.jsonl.gz", "Matched continuations and controls"),
+            ("worlds.csv", "World-level outcomes by arm and experiment"),
+            ("results.json", "Tests, calibration and hashes"),
+            ("recount.json", "Independent choice and persistence recount"),
+            ("replication.md", "Independent replication design"),
+            ("rep_choices.jsonl", "Replication return options"),
+            ("rep_worlds.csv", "Replication world outcomes"),
+            ("rep_paths.jsonl.gz", "Replication paths and controls"),
+            ("rep_starts.jsonl", "Replication initial worlds and departure states"),
+            ("rep_results.json", "Replication results"),
+            ("rep_recount.json", "Replication recount"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4T_" + name,
          "category": "uc4t_balance", "title": "UC4T " + title,
          "description": "Matched cuts on both sides after a return hop."}
@@ -3004,9 +3027,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4T asks whether exchanging neighbours protects both sides or shifts vulnerability.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4U tests spontaneous returns and selective persistence.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4U — do favorable exchanges occur spontaneously and persist?</h2>
+      <p>We follow free choices from observed departures and compare all immediate return options without imposing damage.</p>
+      <p><a href="data/uc4u_selection/UC4U_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4u_selection/UC4U_illustrated.pdf">PDF</a> · <a href="data/uc4u_selection/UC4U_report.md">Results and data</a> · <a href="data/uc4u_selection/UC4U_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4T — does a return exchange protect both sides?</h2>
       <p>One unit can cut towards either end of a connection. We test both alternatives in the same worlds and count gains, losses and shifts in vulnerability.</p>

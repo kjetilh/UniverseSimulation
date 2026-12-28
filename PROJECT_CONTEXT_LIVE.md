@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4U — spontane returer og selektiv bevaring (2026-12-28)
+
+UC4U fant spontane gunstige returbytter og støtte for kortvarig selektiv bevaring i UC3. Første prøve og ny prøve ga henholdsvis 0 av 875 og 1 av 839 gunstige ved opprinnelig neste valg. I nye frie fortsettelser oppsto 146 av 112 000 og 109 av 107 392. Paret mot gjenoppretting etter 12 lokale endringer var fordelen for ubrutt aktiv kjerne 7,14 og 8,50 prosentpoeng. For kjerne med begge forbindelsene intakte var fordelen 4,02 og 6,37 prosentpoeng. Gunstig andel økte blant frie overlevende i begge prøver, men de frie tallene alene er usikre. Ingen påvist preferanse, arv eller opphopning over flere sykluser. Neste prøve bør telle nye muligheter i samme linje per start og per aktiv endring. [Illustrasjon](Documentation/Program/UC4U_illustrated.html) · [Fagrapport](Documentation/Program/UC4U_report.md).
+
 ## UC4T — flyttes sårbarheten? (2026-12-28)
 
 UC4T viste en lokal nettogevinst når begge skadesider telte likt. I 553 verdener tålte byttet flere alternative kutt i 54, færre i 17 og flyttet sårbarheten direkte i 14. I 468 var begge utfall uendret. Straks etter kutt overlevde U–X i aktiv kjerne i 347 mot 293 av 1 106 alternativer, en fordel på 4,88 prosentpoeng. Gjennom seks endringer var det 1 099 mot 1 000 av 8 848 forløp, en fordel på 1,12 prosentpoeng. Begge testene fikk støtte. Dette gjelder valgte returer og en felles kutter. Varig beskyttelse og spontan preferanse er uavklart. En ny prøve med 322 verdener ga ingen sikker fordel for et gradbasert valg mot alltid å bytte. Neste spørsmål er hvor ofte gunstige returer oppstår spontant. [Illustrasjon](Documentation/Program/UC4T_illustrated.html) · [Fagrapport](Documentation/Program/UC4T_report.md).

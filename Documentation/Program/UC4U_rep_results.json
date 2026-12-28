@@ -1,0 +1,194 @@
+{
+  "alternatives": 2702,
+  "calibration": {
+    "equal": [
+      0.0,
+      0.0
+    ],
+    "gain": [
+      1.0,
+      1.0
+    ],
+    "loss": [
+      -1.0,
+      -1.0
+    ]
+  },
+  "choices": {
+    "free": {
+      "all": 107392,
+      "fav": 109,
+      "fav0": 109,
+      "fav1": 101,
+      "fav12": 40,
+      "fav24": 20,
+      "fav6": 58,
+      "fav_expected": 114.83529838520795,
+      "fav_pattern12": 14,
+      "fav_sd": 10.64208504984616,
+      "fav_traffic": 2,
+      "fav_used": 29,
+      "matched_fav": 78,
+      "return": 1946,
+      "return_expected": 1990.8639797491849,
+      "return_sd": 44.05577630079731,
+      "risk0": 189,
+      "risk1": 164,
+      "risk12": 61,
+      "risk24": 33,
+      "risk6": 89,
+      "undo": 713
+    },
+    "original": {
+      "all": 839,
+      "fav": 1,
+      "fav0": 1,
+      "fav1": 1,
+      "fav_expected": 0.8971507686344371,
+      "fav_pattern12": 0,
+      "fav_sd": 0.9406363130887747,
+      "fav_traffic": 0,
+      "fav_used": 0,
+      "matched_fav": 1,
+      "return": 22,
+      "return_expected": 15.553624841790507,
+      "return_sd": 3.8940172715914216,
+      "risk0": 1,
+      "risk1": 1,
+      "undo": 9
+    }
+  },
+  "departures": 839,
+  "evidence": {
+    "UC4U_rep_choices.jsonl": "fbbc9f4660156061bb37a643695f06a9651f8ae97a03831761166a52bf32a33d",
+    "UC4U_rep_paths.jsonl.gz": "8582920f31fe18e585855ca6842ef5390d254616721b1f47cd00de0b6b7c90a2",
+    "UC4U_rep_starts.jsonl": "7f2c4c70aacd108841ebd544c7f3f7b528cd47d15899c604832089dd210b4880",
+    "UC4U_rep_worlds.csv": "a056c1ba390854e65339c3d0cc18423f41bd25852b13bd50c240a7882e94e4f7"
+  },
+  "favorable": 227,
+  "means": {
+    "fav_core1": 0.9355496453900709,
+    "fav_core12": 0.4466533687943262,
+    "fav_core24": 0.26963652482269507,
+    "fav_core6": 0.6300642730496454,
+    "fav_pattern1": 0.817220744680851,
+    "fav_pattern12": 0.2073581560283688,
+    "fav_pattern24": 0.08330008865248227,
+    "fav_pattern6": 0.3766788563829787,
+    "fav_traffic": 0.037810283687943265,
+    "fav_used": 0.2199800531914894,
+    "undo_core1": 0.8497340425531915,
+    "undo_core12": 0.3617021276595745,
+    "undo_core24": 0.22672872340425532,
+    "undo_core6": 0.5305851063829787,
+    "undo_pattern1": 0.7284851507092198,
+    "undo_pattern12": 0.14368351063829787,
+    "undo_pattern24": 0.0599179964539007,
+    "undo_pattern6": 0.2825188386524823,
+    "undo_traffic": 0.031914893617021274,
+    "undo_used": 0.044248670212765955
+  },
+  "opportunities": 94,
+  "pattern_selection": true,
+  "references": {
+    "natural": {
+      "choice": 108231,
+      "pair": 7024
+    },
+    "null": {
+      "choice": 108231,
+      "core": 0,
+      "favorable": 0,
+      "pair": 7024,
+      "pattern": 0
+    },
+    "positive": {
+      "choice": 108231,
+      "core": 7024,
+      "favorable": 12126,
+      "pair": 7024,
+      "pattern": 7024
+    }
+  },
+  "rows": 345765,
+  "screened": 5120,
+  "selection": true,
+  "sizes": {
+    "32": 30,
+    "64": 64
+  },
+  "sources": {
+    "Documentation/Program/UC4U_protocol.md": "e9227ae839f2c9f8b1bd7bfa3846490cf256730419c00b05a773327bb02fd997",
+    "Documentation/Program/UC4U_replication.md": "dc885d30b684839c39bb596b699f72fc91f78409666612b60ad3a4b9190e1e48",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/observe_uc3_remnants.py": "c4d4b784fbd41be33550db122479f0fc6f0b287d3984ad41ee55c9e979a8e129",
+    "Tools/replicate_uc4u.py": "83d8059865a51a8bf4e1b4ee9ca343759193422949303631a98620eb4252120e",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4p.py": "8ca4617c7fed1a58ec3ea127aa884dfe8d652b810484a5ba56ad9e9d2e9a6630",
+    "Tools/run_uc4s.py": "e705da3670b69793af9e80d61ef303393c684b97cac5a5e805a05a0b1d4394d5",
+    "Tools/run_uc4t.py": "2fe2c8a9cbea6b4c382952e04cb816028a228a5f134a344cf44eb4a2db7d24bf",
+    "Tools/run_uc4u.py": "a12a673e5d05a878e1189c277c3e172ff855802c1c5bd5d4df5733d5e40f2ba4",
+    "Tools/uc3g_followup.py": "180c20a7cca9a6d0fbc508af75e069080d0a8fcc134e9e41be5823373c425c3c",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "77090b0517ebc7deec9124d8ed9366a98b0d35ae1ffebbd6e5062239e78255b0",
+    "Tools/uc4e_later.py": "1d11bc37b9b0d90c96e4ea8f34de98fb19be76824dabaca55464f05a9a24d65f",
+    "Tools/uc4s_select.py": "13130520e6004b5e8ff98fdad2b0897bf0f410371e45f741e84c73b3ac5067cb",
+    "Tools/uc4u_analysis.py": "6be94deb5bb7aef8767a607a08367bb80f157a17e4e8a37c0035e8de5d9f4454",
+    "Tools/uc4u_observe.py": "bbb7754a854b733e4ead7dfea696f958b3715354201fc40a850d2eccb17762ee",
+    "Tools/units_of_change_conformance.py": "65b2a4eda73fdbfd2c22bd2c4387f19cfa4314df1bdf1824a7fa6e81e617bc3e",
+    "Tools/verify_uc3g.py": "e7808dd1eaea4521ccad9149dcbcf9b2c73e47a75f586817b86d89bf0cbd3a79",
+    "Tools/verify_uc4e.py": "4fc572196bb7ed448adaf5d4298b5c979684579d443d7360b441bd7c7ff17951",
+    "Tools/verify_uc4e_later.py": "bd128e0b48777345fd8476789b621345f3d49353a1daa31f8743c0ee523843b3",
+    "Tools/verify_uc4p.py": "aded0dfc2243d2deed6da4af9dafd9d5442f30815154d9b212c08c97def7c8a9",
+    "Tools/verify_uc4r.py": "63cfa47ab24cf90713cf66e636941c5808f629cfb2714aecc64332df95e77ee0",
+    "Tools/verify_uc4s.py": "5488086cdd452a31aaa8dbf7ac76cbb585b5e9e9106ffa33fc27eb88872bc40d",
+    "relational_universe_sim.py": "9f6fae9d0910fd5fded1b30bd6927a9235c9adc40838980c125c25da4074bbdb"
+  },
+  "tests": {
+    "core12": {
+      "difference": 0.08495124113475178,
+      "interval": [
+        0.053800975177304956,
+        0.11565824468085108
+      ],
+      "p": 9.060798596521848e-05,
+      "signs": [
+        62,
+        7,
+        25
+      ],
+      "verdict": "gain"
+    },
+    "pattern12": {
+      "difference": 0.06367464539007092,
+      "interval": [
+        0.04277482269503546,
+        0.08522828014184397
+      ],
+      "p": 1.1467543245820193e-06,
+      "signs": [
+        63,
+        12,
+        19
+      ],
+      "verdict": "gain"
+    }
+  },
+  "verified": true,
+  "weighted": {
+    "fav0": 0.8971507686344373,
+    "fav1": 0.8305228006798997,
+    "fav12": 0.3700141344382506,
+    "fav24": 0.2209912939526933,
+    "fav6": 0.5306820354699852,
+    "risk0": 1.5897356052881204,
+    "risk1": 1.3966820528140105,
+    "risk12": 0.5922357707331019,
+    "risk24": 0.36069528998763983,
+    "risk6": 0.8651679701543201
+  }
+}
