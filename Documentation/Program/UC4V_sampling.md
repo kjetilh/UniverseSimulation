@@ -1,0 +1,5 @@
+# UC4V — utvalg låst før oppfølging
+
+To separate prøver à 5 120 hittil ubrukte UC4T-verdener. N=32,64, 2 560 per størrelse, indeks 6100..8659 og 8660..11219. Samme UC3, start, første kvalifiserte naturlige utreise og D som i UC4U. Ingen etterfylling. Begge prøvene skal kjøres uansett utfall. Ingen oppfølging leses før låsing av egen måleprotokoll.
+
+Bruk alle verdener med minst én gunstig, strengt matchet retur B i UC4U. Gunstig betyr at flere av de to alternative kuttene D→U og D→X tåles på kopier enn ved gjenoppretting med A. Krev B med grad >1, identiske kjernemedlemmer og likt antall trekk per klasse og enhet. Velg ett B uniformt fra sortert liste med egen Random, frø første 16 heksadesimale sifre i SHA-256 av UC4V/{world}/pick. Behold én verden som én statistisk enhet. Sammenlign bytte mot gjenoppretting i samme verden uten påført skade. Hovedspørsmålet er nye gunstige bytter over samme U–X per felles levende endring. Begge retninger er tillatt. Hold adskilt samme A,B, ett nytt og to nye nabonavn. Ny er i forhold til startparet. Oppgi også antall per start, varighet og realiserte hendelser.
