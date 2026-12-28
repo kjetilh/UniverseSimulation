@@ -1,0 +1,124 @@
+{
+  "calibration": {
+    "cost": {
+      "net": -1.0,
+      "per_world": [
+        -8,
+        -8
+      ],
+      "worlds": 553
+    },
+    "equal": {
+      "net": 0.0,
+      "per_world": [
+        0,
+        0
+      ],
+      "worlds": 553
+    },
+    "gain": {
+      "net": 1.0,
+      "per_world": [
+        8,
+        8
+      ],
+      "worlds": 553
+    },
+    "transfer": {
+      "net": 0.0,
+      "per_world": [
+        8,
+        -8
+      ],
+      "worlds": 553
+    }
+  },
+  "censored": 0,
+  "counts": {
+    "natural": {
+      "u_swap_t0": 1488,
+      "u_swap_t12": 293,
+      "u_swap_t6": 467,
+      "u_swap_traffic": 25,
+      "u_undo_t0": 1048,
+      "u_undo_t12": 248,
+      "u_undo_t6": 392,
+      "u_undo_traffic": 23,
+      "x_swap_t0": 1288,
+      "x_swap_t12": 431,
+      "x_swap_t6": 632,
+      "x_swap_traffic": 55,
+      "x_undo_t0": 1296,
+      "x_undo_t12": 417,
+      "x_undo_t6": 608,
+      "x_undo_traffic": 52
+    },
+    "null": {
+      "u_swap_t0": 0,
+      "u_swap_t12": 0,
+      "u_swap_t6": 0,
+      "u_swap_traffic": 0,
+      "u_undo_t0": 0,
+      "u_undo_t12": 0,
+      "u_undo_t6": 0,
+      "u_undo_traffic": 0,
+      "x_swap_t0": 0,
+      "x_swap_t12": 0,
+      "x_swap_t6": 0,
+      "x_swap_traffic": 0,
+      "x_undo_t0": 0,
+      "x_undo_t12": 0,
+      "x_undo_t6": 0,
+      "x_undo_traffic": 0
+    },
+    "positive": {
+      "u_swap_t0": 4424,
+      "u_swap_t12": 4424,
+      "u_swap_t6": 4424,
+      "u_swap_traffic": 4424,
+      "u_undo_t0": 4424,
+      "u_undo_t12": 4424,
+      "u_undo_t6": 4424,
+      "u_undo_traffic": 4424,
+      "x_swap_t0": 4424,
+      "x_swap_t12": 4424,
+      "x_swap_t6": 4424,
+      "x_swap_traffic": 4424,
+      "x_undo_t0": 4424,
+      "x_undo_t12": 4424,
+      "x_undo_t6": 4424,
+      "x_undo_traffic": 4424
+    }
+  },
+  "evidence": {
+    "UC4T_paths.csv.gz": "bcd56516c019150e2853f160be34d2a00864e7ea0f0f23048dd55c84ad15e4e8",
+    "UC4T_starts.jsonl": "8bd2d3beefaf055dd1fc7b096c696d7ba4f83b126a57f536146537c6717a6c4b",
+    "UC4T_worlds.csv": "0852b85f5fd7e905f1e17f142ead65c798fe5eede3bab85ebb719aab5cbe1098"
+  },
+  "pairs": 553,
+  "screened": 3072,
+  "separated": true,
+  "sources": {
+    "Documentation/Program/UC4T_protocol.md": "3e3ab5c0b7b4ff227c6c8f1338b7f1b47ea885e22c5e4229ddf22d5e6c669c0c",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/observe_uc3_remnants.py": "c4d4b784fbd41be33550db122479f0fc6f0b287d3984ad41ee55c9e979a8e129",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4p.py": "8ca4617c7fed1a58ec3ea127aa884dfe8d652b810484a5ba56ad9e9d2e9a6630",
+    "Tools/run_uc4s.py": "e705da3670b69793af9e80d61ef303393c684b97cac5a5e805a05a0b1d4394d5",
+    "Tools/run_uc4t.py": "2fe2c8a9cbea6b4c382952e04cb816028a228a5f134a344cf44eb4a2db7d24bf",
+    "Tools/uc3g_followup.py": "180c20a7cca9a6d0fbc508af75e069080d0a8fcc134e9e41be5823373c425c3c",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "77090b0517ebc7deec9124d8ed9366a98b0d35ae1ffebbd6e5062239e78255b0",
+    "Tools/uc4e_later.py": "1d11bc37b9b0d90c96e4ea8f34de98fb19be76824dabaca55464f05a9a24d65f",
+    "Tools/uc4s_select.py": "13130520e6004b5e8ff98fdad2b0897bf0f410371e45f741e84c73b3ac5067cb",
+    "Tools/units_of_change_conformance.py": "65b2a4eda73fdbfd2c22bd2c4387f19cfa4314df1bdf1824a7fa6e81e617bc3e",
+    "Tools/verify_uc3g.py": "e7808dd1eaea4521ccad9149dcbcf9b2c73e47a75f586817b86d89bf0cbd3a79",
+    "Tools/verify_uc4t.py": "9a402a9f7870073992b29b990084e4371f07fc170b91e4a33e9cea383c271b41",
+    "relational_universe_sim.py": "9f6fae9d0910fd5fded1b30bd6927a9235c9adc40838980c125c25da4074bbdb"
+  },
+  "support_verified": 2212
+}

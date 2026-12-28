@@ -25,6 +25,29 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4T_" + name,
+         "category": "uc4t_balance", "title": "UC4T " + title,
+         "description": "Matched cuts on both sides after a return hop."}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and decisions"),
+            ("starts.jsonl", "Seeds and departure states"),
+            ("paths.csv.gz", "Matched continuations and controls"),
+            ("worlds.csv", "World-level outcomes by arm and experiment"),
+            ("results.json", "Tests, calibration and hashes"),
+            ("audit.json", "Independent replay, strata and test decisions"),
+            ("recount.json", "World-level balance and structural checks"),
+            ("direction.md", "Preregistered local decision rule"),
+            ("dir.json", "Fresh cohort and policy comparisons"),
+            ("dir_starts.jsonl", "Fresh cohort starts"),
+            ("dir_paths.csv.gz", "Fresh cohort paths and references"),
+            ("dir_worlds.csv", "Fresh cohort counts by world"),
+            ("dir_check.json", "Independent policy recount"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4S_" + name,
          "category": "uc4s_return", "title": "UC4S " + title,
          "description": "Matched return hops followed by a common cut or the next local loss."}
@@ -2981,9 +3004,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4S tests whether a return hop that exchanges neighbours helps a connection survive the next loss.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4T asks whether exchanging neighbours protects both sides or shifts vulnerability.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4T — does a return exchange protect both sides?</h2>
+      <p>One unit can cut towards either end of a connection. We test both alternatives in the same worlds and count gains, losses and shifts in vulnerability.</p>
+      <p><a href="data/uc4t_balance/UC4T_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4t_balance/UC4T_illustrated.pdf">PDF</a> · <a href="data/uc4t_balance/UC4T_report.md">Results and data</a> · <a href="data/uc4t_balance/UC4T_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4S — can an exchange on the way back protect a connection?</h2>
       <p>We compare two legal returns from one departure. After a common cut or a spontaneous loss, we check whether the same edge survives and still carries traffic.</p>

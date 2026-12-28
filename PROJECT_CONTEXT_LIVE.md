@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4T — flyttes sårbarheten? (2026-12-28)
+
+UC4T viste en lokal nettogevinst når begge skadesider telte likt. I 553 verdener tålte byttet flere alternative kutt i 54, færre i 17 og flyttet sårbarheten direkte i 14. I 468 var begge utfall uendret. Straks etter kutt overlevde U–X i aktiv kjerne i 347 mot 293 av 1 106 alternativer, en fordel på 4,88 prosentpoeng. Gjennom seks endringer var det 1 099 mot 1 000 av 8 848 forløp, en fordel på 1,12 prosentpoeng. Begge testene fikk støtte. Dette gjelder valgte returer og en felles kutter. Varig beskyttelse og spontan preferanse er uavklart. En ny prøve med 322 verdener ga ingen sikker fordel for et gradbasert valg mot alltid å bytte. Neste spørsmål er hvor ofte gunstige returer oppstår spontant. [Illustrasjon](Documentation/Program/UC4T_illustrated.html) · [Fagrapport](Documentation/Program/UC4T_report.md).
+
 ## UC4S — retur med bytte ved neste lokale tap (2026-12-28)
 
 UC4S fant ingen sikker generell fordel for sen trafikk. I 440 parverdener ga bytte mot kontroll 67 mot 64 treff etter felles kutt og 58 mot 61 ved fritt tap, av 3 520 forløp per valg i hvert forsøk. Treff krevde ubrutt U–X, begge ender i aktiv 2-kjerne ved slutt og hopp langs U–X i tikk 13–24 etter tapet. I en ny prøve der A var et blad og B hadde flere naboer, holdt kjernen etter samme kutt ved U i 70 mot 58 av 162 verdener. Gjennom seks endringer holdt den i 245 mot 212 av 1 296 forløp per valg. Begge tidlige mål fikk støtte. Det viser kortvarig lokal motstand ved en bestemt skade. Varig gevinst er uavklart. Neste spørsmål er om motstand ved U kjøpes med større sårbarhet ved X. [Illustrasjon](Documentation/Program/UC4S_illustrated.html) · [Fagrapport](Documentation/Program/UC4S_report.md).

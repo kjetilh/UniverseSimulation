@@ -449,3 +449,15 @@ include = [
   "Documentation/Program/UC4S_report.md",
   "Documentation/Program/UC4S_protocol.md",
 ]
+
+[[source]]
+name = "UniverseSimulationUC4T"
+repo_path = "/srv/ops/repos/UniverseSimulation"
+source_type = "universe_experiments"
+target_subdir = "UniverseSimulation/uc4t"
+year = 2026
+delete_missing = false
+include = [
+  "Documentation/Program/UC4T_report.md",
+  "Documentation/Program/UC4T_protocol.md",
+]

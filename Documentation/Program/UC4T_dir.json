@@ -1,0 +1,174 @@
+{
+  "all": {
+    "capacity": {
+      "swap_0": 218,
+      "swap_1": 23,
+      "swap_2": 81,
+      "undo_0": 225,
+      "undo_1": 31,
+      "undo_2": 66
+    },
+    "counts": {
+      "u_swap_t0": 792,
+      "u_swap_t12": 140,
+      "u_swap_t6": 255,
+      "u_swap_traffic": 15,
+      "u_undo_t0": 584,
+      "u_undo_t12": 112,
+      "u_undo_t6": 200,
+      "u_undo_traffic": 14,
+      "x_swap_t0": 688,
+      "x_swap_t12": 214,
+      "x_swap_t6": 330,
+      "x_swap_traffic": 22,
+      "x_undo_t0": 720,
+      "x_undo_t12": 206,
+      "x_undo_t6": 300,
+      "x_undo_traffic": 36
+    },
+    "matrix": {
+      "-1,-1": 11,
+      "-1,0": 0,
+      "-1,1": 0,
+      "0,-1": 6,
+      "0,0": 268,
+      "0,1": 0,
+      "1,-1": 5,
+      "1,0": 14,
+      "1,1": 18
+    },
+    "n": 322
+  },
+  "better_than_both": false,
+  "calibration": {
+    "cost": {
+      "net": -1.0,
+      "per_world": [
+        -8,
+        -8
+      ],
+      "worlds": 322
+    },
+    "equal": {
+      "net": 0.0,
+      "per_world": [
+        0,
+        0
+      ],
+      "worlds": 322
+    },
+    "gain": {
+      "net": 1.0,
+      "per_world": [
+        8,
+        8
+      ],
+      "worlds": 322
+    },
+    "transfer": {
+      "net": 0.0,
+      "per_world": [
+        8,
+        -8
+      ],
+      "worlds": 322
+    }
+  },
+  "censored": 0,
+  "counts": {
+    "rule": {
+      "t0": 1576,
+      "t12": 358,
+      "t6": 590,
+      "traffic": 45
+    },
+    "swap": {
+      "t0": 1480,
+      "t12": 354,
+      "t6": 585,
+      "traffic": 37
+    },
+    "undo": {
+      "t0": 1304,
+      "t12": 318,
+      "t6": 500,
+      "traffic": 50
+    }
+  },
+  "degrees": {
+    "eq": 80,
+    "gt": 97,
+    "lt": 145
+  },
+  "evidence": {
+    "UC4T_dir_paths.csv.gz": "6466c27a7ac3a28f97fb53149e08ca59f983e41bb494330fb74773c034157ff8",
+    "UC4T_dir_starts.jsonl": "56fe62fd19fc8cf2ee38ad96f5d778c0674ffff74f2e63f9d76807d25be08041",
+    "UC4T_dir_worlds.csv": "cdf867a3869b8318303d71e0031dad86b657ff96d139250740c376cbeaf3015c"
+  },
+  "pairs": 322,
+  "screened": 2048,
+  "separated": true,
+  "sizes": {
+    "32": 111,
+    "64": 211
+  },
+  "sources": {
+    "Documentation/Program/UC4T_direction.md": "4f9472fcdfe83b5ffd883d5929576b18fe50af388f792090cac8e80ed1d74fe1",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/observe_uc3_remnants.py": "c4d4b784fbd41be33550db122479f0fc6f0b287d3984ad41ee55c9e979a8e129",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4p.py": "8ca4617c7fed1a58ec3ea127aa884dfe8d652b810484a5ba56ad9e9d2e9a6630",
+    "Tools/run_uc4s.py": "e705da3670b69793af9e80d61ef303393c684b97cac5a5e805a05a0b1d4394d5",
+    "Tools/run_uc4t.py": "2fe2c8a9cbea6b4c382952e04cb816028a228a5f134a344cf44eb4a2db7d24bf",
+    "Tools/uc3g_followup.py": "180c20a7cca9a6d0fbc508af75e069080d0a8fcc134e9e41be5823373c425c3c",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "77090b0517ebc7deec9124d8ed9366a98b0d35ae1ffebbd6e5062239e78255b0",
+    "Tools/uc4e_later.py": "1d11bc37b9b0d90c96e4ea8f34de98fb19be76824dabaca55464f05a9a24d65f",
+    "Tools/uc4s_select.py": "13130520e6004b5e8ff98fdad2b0897bf0f410371e45f741e84c73b3ac5067cb",
+    "Tools/uc4t_direction.py": "a251b02bfffdee7073ed4b5840e3a6a887bcc968f82c3caba0ebe18d603ecee1",
+    "Tools/units_of_change_conformance.py": "65b2a4eda73fdbfd2c22bd2c4387f19cfa4314df1bdf1824a7fa6e81e617bc3e",
+    "Tools/verify_uc3g.py": "e7808dd1eaea4521ccad9149dcbcf9b2c73e47a75f586817b86d89bf0cbd3a79",
+    "Tools/verify_uc4e.py": "4fc572196bb7ed448adaf5d4298b5c979684579d443d7360b441bd7c7ff17951",
+    "Tools/verify_uc4e_later.py": "bd128e0b48777345fd8476789b621345f3d49353a1daa31f8743c0ee523843b3",
+    "Tools/verify_uc4p.py": "aded0dfc2243d2deed6da4af9dafd9d5442f30815154d9b212c08c97def7c8a9",
+    "Tools/verify_uc4r.py": "63cfa47ab24cf90713cf66e636941c5808f629cfb2714aecc64332df95e77ee0",
+    "Tools/verify_uc4s.py": "5488086cdd452a31aaa8dbf7ac76cbb585b5e9e9106ffa33fc27eb88872bc40d",
+    "Tools/verify_uc4t.py": "9a402a9f7870073992b29b990084e4371f07fc170b91e4a33e9cea383c271b41",
+    "relational_universe_sim.py": "9f6fae9d0910fd5fded1b30bd6927a9235c9adc40838980c125c25da4074bbdb"
+  },
+  "tests": {
+    "swap": {
+      "difference": 0.018633540372670808,
+      "interval": [
+        -0.009316770186335404,
+        0.046583850931677016
+      ],
+      "p": 0.13380050659179688,
+      "signs": [
+        15,
+        300,
+        7
+      ],
+      "verdict": "unresolved"
+    },
+    "undo": {
+      "difference": 0.052795031055900624,
+      "interval": [
+        0.026397515527950312,
+        0.08229813664596274
+      ],
+      "p": 5.647540092468262e-06,
+      "signs": [
+        25,
+        295,
+        2
+      ],
+      "verdict": "gain"
+    }
+  },
+  "verified": true
+}
