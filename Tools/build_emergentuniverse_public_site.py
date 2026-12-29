@@ -25,6 +25,29 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4Z_" + name,
+         "category": "uc4z_nodes", "title": "UC4Z " + title,
+         "description": "Repeated losses with two paths that share a bottleneck or avoid it."}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and decisions"),
+            ("sampling.md", "Locked fresh cohorts"),
+            ("starts.jsonl.gz", "Screening and paired starting graphs"),
+            ("paths.jsonl.gz", "Unit trajectories and controls"),
+            ("worlds.csv", "Paired outcomes by world"),
+            ("results.json", "Tests, references and digests"),
+            ("audit.json", "Independent trajectory recount"),
+            ("rep_starts.jsonl.gz", "Independent starting graphs"),
+            ("rep_paths.jsonl.gz", "Independent trajectories and controls"),
+            ("rep_worlds.csv", "Independent per-world counts"),
+            ("rep_results.json", "Independent tests and digests"),
+            ("rep_audit.json", "Independent repeat verification"),
+            ("analysis.json", "Stage counts and sensitivity checks"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4Y_" + name,
          "category": "uc4y_cycles", "title": "UC4Y " + title,
          "description": "Traffic through three losses with one versus two edge-disjoint paths."}
@@ -3122,9 +3145,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4Y tests whether an extra route sustains traffic across repeated losses.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4Z tests whether two paths work better when they avoid a shared node.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4Z — do two paths need separate intermediate nodes?</h2>
+      <p>Two routes without a shared intermediate node sustained traffic through two losses more often than two routes through a common bottleneck. The result repeated in fresh worlds. Three cycles remain unresolved.</p>
+      <p><a href="data/uc4z_nodes/UC4Z_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4z_nodes/UC4Z_illustrated.pdf">PDF</a> · <a href="data/uc4z_nodes/UC4Z_report.md">Results and data</a> · <a href="data/uc4z_nodes/UC4Z_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4Y — does a second path keep traffic moving?</h2>
       <p>We compare paired arrivals with identical shortest paths and follow actual unit crossings through three successive losses.</p>

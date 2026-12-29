@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4Z — to veier med og uten felles mellomnode (2026-12-29)
+
+I UC4Z klarte trafikken to sykluser oftere med adskilte veier enn med felles mellomnode. Første prøve ga 917 mot 655 av 18 752 forløp per variant. Gjentakelsen ga 998 mot 684 av 20 032. Fordelen ved to sykluser besto kravene i begge prøver. Ved tre sykluser var det 88 mot 69 i første prøve og 82 mot 78 i gjentakelsen. Fordelen ved tre sykluser er uavklart i begge prøver. I 293 og 313 nye verdener holdt vi antall kantdisjunkte veier likt. Startgrafene skilte seg ved ett lovlig valg av medflyttet nabo. Neste spørsmål er om en vei utenom gjør det lettere å bygge en ny rute mens trafikken går. [Illustrasjon](Documentation/Program/UC4Z_illustrated.html) · [Fagrapport](Documentation/Program/UC4Z_report.md) · [Protokoll](Documentation/Program/UC4Z_protocol.md)
+
 ## UC4Y — trafikk gjennom gjentatte tap (2026-12-29)
 
 I UC4Y overlevde trafikken to sykluser omtrent dobbelt så ofte med to uavhengige veier som med én. I første prøve klarte 496 mot 245 av 14 272 forløp per variant to sykluser. I gjentakelsen var det 460 mot 224 av 13 952. Fordelen ved to sykluser besto begge testene. For tre sykluser var det 39 mot 13 i første prøve og 32 mot 16 i gjentakelsen. Fordelen ved tre sykluser er uavklart fordi den ikke besto den forhåndsbestemte fortegnstesten i gjentakelsen. Veiene kunne dele noder, men ingen forbindelser. Flere beholdt kontakt etter første tur. Neste test bør holde antall veier likt og variere om de deler en sårbar node. [Illustrasjon](Documentation/Program/UC4Y_illustrated.html) · [Fagrapport](Documentation/Program/UC4Y_report.md) · [Protokoll](Documentation/Program/UC4Y_protocol.md)
