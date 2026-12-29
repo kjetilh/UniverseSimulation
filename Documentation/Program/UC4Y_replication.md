@@ -1,0 +1,5 @@
+# UC4Y – uavhengig gjentakelse
+
+Låst etter at begge avgjørelser i første utvalg var kjent, før nye verdener. Første utvalg ga 496 mot 245 og 39 mot 13. Det siste tallet gjør det viktig å teste om utslaget gjentar seg. Ingen sammenslåing, endring i terskler eller etterfylling. Begge utfall avgjøres på nytt med nøyaktig samme metode, kontroller og antall frø. Bruk 309050000000 + 100000 N + i og navn z{N}-{i:04d} i stedet for y, også i strømmer. Erstatt bare den kontrollerte størrelsen 223 med kontroll mot faktisk nytt antall og lagre nye resultater med rep_ i arkivet. Et mål regnes som gjentatt bare ved to maskinelle avgjørelser gain, inkludert samme retning i begge blokker i den nye prøven.
+
+Beskrivende tillegg etter første resultater, uten å påvirke avgjørelsene. Del opp i første tur, kontakt etter det påfølgende tapet og ny tur gitt slik kontakt. Rapporter også begge og tre turer der ingen tidligere kuttkant gjenoppstår, og utvalget med like grader for de flyttede naboene. Et betinget resultat er ikke et nytt randomisert par.
