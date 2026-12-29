@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4W — reparasjon og spredning (2026-12-29)
+
+UC4W fant oftere lokal reparasjon og litt sjeldnere ny beskyttelse hos naboen. I den større prøven nådde tidligere robuste kjerner full beskyttelse innen 12 endringer i 26,16 % mot 20,30 % i kontrollen etter samme kutt og lik sårbarhet. Faste naboforbindelser fikk beskyttelse i 14,45 % mot 16,00 %. Begge forskjellene besto de låste testene. En strengere etteranalyse med krav om omvei ga 309 mot 310 treff. Bare sju verdener mistet skår i begge varianter. Vi har ikke vist bedre reparasjon når begge mister beskyttelse, eller at gevinst i kjernen skjer på bekostning av naboen. Neste prøve bør måle faktisk trafikk på en omvei etter at begge kjerner har mistet vern. [Illustrasjon](Documentation/Program/UC4W_illustrated.html) · [Fagrapport](Documentation/Program/UC4W_report.md).
+
 ## UC4V — mer tid eller flere gunstige bytter? (2026-12-28)
 
 UC4V fant lengre levetid, men lavere beregnet sannsynlighet for et nytt gunstig bytte på samme forbindelse. I to prøver med 97 og 82 parverdener varte kjernen med gunstig startbytte i snitt 2,40 og 2,10 flere endringer innen 24. Per million felles levende endringer var forventet antall nye forbedringer 0,48 mot 17,36 og 0,50 mot 11,31 (bytte mot gjenoppretting). Også forventet antall per startet bane falt i begge prøver. Bare to nye gunstige bytter ble faktisk observert, ett i hver arm totalt. Alle 179 startbytter tålte allerede begge prøvekuttene. Resultatet gjelder to andre naboer på samme kant, ikke vekst i resten av grafen. Neste prøve bør følge reparasjon fra likt tap av beskyttelse og undersøke nabokanter. [Illustrasjon](Documentation/Program/UC4V_illustrated.html) · [Fagrapport](Documentation/Program/UC4V_report.md).

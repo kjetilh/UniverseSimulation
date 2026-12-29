@@ -25,6 +25,35 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4W_" + name,
+         "category": "uc4w_repair", "title": "UC4W " + title,
+         "description": "Matched damage and changes in neighboring edges under UC3."}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and decisions"),
+            ("sampling.md", "Locked fresh cohorts"),
+            ("0_starts.jsonl", "First block of fresh worlds"),
+            ("1_starts.jsonl", "Second block of fresh worlds"),
+            ("cases.json", "Paired cuts, fixed probes and eligibility"),
+            ("paths.jsonl.gz", "Observed histories and controls"),
+            ("worlds.csv", "Paired outcomes by world"),
+            ("results.json", "Tests, measured references and digests"),
+            ("audit.json", "Independent recount and diagnostics"),
+            ("replication.md", "Independent replication plan"),
+            ("rep_0_starts.jsonl", "Replication first block"),
+            ("rep_1_starts.jsonl", "Replication second block"),
+            ("rep_cases.json", "Replication eligibility"),
+            ("rep_paths.jsonl.gz", "Replication histories and references"),
+            ("rep_worlds.csv", "Replication outcomes by world"),
+            ("rep_results.json", "Replication tests and digests"),
+            ("rep_audit.json", "Replication recount"),
+            ("mechanism.json", "Bud, persistence and damage diagnostics"),
+            ("overlap.json", "Exploratory analysis of shared worlds"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4V_" + name,
          "category": "uc4v_renewal", "title": "UC4V " + title,
          "description": "Two-step recurrence, paired exposure and extra lifetime under UC3."}
@@ -3050,9 +3079,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4V separates recurrence per change from extra lifetime.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4W tests local repair and protection on adjacent edges.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4W — do robust structures recover and protect their neighbors?</h2>
+      <p>We follow paired cores after matched damage and measure protection of fixed neighboring edges.</p>
+      <p><a href="data/uc4w_repair/UC4W_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4w_repair/UC4W_illustrated.pdf">PDF</a> · <a href="data/uc4w_repair/UC4W_report.md">Results and data</a> · <a href="data/uc4w_repair/UC4W_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4V — do favorable exchanges encourage new exchanges?</h2>
       <p>We compare recurrence during equal exposure and additional time alive in two independent samples.</p>

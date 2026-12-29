@@ -1,0 +1,368 @@
+{
+  "examples": {
+    "R_swap": {
+      "observation": {
+        "attempts": 19,
+        "center": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "detail": {
+          "d": 1,
+          "event": [
+            true,
+            "bud",
+            5,
+            36,
+            37,
+            9,
+            37,
+            null,
+            "bud"
+          ],
+          "occupied": 1,
+          "rejoined": 0
+        },
+        "first": 2,
+        "seq": [
+          0,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "trace": "9023c44464311e8b333e9a4d0d950c74ba6da52c69290a941732777986414f9c"
+      },
+      "rep": 5,
+      "world": "w32-4240"
+    },
+    "R_undo": {
+      "observation": {
+        "attempts": 19,
+        "center": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "detail": {
+          "d": 0,
+          "event": [
+            true,
+            "bud",
+            1,
+            3,
+            41,
+            32,
+            41,
+            null,
+            "bud"
+          ],
+          "occupied": 1,
+          "rejoined": 0
+        },
+        "first": 11,
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          3
+        ],
+        "trace": "d8cac46f9429c72f0efa30ec601230806265190575cd749e7ca900596deed131"
+      },
+      "rep": 5,
+      "world": "w32-4240"
+    },
+    "S_swap": {
+      "observation": {
+        "attempts": 22,
+        "center": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "detail": {
+          "d": 0,
+          "event": [
+            true,
+            "bud",
+            4,
+            30,
+            46,
+            36,
+            46,
+            null,
+            "bud"
+          ],
+          "occupied": 0,
+          "without": 1
+        },
+        "first": 8,
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "trace": "ca85feb8ff8eb750744d9ee5f45a55374662a786bbaf3ccb68a9bb455a36af83"
+      },
+      "rep": 22,
+      "world": "w32-4146"
+    },
+    "S_undo": {
+      "observation": {
+        "attempts": 22,
+        "center": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "detail": {
+          "d": 0,
+          "event": [
+            true,
+            "bud",
+            4,
+            30,
+            46,
+            36,
+            46,
+            null,
+            "bud"
+          ],
+          "occupied": 0,
+          "without": 1
+        },
+        "first": 8,
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "trace": "e6db050906d63ee74b097d286bd194ed8e78b9debfdfb22043fe0c18862edec9"
+      },
+      "rep": 22,
+      "world": "w32-4146"
+    }
+  },
+  "initial_neighbors": {
+    "00": 188,
+    "11": 356
+  },
+  "pin": "256cb394579d0a7e37372b7597a3d716249a6d78",
+  "references": {
+    "R_null_swap": 0,
+    "R_null_undo": 0,
+    "R_positive_swap": 3360,
+    "R_positive_undo": 3360,
+    "S_null_swap": 0,
+    "S_null_undo": 0,
+    "S_positive_swap": 4256,
+    "S_positive_undo": 4256
+  },
+  "results": {
+    "R": {
+      "counts": {
+        "swap_by_bud": 782,
+        "swap_by_slide": 97,
+        "swap_center": 817,
+        "swap_d": 587,
+        "swap_hit": 879,
+        "swap_hold": 501,
+        "swap_joint": 815,
+        "swap_lost": 2124,
+        "swap_on12": 235,
+        "swap_rejoined": 6,
+        "swap_time": 16689,
+        "undo_by_bud": 602,
+        "undo_by_slide": 80,
+        "undo_center": 636,
+        "undo_d": 431,
+        "undo_hit": 682,
+        "undo_hold": 408,
+        "undo_joint": 636,
+        "undo_lost": 2288,
+        "undo_on12": 201,
+        "undo_rejoined": 7,
+        "undo_time": 16507
+      },
+      "subgroups": {
+        "block0": {
+          "hits": [
+            477,
+            368
+          ],
+          "worlds": 54
+        },
+        "block1": {
+          "hits": [
+            402,
+            314
+          ],
+          "worlds": 51
+        },
+        "both": {
+          "hits": [
+            39,
+            38
+          ],
+          "worlds": 7
+        },
+        "matched": {
+          "hits": [
+            879,
+            682
+          ],
+          "worlds": 105
+        },
+        "score0": {
+          "hits": [
+            589,
+            463
+          ],
+          "worlds": 79
+        },
+        "score1": {
+          "hits": [
+            290,
+            219
+          ],
+          "worlds": 26
+        }
+      },
+      "verdict": "gain",
+      "worlds": 105
+    },
+    "S": {
+      "counts": {
+        "swap_by_bud": 430,
+        "swap_by_slide": 185,
+        "swap_center": 342,
+        "swap_hit": 615,
+        "swap_hold": 430,
+        "swap_joint": 574,
+        "swap_lost": 2197,
+        "swap_occupied": 252,
+        "swap_on12": 273,
+        "swap_time": 32725,
+        "swap_without": 542,
+        "undo_by_bud": 473,
+        "undo_by_slide": 208,
+        "undo_center": 358,
+        "undo_hit": 681,
+        "undo_hold": 467,
+        "undo_joint": 626,
+        "undo_lost": 2088,
+        "undo_occupied": 283,
+        "undo_on12": 308,
+        "undo_time": 33628,
+        "undo_without": 632
+      },
+      "subgroups": {
+        "block0": {
+          "hits": [
+            330,
+            358
+          ],
+          "worlds": 67
+        },
+        "block1": {
+          "hits": [
+            285,
+            323
+          ],
+          "worlds": 66
+        }
+      },
+      "verdict": "loss",
+      "worlds": 133
+    }
+  },
+  "rows": 22848,
+  "verified": true,
+  "with_neighbors": 220
+}

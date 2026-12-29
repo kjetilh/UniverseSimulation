@@ -1,0 +1,368 @@
+{
+  "examples": {
+    "R_swap": {
+      "observation": {
+        "attempts": 25,
+        "center": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "detail": {
+          "d": 0,
+          "event": [
+            true,
+            "slide",
+            1,
+            41,
+            44,
+            58,
+            null,
+            null,
+            "slide"
+          ],
+          "occupied": 0,
+          "rejoined": 0
+        },
+        "first": 4,
+        "seq": [
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0,
+          0,
+          3
+        ],
+        "trace": "4c18fff1ff0ee47535350676a10f47eb7ac58aa529111de95a7ea8157909fc0b"
+      },
+      "rep": 7,
+      "world": "w32-0015"
+    },
+    "R_undo": {
+      "observation": {
+        "attempts": 35,
+        "center": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "detail": {
+          "d": 0,
+          "event": [
+            true,
+            "slide",
+            1,
+            41,
+            44,
+            58,
+            null,
+            null,
+            "slide"
+          ],
+          "occupied": 0,
+          "rejoined": 0
+        },
+        "first": 3,
+        "seq": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "trace": "2cea9d8251a7da0c9090b052024687a025b5d41b683eebdd8faaeb73128d22a9"
+      },
+      "rep": 5,
+      "world": "w32-0015"
+    },
+    "S_swap": {
+      "observation": {
+        "attempts": 21,
+        "center": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "detail": {
+          "d": 0,
+          "event": [
+            true,
+            "slide",
+            3,
+            42,
+            40,
+            9,
+            null,
+            null,
+            "slide"
+          ],
+          "occupied": 1,
+          "without": 1
+        },
+        "first": 5,
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "trace": "115b109378ce4a5c5993e9020ee35203dcb7c2303616056ce00234655d71843e"
+      },
+      "rep": 1,
+      "world": "w32-0008"
+    },
+    "S_undo": {
+      "observation": {
+        "attempts": 26,
+        "center": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "detail": {
+          "d": 0,
+          "event": [
+            true,
+            "slide",
+            3,
+            42,
+            40,
+            49,
+            null,
+            null,
+            "slide"
+          ],
+          "occupied": 1,
+          "without": 1
+        },
+        "first": 2,
+        "seq": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "trace": "fee184b20c0667f01b5c4de4365d1ec5cf673ac9b05947690f80281c8e3dd5db"
+      },
+      "rep": 5,
+      "world": "w32-0008"
+    }
+  },
+  "initial_neighbors": {
+    "00": 106,
+    "11": 246
+  },
+  "pin": "1543c25aa0417fefc2645f057b48e7ee55dcb9aa",
+  "references": {
+    "R_null_swap": 0,
+    "R_null_undo": 0,
+    "R_positive_swap": 1792,
+    "R_positive_undo": 1792,
+    "S_null_swap": 0,
+    "S_null_undo": 0,
+    "S_positive_swap": 2368,
+    "S_positive_undo": 2368
+  },
+  "results": {
+    "R": {
+      "counts": {
+        "swap_by_bud": 447,
+        "swap_by_slide": 52,
+        "swap_center": 469,
+        "swap_d": 356,
+        "swap_hit": 499,
+        "swap_hold": 277,
+        "swap_joint": 467,
+        "swap_lost": 1148,
+        "swap_on12": 113,
+        "swap_rejoined": 5,
+        "swap_time": 8640,
+        "undo_by_bud": 319,
+        "undo_by_slide": 55,
+        "undo_center": 351,
+        "undo_d": 244,
+        "undo_hit": 374,
+        "undo_hold": 229,
+        "undo_joint": 349,
+        "undo_lost": 1234,
+        "undo_on12": 112,
+        "undo_rejoined": 5,
+        "undo_time": 8775
+      },
+      "subgroups": {
+        "block0": {
+          "hits": [
+            275,
+            196
+          ],
+          "worlds": 31
+        },
+        "block1": {
+          "hits": [
+            224,
+            178
+          ],
+          "worlds": 25
+        },
+        "both": {
+          "hits": [
+            9,
+            14
+          ],
+          "worlds": 3
+        },
+        "matched": {
+          "hits": [
+            499,
+            374
+          ],
+          "worlds": 56
+        },
+        "score0": {
+          "hits": [
+            383,
+            277
+          ],
+          "worlds": 48
+        },
+        "score1": {
+          "hits": [
+            116,
+            97
+          ],
+          "worlds": 8
+        }
+      },
+      "verdict": "insufficient",
+      "worlds": 56
+    },
+    "S": {
+      "counts": {
+        "swap_by_bud": 257,
+        "swap_by_slide": 130,
+        "swap_center": 205,
+        "swap_hit": 387,
+        "swap_hold": 267,
+        "swap_joint": 360,
+        "swap_lost": 1193,
+        "swap_occupied": 159,
+        "swap_on12": 182,
+        "swap_time": 18247,
+        "swap_without": 346,
+        "undo_by_bud": 250,
+        "undo_by_slide": 162,
+        "undo_center": 218,
+        "undo_hit": 412,
+        "undo_hold": 279,
+        "undo_joint": 373,
+        "undo_lost": 1154,
+        "undo_occupied": 189,
+        "undo_on12": 175,
+        "undo_time": 18576,
+        "undo_without": 370
+      },
+      "subgroups": {
+        "block0": {
+          "hits": [
+            193,
+            203
+          ],
+          "worlds": 36
+        },
+        "block1": {
+          "hits": [
+            194,
+            209
+          ],
+          "worlds": 38
+        }
+      },
+      "verdict": "unresolved",
+      "worlds": 74
+    }
+  },
+  "rows": 12480,
+  "verified": true,
+  "with_neighbors": 130
+}
