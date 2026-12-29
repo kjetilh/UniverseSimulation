@@ -25,6 +25,31 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC5A_" + name,
+         "category": "uc5a_transfer", "title": "UC5A " + title,
+         "description": "Does a link left by one unit help a different unit arrive after loss?"}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and decisions"),
+            ("sampling.md", "Locked fresh cohorts"),
+            ("natural.json", "Unforced transfer counts and digests"),
+            ("natural.jsonl.gz", "Unforced histories with loss and arrival records"),
+            ("a_starts.jsonl.gz", "Screening and paired starting graphs"),
+            ("a_paths.jsonl.gz", "Unit trajectories and controls"),
+            ("a_worlds.csv", "Paired outcomes by world"),
+            ("a_results.json", "Tests, references and digests"),
+            ("a_audit.json", "Independent trajectory recount"),
+            ("b_starts.jsonl.gz", "Independent starting graphs"),
+            ("b_paths.jsonl.gz", "Independent trajectories and controls"),
+            ("b_worlds.csv", "Independent per-world counts"),
+            ("b_results.json", "Independent tests and digests"),
+            ("b_audit.json", "Independent repeat verification"),
+            ("analysis.json", "Stage counts and sensitivity checks"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4Z_" + name,
          "category": "uc4z_nodes", "title": "UC4Z " + title,
          "description": "Repeated losses with two paths that share a bottleneck or avoid it."}
@@ -3145,9 +3170,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4Z tests whether two paths work better when they avoid a shared node.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC5A asks whether one unit can leave a link that helps another arrive after a loss.</p>
   </header>
   <main>
+    <section>
+      <h2>UC5A — can one unit leave a useful connection for another?</h2>
+      <p>After the same cut, a designated second unit reached the target more often when the first left an extra two-hop route. Both variants already had a route of that length. The effect of intermediate node degree remains unresolved.</p>
+      <p><a href="data/uc5a_transfer/UC5A_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc5a_transfer/UC5A_illustrated.pdf">PDF</a> · <a href="data/uc5a_transfer/UC5A_report.md">Results and data</a> · <a href="data/uc5a_transfer/UC5A_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4Z — do two paths need separate intermediate nodes?</h2>
       <p>Two routes without a shared intermediate node sustained traffic through two losses more often than two routes through a common bottleneck. The result repeated in fresh worlds. Three cycles remain unresolved.</p>

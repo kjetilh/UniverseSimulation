@@ -1,0 +1,1498 @@
+{
+  "code": "2366de6e95041b7c72b6ec59334564f340d6723b18d11a0229bab3bc1a6873d6",
+  "samples": [
+    {
+      "degree": {
+        "all": {
+          "b": {
+            "hit": 2016,
+            "inherit": 558,
+            "no_actor": 285,
+            "no_repair": 1870,
+            "other": 1458,
+            "restored": 45,
+            "unchanged_by_A_after_loss": 114,
+            "within12": 940,
+            "within24": 1541
+          },
+          "c": {
+            "hit": 1869,
+            "inherit": 514,
+            "no_actor": 248,
+            "no_repair": 1718,
+            "other": 1355,
+            "restored": 58,
+            "unchanged_by_A_after_loss": 81,
+            "within12": 853,
+            "within24": 1429
+          },
+          "per_arm": 4672,
+          "worlds": 146
+        },
+        "equal_capacity": {
+          "b": {
+            "hit": 1944,
+            "inherit": 546,
+            "no_actor": 275,
+            "no_repair": 1802,
+            "other": 1398,
+            "restored": 44,
+            "within12": 905,
+            "within24": 1485
+          },
+          "c": {
+            "hit": 1798,
+            "inherit": 498,
+            "no_actor": 240,
+            "no_repair": 1650,
+            "other": 1300,
+            "restored": 56,
+            "within12": 821,
+            "within24": 1374
+          },
+          "per_arm": 4544,
+          "worlds": 142
+        },
+        "equal_degree": {
+          "b": {
+            "hit": 0,
+            "inherit": 0,
+            "no_actor": 0,
+            "no_repair": 0,
+            "other": 0,
+            "restored": 0,
+            "within12": 0,
+            "within24": 0
+          },
+          "c": {
+            "hit": 0,
+            "inherit": 0,
+            "no_actor": 0,
+            "no_repair": 0,
+            "other": 0,
+            "restored": 0,
+            "within12": 0,
+            "within24": 0
+          },
+          "per_arm": 0,
+          "worlds": 0
+        },
+        "sizes": {
+          "32": {
+            "b": {
+              "hit": 545,
+              "inherit": 144,
+              "no_actor": 90,
+              "no_repair": 510,
+              "other": 401,
+              "restored": 8,
+              "within12": 281,
+              "within24": 438
+            },
+            "c": {
+              "hit": 503,
+              "inherit": 126,
+              "no_actor": 87,
+              "no_repair": 449,
+              "other": 377,
+              "restored": 11,
+              "within12": 259,
+              "within24": 405
+            },
+            "per_arm": 1152,
+            "worlds": 36
+          },
+          "64": {
+            "b": {
+              "hit": 1471,
+              "inherit": 414,
+              "no_actor": 195,
+              "no_repair": 1360,
+              "other": 1057,
+              "restored": 37,
+              "within12": 659,
+              "within24": 1103
+            },
+            "c": {
+              "hit": 1366,
+              "inherit": 388,
+              "no_actor": 161,
+              "no_repair": 1269,
+              "other": 978,
+              "restored": 47,
+              "within12": 594,
+              "within24": 1024
+            },
+            "per_arm": 3520,
+            "worlds": 110
+          }
+        },
+        "test": {
+          "blocks": [
+            -0.0009615384615384616,
+            0.057484567901234566
+          ],
+          "diff": 0.03146404109589041,
+          "groups": [
+            18,
+            47,
+            18,
+            63
+          ],
+          "interval": [
+            0.009203767123287672,
+            0.053082191780821915
+          ],
+          "p": 0.0025587348996300068,
+          "signs": [
+            86,
+            10,
+            50
+          ],
+          "verdict": "unresolved"
+        }
+      },
+      "example": {
+        "start": {
+          "actor": 1,
+          "attempts": 145,
+          "b": 38,
+          "block": 0,
+          "c": 29,
+          "end": "4ef04aebbd90d4158da5124df0ed927d3521a3b3efd090b904ab6f91e012bdb9",
+          "equal_degree": false,
+          "i": 16,
+          "kind": "extra",
+          "n": 32,
+          "options": [
+            [
+              49,
+              0,
+              38,
+              5,
+              48
+            ],
+            [
+              49,
+              0,
+              38,
+              29,
+              48
+            ],
+            [
+              49,
+              0,
+              38,
+              40,
+              48
+            ]
+          ],
+          "receiver": 0,
+          "seed": 309103200016,
+          "state": {
+            "attempts": 145,
+            "edges": [
+              [
+                1,
+                29
+              ],
+              [
+                1,
+                38
+              ],
+              [
+                1,
+                46
+              ],
+              [
+                1,
+                47
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                14
+              ],
+              [
+                5,
+                21
+              ],
+              [
+                6,
+                29
+              ],
+              [
+                6,
+                38
+              ],
+              [
+                6,
+                40
+              ],
+              [
+                6,
+                49
+              ],
+              [
+                9,
+                17
+              ],
+              [
+                9,
+                29
+              ],
+              [
+                21,
+                27
+              ],
+              [
+                29,
+                31
+              ],
+              [
+                38,
+                46
+              ],
+              [
+                38,
+                48
+              ],
+              [
+                38,
+                50
+              ],
+              [
+                48,
+                49
+              ],
+              [
+                48,
+                50
+              ]
+            ],
+            "next_node_id": 51,
+            "nodes": [
+              1,
+              5,
+              6,
+              9,
+              14,
+              17,
+              21,
+              27,
+              29,
+              31,
+              38,
+              40,
+              46,
+              47,
+              48,
+              49,
+              50
+            ],
+            "ticks": 78,
+            "units": [
+              50,
+              6
+            ]
+          },
+          "ticks": 78,
+          "u": 49,
+          "v": 6,
+          "w": 48,
+          "world": "309100000000-32-00016",
+          "x": 50
+        },
+        "trial": {
+          "i": 17,
+          "mode": "free",
+          "paths": [
+            {
+              "attempts": 2,
+              "events": [
+                [
+                  0,
+                  "collapse",
+                  50,
+                  38,
+                  48
+                ],
+                [
+                  0,
+                  "slide",
+                  38,
+                  49,
+                  46
+                ]
+              ],
+              "metrics": {
+                "hit": 1,
+                "inherit": 1,
+                "no_actor": 1,
+                "no_repair": 1,
+                "restored": 0,
+                "within12": 1,
+                "within24": 1
+              },
+              "stop": "hit"
+            },
+            {
+              "attempts": 81,
+              "events": [
+                [
+                  0,
+                  "collapse",
+                  50,
+                  38,
+                  48
+                ],
+                [
+                  0,
+                  "slide",
+                  38,
+                  48,
+                  1
+                ],
+                [
+                  0,
+                  "slide",
+                  48,
+                  38,
+                  49
+                ],
+                [
+                  1,
+                  "cut",
+                  6,
+                  38,
+                  null
+                ],
+                [
+                  0,
+                  "slide",
+                  38,
+                  48,
+                  46
+                ],
+                [
+                  1,
+                  "slide",
+                  38,
+                  49,
+                  48
+                ],
+                [
+                  1,
+                  "slide",
+                  49,
+                  48,
+                  38
+                ],
+                [
+                  0,
+                  "bud",
+                  48,
+                  51,
+                  46
+                ],
+                [
+                  1,
+                  "cut",
+                  48,
+                  51,
+                  null
+                ],
+                [
+                  1,
+                  "bud",
+                  51,
+                  52,
+                  46
+                ],
+                [
+                  0,
+                  "bud",
+                  51,
+                  53,
+                  52
+                ],
+                [
+                  0,
+                  "bud",
+                  53,
+                  54,
+                  52
+                ],
+                [
+                  1,
+                  "slide",
+                  52,
+                  54,
+                  46
+                ],
+                [
+                  1,
+                  "cut",
+                  54,
+                  53,
+                  null
+                ],
+                [
+                  0,
+                  "bud",
+                  54,
+                  55,
+                  52
+                ],
+                [
+                  0,
+                  "bud",
+                  55,
+                  56,
+                  54
+                ],
+                [
+                  1,
+                  "collapse",
+                  53,
+                  51,
+                  52
+                ],
+                [
+                  0,
+                  "collapse",
+                  56,
+                  54,
+                  55
+                ],
+                [
+                  1,
+                  "slide",
+                  51,
+                  46,
+                  52
+                ],
+                [
+                  1,
+                  "cut",
+                  46,
+                  54,
+                  null
+                ],
+                [
+                  0,
+                  "bud",
+                  54,
+                  57,
+                  55
+                ],
+                [
+                  1,
+                  "slide",
+                  54,
+                  57,
+                  52
+                ],
+                [
+                  0,
+                  "slide",
+                  57,
+                  54,
+                  52
+                ],
+                [
+                  0,
+                  "slide",
+                  54,
+                  57,
+                  52
+                ],
+                [
+                  0,
+                  "cut",
+                  57,
+                  54,
+                  null
+                ],
+                [
+                  1,
+                  "bud",
+                  57,
+                  58,
+                  52
+                ],
+                [
+                  1,
+                  "cut",
+                  58,
+                  57,
+                  null
+                ],
+                [
+                  1,
+                  "cut",
+                  57,
+                  55,
+                  null
+                ],
+                [
+                  1,
+                  "slide",
+                  55,
+                  52,
+                  54
+                ],
+                [
+                  1,
+                  "slide",
+                  52,
+                  46,
+                  54
+                ],
+                [
+                  1,
+                  "bud",
+                  46,
+                  59,
+                  54
+                ],
+                [
+                  1,
+                  "cut",
+                  59,
+                  46,
+                  null
+                ],
+                [
+                  0,
+                  "slide",
+                  54,
+                  59,
+                  46
+                ],
+                [
+                  1,
+                  "bud",
+                  46,
+                  60,
+                  1
+                ],
+                [
+                  1,
+                  "bud",
+                  60,
+                  61,
+                  46
+                ],
+                [
+                  1,
+                  "collapse",
+                  61,
+                  60,
+                  46
+                ],
+                [
+                  0,
+                  "cut",
+                  59,
+                  54,
+                  null
+                ],
+                [
+                  1,
+                  "cut",
+                  60,
+                  1,
+                  null
+                ],
+                [
+                  1,
+                  "slide",
+                  1,
+                  29,
+                  48
+                ],
+                [
+                  1,
+                  "slide",
+                  29,
+                  9,
+                  49
+                ],
+                [
+                  1,
+                  "slide",
+                  9,
+                  49,
+                  29
+                ],
+                [
+                  1,
+                  "slide",
+                  49,
+                  29,
+                  9
+                ],
+                [
+                  1,
+                  "slide",
+                  29,
+                  9,
+                  48
+                ],
+                [
+                  1,
+                  "slide",
+                  9,
+                  17,
+                  48
+                ],
+                [
+                  1,
+                  "slide",
+                  17,
+                  9,
+                  48
+                ],
+                [
+                  1,
+                  "slide",
+                  9,
+                  48,
+                  29
+                ],
+                [
+                  1,
+                  "slide",
+                  48,
+                  38,
+                  49
+                ],
+                [
+                  1,
+                  "slide",
+                  38,
+                  49,
+                  48
+                ]
+              ],
+              "metrics": {
+                "hit": 0,
+                "inherit": 0,
+                "no_actor": 0,
+                "no_repair": 0,
+                "restored": 0,
+                "within12": 0,
+                "within24": 0
+              },
+              "stop": "limit"
+            }
+          ],
+          "world": "309100000000-32-00016"
+        }
+      },
+      "extra": {
+        "all": {
+          "b": {
+            "hit": 4744,
+            "inherit": 1420,
+            "no_actor": 661,
+            "no_repair": 4111,
+            "other": 3324,
+            "restored": 111,
+            "unchanged_by_A_after_loss": 250,
+            "within12": 2444,
+            "within24": 3768
+          },
+          "c": {
+            "hit": 3411,
+            "inherit": 205,
+            "no_actor": 419,
+            "no_repair": 2750,
+            "other": 3206,
+            "restored": 21,
+            "unchanged_by_A_after_loss": 16,
+            "within12": 1500,
+            "within24": 2522
+          },
+          "per_arm": 9152,
+          "worlds": 286
+        },
+        "equal_capacity": {
+          "b": {
+            "hit": 2624,
+            "inherit": 759,
+            "no_actor": 413,
+            "no_repair": 2289,
+            "other": 1865,
+            "restored": 59,
+            "within12": 1318,
+            "within24": 2076
+          },
+          "c": {
+            "hit": 2023,
+            "inherit": 181,
+            "no_actor": 282,
+            "no_repair": 1674,
+            "other": 1842,
+            "restored": 17,
+            "within12": 899,
+            "within24": 1497
+          },
+          "per_arm": 4800,
+          "worlds": 150
+        },
+        "equal_degree": {
+          "b": {
+            "hit": 742,
+            "inherit": 219,
+            "no_actor": 107,
+            "no_repair": 648,
+            "other": 523,
+            "restored": 14,
+            "within12": 374,
+            "within24": 595
+          },
+          "c": {
+            "hit": 512,
+            "inherit": 47,
+            "no_actor": 57,
+            "no_repair": 403,
+            "other": 465,
+            "restored": 3,
+            "within12": 212,
+            "within24": 360
+          },
+          "per_arm": 1408,
+          "worlds": 44
+        },
+        "sizes": {
+          "32": {
+            "b": {
+              "hit": 1702,
+              "inherit": 487,
+              "no_actor": 239,
+              "no_repair": 1491,
+              "other": 1215,
+              "restored": 43,
+              "within12": 910,
+              "within24": 1376
+            },
+            "c": {
+              "hit": 1222,
+              "inherit": 82,
+              "no_actor": 151,
+              "no_repair": 1006,
+              "other": 1140,
+              "restored": 7,
+              "within12": 555,
+              "within24": 927
+            },
+            "per_arm": 3008,
+            "worlds": 94
+          },
+          "64": {
+            "b": {
+              "hit": 3042,
+              "inherit": 933,
+              "no_actor": 422,
+              "no_repair": 2620,
+              "other": 2109,
+              "restored": 68,
+              "within12": 1534,
+              "within24": 2392
+            },
+            "c": {
+              "hit": 2189,
+              "inherit": 123,
+              "no_actor": 268,
+              "no_repair": 1744,
+              "other": 2066,
+              "restored": 14,
+              "within12": 945,
+              "within24": 1595
+            },
+            "per_arm": 6144,
+            "worlds": 192
+          }
+        },
+        "test": {
+          "blocks": [
+            0.14619755244755245,
+            0.1451048951048951
+          ],
+          "diff": 0.14565122377622378,
+          "groups": [
+            43,
+            100,
+            51,
+            92
+          ],
+          "interval": [
+            0.13068181818181818,
+            0.16062062937062938
+          ],
+          "p": 7.805875479381473e-49,
+          "signs": [
+            248,
+            15,
+            23
+          ],
+          "verdict": "gain"
+        }
+      }
+    },
+    {
+      "degree": {
+        "all": {
+          "b": {
+            "hit": 2187,
+            "inherit": 636,
+            "no_actor": 296,
+            "no_repair": 1993,
+            "other": 1551,
+            "restored": 41,
+            "unchanged_by_A_after_loss": 104,
+            "within12": 999,
+            "within24": 1663
+          },
+          "c": {
+            "hit": 1958,
+            "inherit": 487,
+            "no_actor": 244,
+            "no_repair": 1766,
+            "other": 1471,
+            "restored": 57,
+            "unchanged_by_A_after_loss": 77,
+            "within12": 859,
+            "within24": 1473
+          },
+          "per_arm": 4864,
+          "worlds": 152
+        },
+        "equal_capacity": {
+          "b": {
+            "hit": 2162,
+            "inherit": 630,
+            "no_actor": 293,
+            "no_repair": 1969,
+            "other": 1532,
+            "restored": 41,
+            "within12": 984,
+            "within24": 1641
+          },
+          "c": {
+            "hit": 1944,
+            "inherit": 485,
+            "no_actor": 244,
+            "no_repair": 1752,
+            "other": 1459,
+            "restored": 57,
+            "within12": 853,
+            "within24": 1462
+          },
+          "per_arm": 4832,
+          "worlds": 151
+        },
+        "equal_degree": {
+          "b": {
+            "hit": 0,
+            "inherit": 0,
+            "no_actor": 0,
+            "no_repair": 0,
+            "other": 0,
+            "restored": 0,
+            "within12": 0,
+            "within24": 0
+          },
+          "c": {
+            "hit": 0,
+            "inherit": 0,
+            "no_actor": 0,
+            "no_repair": 0,
+            "other": 0,
+            "restored": 0,
+            "within12": 0,
+            "within24": 0
+          },
+          "per_arm": 0,
+          "worlds": 0
+        },
+        "sizes": {
+          "32": {
+            "b": {
+              "hit": 746,
+              "inherit": 215,
+              "no_actor": 112,
+              "no_repair": 693,
+              "other": 531,
+              "restored": 15,
+              "within12": 375,
+              "within24": 583
+            },
+            "c": {
+              "hit": 670,
+              "inherit": 177,
+              "no_actor": 87,
+              "no_repair": 611,
+              "other": 493,
+              "restored": 20,
+              "within12": 290,
+              "within24": 515
+            },
+            "per_arm": 1568,
+            "worlds": 49
+          },
+          "64": {
+            "b": {
+              "hit": 1441,
+              "inherit": 421,
+              "no_actor": 184,
+              "no_repair": 1300,
+              "other": 1020,
+              "restored": 26,
+              "within12": 624,
+              "within24": 1080
+            },
+            "c": {
+              "hit": 1288,
+              "inherit": 310,
+              "no_actor": 157,
+              "no_repair": 1155,
+              "other": 978,
+              "restored": 37,
+              "within12": 569,
+              "within24": 958
+            },
+            "per_arm": 3296,
+            "worlds": 103
+          }
+        },
+        "test": {
+          "blocks": [
+            0.045928030303030304,
+            0.04796511627906977
+          ],
+          "diff": 0.04708059210526316,
+          "groups": [
+            22,
+            44,
+            27,
+            59
+          ],
+          "interval": [
+            0.023848684210526317,
+            0.07010690789473684
+          ],
+          "p": 0.0005809879886357793,
+          "signs": [
+            89,
+            15,
+            48
+          ],
+          "verdict": "gain"
+        }
+      },
+      "example": {
+        "start": {
+          "actor": 0,
+          "attempts": 397,
+          "b": 48,
+          "block": 0,
+          "c": 10,
+          "end": "072c09f43c0fb430cf8e7dd617c8232db25330f168e8b3d3b0961527e985424c",
+          "equal_degree": false,
+          "i": 9,
+          "kind": "extra",
+          "n": 32,
+          "options": [
+            [
+              19,
+              1,
+              26,
+              10,
+              1
+            ],
+            [
+              19,
+              1,
+              48,
+              10,
+              1
+            ]
+          ],
+          "receiver": 1,
+          "seed": 309123200009,
+          "state": {
+            "attempts": 397,
+            "edges": [
+              [
+                1,
+                19
+              ],
+              [
+                1,
+                40
+              ],
+              [
+                1,
+                46
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                2,
+                19
+              ],
+              [
+                2,
+                26
+              ],
+              [
+                2,
+                48
+              ],
+              [
+                4,
+                18
+              ],
+              [
+                16,
+                26
+              ],
+              [
+                18,
+                20
+              ],
+              [
+                18,
+                26
+              ],
+              [
+                20,
+                24
+              ],
+              [
+                26,
+                40
+              ],
+              [
+                40,
+                46
+              ],
+              [
+                40,
+                48
+              ]
+            ],
+            "next_node_id": 55,
+            "nodes": [
+              1,
+              2,
+              4,
+              10,
+              16,
+              18,
+              19,
+              20,
+              24,
+              26,
+              40,
+              46,
+              48
+            ],
+            "ticks": 94,
+            "units": [
+              2,
+              40
+            ]
+          },
+          "ticks": 94,
+          "u": 19,
+          "v": 2,
+          "w": 1,
+          "world": "309120000000-32-00009",
+          "x": 40
+        },
+        "trial": {
+          "i": 13,
+          "mode": "free",
+          "paths": [
+            {
+              "attempts": 4,
+              "events": [
+                [
+                  1,
+                  "slide",
+                  40,
+                  48,
+                  26
+                ],
+                [
+                  1,
+                  "slide",
+                  48,
+                  19,
+                  40
+                ]
+              ],
+              "metrics": {
+                "hit": 1,
+                "inherit": 1,
+                "no_actor": 1,
+                "no_repair": 1,
+                "restored": 0,
+                "within12": 1,
+                "within24": 1
+              },
+              "stop": "hit"
+            },
+            {
+              "attempts": 56,
+              "events": [
+                [
+                  1,
+                  "slide",
+                  40,
+                  48,
+                  26
+                ],
+                [
+                  0,
+                  "collapse",
+                  2,
+                  48,
+                  26
+                ],
+                [
+                  0,
+                  "slide",
+                  48,
+                  26,
+                  40
+                ],
+                [
+                  0,
+                  "slide",
+                  26,
+                  18,
+                  48
+                ],
+                [
+                  0,
+                  "cut",
+                  18,
+                  26,
+                  null
+                ],
+                [
+                  0,
+                  "slide",
+                  26,
+                  40,
+                  16
+                ],
+                [
+                  0,
+                  "slide",
+                  40,
+                  26,
+                  1
+                ],
+                [
+                  0,
+                  "cut",
+                  26,
+                  40,
+                  null
+                ],
+                [
+                  0,
+                  "slide",
+                  40,
+                  16,
+                  46
+                ],
+                [
+                  0,
+                  "slide",
+                  16,
+                  46,
+                  40
+                ],
+                [
+                  0,
+                  "slide",
+                  46,
+                  1,
+                  16
+                ],
+                [
+                  0,
+                  "bud",
+                  1,
+                  55,
+                  16
+                ],
+                [
+                  1,
+                  "cut",
+                  48,
+                  18,
+                  null
+                ],
+                [
+                  1,
+                  "bud",
+                  18,
+                  56,
+                  4
+                ],
+                [
+                  0,
+                  "cut",
+                  55,
+                  1,
+                  null
+                ],
+                [
+                  1,
+                  "collapse",
+                  56,
+                  4,
+                  18
+                ],
+                [
+                  1,
+                  "bud",
+                  4,
+                  57,
+                  18
+                ],
+                [
+                  0,
+                  "slide",
+                  1,
+                  16,
+                  26
+                ],
+                [
+                  0,
+                  "slide",
+                  16,
+                  26,
+                  55
+                ],
+                [
+                  1,
+                  "collapse",
+                  57,
+                  4,
+                  18
+                ],
+                [
+                  1,
+                  "bud",
+                  4,
+                  58,
+                  18
+                ],
+                [
+                  1,
+                  "collapse",
+                  58,
+                  18,
+                  4
+                ],
+                [
+                  0,
+                  "cut",
+                  26,
+                  55,
+                  null
+                ],
+                [
+                  1,
+                  "cut",
+                  18,
+                  4,
+                  null
+                ]
+              ],
+              "metrics": {
+                "hit": 0,
+                "inherit": 0,
+                "no_actor": 0,
+                "no_repair": 0,
+                "restored": 0,
+                "within12": 0,
+                "within24": 0
+              },
+              "stop": "isolated"
+            }
+          ],
+          "world": "309120000000-32-00009"
+        }
+      },
+      "extra": {
+        "all": {
+          "b": {
+            "hit": 4546,
+            "inherit": 1383,
+            "no_actor": 581,
+            "no_repair": 3861,
+            "other": 3163,
+            "restored": 109,
+            "unchanged_by_A_after_loss": 224,
+            "within12": 2304,
+            "within24": 3563
+          },
+          "c": {
+            "hit": 3327,
+            "inherit": 227,
+            "no_actor": 346,
+            "no_repair": 2651,
+            "other": 3100,
+            "restored": 28,
+            "unchanged_by_A_after_loss": 19,
+            "within12": 1446,
+            "within24": 2458
+          },
+          "per_arm": 8768,
+          "worlds": 274
+        },
+        "equal_capacity": {
+          "b": {
+            "hit": 2966,
+            "inherit": 897,
+            "no_actor": 365,
+            "no_repair": 2494,
+            "other": 2069,
+            "restored": 66,
+            "within12": 1460,
+            "within24": 2284
+          },
+          "c": {
+            "hit": 2315,
+            "inherit": 218,
+            "no_actor": 235,
+            "no_repair": 1827,
+            "other": 2097,
+            "restored": 21,
+            "within12": 987,
+            "within24": 1699
+          },
+          "per_arm": 5472,
+          "worlds": 171
+        },
+        "equal_degree": {
+          "b": {
+            "hit": 876,
+            "inherit": 283,
+            "no_actor": 106,
+            "no_repair": 729,
+            "other": 593,
+            "restored": 16,
+            "within12": 400,
+            "within24": 659
+          },
+          "c": {
+            "hit": 604,
+            "inherit": 32,
+            "no_actor": 60,
+            "no_repair": 455,
+            "other": 572,
+            "restored": 4,
+            "within12": 255,
+            "within24": 432
+          },
+          "per_arm": 1536,
+          "worlds": 48
+        },
+        "sizes": {
+          "32": {
+            "b": {
+              "hit": 1387,
+              "inherit": 409,
+              "no_actor": 161,
+              "no_repair": 1161,
+              "other": 978,
+              "restored": 51,
+              "within12": 709,
+              "within24": 1103
+            },
+            "c": {
+              "hit": 1036,
+              "inherit": 71,
+              "no_actor": 98,
+              "no_repair": 833,
+              "other": 965,
+              "restored": 7,
+              "within12": 445,
+              "within24": 770
+            },
+            "per_arm": 2592,
+            "worlds": 81
+          },
+          "64": {
+            "b": {
+              "hit": 3159,
+              "inherit": 974,
+              "no_actor": 420,
+              "no_repair": 2700,
+              "other": 2185,
+              "restored": 58,
+              "within12": 1595,
+              "within24": 2460
+            },
+            "c": {
+              "hit": 2291,
+              "inherit": 156,
+              "no_actor": 248,
+              "no_repair": 1818,
+              "other": 2135,
+              "restored": 21,
+              "within12": 1001,
+              "within24": 1688
+            },
+            "per_arm": 6176,
+            "worlds": 193
+          }
+        },
+        "test": {
+          "blocks": [
+            0.14568345323741008,
+            0.13217592592592592
+          ],
+          "diff": 0.13902828467153286,
+          "groups": [
+            36,
+            103,
+            45,
+            90
+          ],
+          "interval": [
+            0.12260492700729927,
+            0.15556569343065693
+          ],
+          "p": 7.940157452824712e-42,
+          "signs": [
+            232,
+            15,
+            27
+          ],
+          "verdict": "gain"
+        }
+      }
+    }
+  ],
+  "verdict": {
+    "degree": "unresolved",
+    "extra": "gain"
+  }
+}

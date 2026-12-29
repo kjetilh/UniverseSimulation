@@ -1,0 +1,107 @@
+{
+  "files": {
+    "UC5A_a_paths.jsonl.gz": "6f521427688f1bbe72541f8acc5fcb799a65062216907638139f219db80fba3a",
+    "UC5A_a_starts.jsonl.gz": "146dd3162a31f3f78868ed9953c75ae6de49570f6b18f2e2f31c7571625d4149",
+    "UC5A_a_worlds.csv": "f47e49f41cca595f881ff2abce28a1614e7fb0553529bc1e73e4dba41e062a36"
+  },
+  "per_arm": 13824,
+  "references": {
+    "null": {
+      "degree_b": 0,
+      "degree_c": 0,
+      "extra_b": 0,
+      "extra_c": 0
+    },
+    "positive": {
+      "degree_b": 4672,
+      "degree_c": 4672,
+      "extra_b": 9152,
+      "extra_c": 9152
+    }
+  },
+  "sources": {
+    "Documentation/Program/UC5A_protocol.md": "6b9b851bfb85d4888b307733b4167227487f4966b61c9c1d08611154bde3997a",
+    "Documentation/Program/UC5A_sampling.md": "392068c0e3620897398f16cab3d2620e2346cfc735d28940f33600444af2b71a",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/observe_uc3_remnants.py": "c4d4b784fbd41be33550db122479f0fc6f0b287d3984ad41ee55c9e979a8e129",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4p.py": "8ca4617c7fed1a58ec3ea127aa884dfe8d652b810484a5ba56ad9e9d2e9a6630",
+    "Tools/run_uc4s.py": "e705da3670b69793af9e80d61ef303393c684b97cac5a5e805a05a0b1d4394d5",
+    "Tools/run_uc4t.py": "2fe2c8a9cbea6b4c382952e04cb816028a228a5f134a344cf44eb4a2db7d24bf",
+    "Tools/run_uc5a.py": "ae49086ebb4c4f3ec0c15062544a016cda8faf0ee6a47cd3752ea13eee1b4b55",
+    "Tools/sample_uc4w.py": "fd109ed4dd57f714f12ff583ea75b7b80eea70ce34cf159cd1494bdd730fbe66",
+    "Tools/sample_uc4x.py": "7520dc7a79e51de8cc4a169bfe5076875a74e9016369e436916cd5050d75cf7d",
+    "Tools/sample_uc4y.py": "21755c92d9380b82c1ee2be0900aaa59a0d47965555a5b8a4b4f4c281ffc3a2c",
+    "Tools/sample_uc5a.py": "957e2943578f1dfb5d2c0bb635349415ec7be06bd55e7d06468d4dcf4eaddb7f",
+    "Tools/uc3g_followup.py": "180c20a7cca9a6d0fbc508af75e069080d0a8fcc134e9e41be5823373c425c3c",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "77090b0517ebc7deec9124d8ed9366a98b0d35ae1ffebbd6e5062239e78255b0",
+    "Tools/uc4e_later.py": "1d11bc37b9b0d90c96e4ea8f34de98fb19be76824dabaca55464f05a9a24d65f",
+    "Tools/uc4s_select.py": "13130520e6004b5e8ff98fdad2b0897bf0f410371e45f741e84c73b3ac5067cb",
+    "Tools/uc4u_observe.py": "bbb7754a854b733e4ead7dfea696f958b3715354201fc40a850d2eccb17762ee",
+    "Tools/uc4w_measure.py": "e0edf20f658f2ff80791cb1e3bfde0b6bccc494d1b4eab40807f451fb757863a",
+    "Tools/uc4w_stats.py": "77e6f18926b5d27a5e3f1911a374c44ae335764286641713b73c61d1298d6f62",
+    "Tools/units_of_change_conformance.py": "65b2a4eda73fdbfd2c22bd2c4387f19cfa4314df1bdf1824a7fa6e81e617bc3e",
+    "Tools/verify_uc3g.py": "e7808dd1eaea4521ccad9149dcbcf9b2c73e47a75f586817b86d89bf0cbd3a79",
+    "Tools/verify_uc4e.py": "4fc572196bb7ed448adaf5d4298b5c979684579d443d7360b441bd7c7ff17951",
+    "Tools/verify_uc4e_later.py": "bd128e0b48777345fd8476789b621345f3d49353a1daa31f8743c0ee523843b3",
+    "Tools/verify_uc4p.py": "aded0dfc2243d2deed6da4af9dafd9d5442f30815154d9b212c08c97def7c8a9",
+    "Tools/verify_uc4r.py": "63cfa47ab24cf90713cf66e636941c5808f629cfb2714aecc64332df95e77ee0",
+    "Tools/verify_uc4s.py": "5488086cdd452a31aaa8dbf7ac76cbb585b5e9e9106ffa33fc27eb88872bc40d"
+  },
+  "tests": {
+    "degree": {
+      "blocks": [
+        -0.0009615384615384616,
+        0.057484567901234566
+      ],
+      "diff": 0.03146404109589041,
+      "groups": [
+        18,
+        47,
+        18,
+        63
+      ],
+      "interval": [
+        0.009203767123287672,
+        0.053082191780821915
+      ],
+      "p": 0.0025587348996300068,
+      "signs": [
+        86,
+        10,
+        50
+      ],
+      "verdict": "unresolved"
+    },
+    "extra": {
+      "blocks": [
+        0.14619755244755245,
+        0.1451048951048951
+      ],
+      "diff": 0.14565122377622378,
+      "groups": [
+        43,
+        100,
+        51,
+        92
+      ],
+      "interval": [
+        0.13068181818181818,
+        0.16062062937062938
+      ],
+      "p": 7.805875479381473e-49,
+      "signs": [
+        248,
+        15,
+        23
+      ],
+      "verdict": "gain"
+    }
+  },
+  "worlds": 432
+}

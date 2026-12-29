@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "32": {
+      "worlds": 1024,
+      "qualified": 965,
+      "arrival": 322,
+      "inherit": 108
+    },
+    "64": {
+      "worlds": 1024,
+      "qualified": 1023,
+      "arrival": 269,
+      "inherit": 97
+    }
+  },
+  "code": "807520c7fd4993c7e3c3e5bf60a2d0322408954e892a2fbf0056c79c28109b79",
+  "paths": "5e19f95f81a1a7c9a2bb3178e4650c5a9cd70422bc0caffa3cdd62c6f2523ef6"
+}

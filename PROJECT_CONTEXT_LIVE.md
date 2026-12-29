@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC5A — en forbindelse fra én enhet til en annen (2026-12-29)
+
+I UC5A kom en annen endringsenhet oftere frem etter tapet når den første etterlot en ekstra vei på to hopp. Første prøve ga 4 744 mot 3 411 av 9 152 forløp per variant. Gjentakelsen ga 4 546 mot 3 327 av 8 768. Fordelen gjentok seg. Med like mange korte veier ga lavere mot høyere grad på mellomnoden 2 016 mot 1 869 av 4 672 og 2 187 mot 1 958 av 4 864. Fordelen ved lavere grad er uavklart. Samme mottaker var valgt før skyvet. I begge varianter fantes en gammel vei på to hopp. Nå bør vi prøve om overtakelsen fortsetter fra B til en tredje enhet etter nok et tap. [Illustrasjon](Documentation/Program/UC5A_illustrated.html) · [Fagrapport](Documentation/Program/UC5A_report.md) · [Protokoll](Documentation/Program/UC5A_protocol.md)
+
 ## UC4Z — to veier med og uten felles mellomnode (2026-12-29)
 
 I UC4Z klarte trafikken to sykluser oftere med adskilte veier enn med felles mellomnode. Første prøve ga 917 mot 655 av 18 752 forløp per variant. Gjentakelsen ga 998 mot 684 av 20 032. Fordelen ved to sykluser besto kravene i begge prøver. Ved tre sykluser var det 88 mot 69 i første prøve og 82 mot 78 i gjentakelsen. Fordelen ved tre sykluser er uavklart i begge prøver. I 293 og 313 nye verdener holdt vi antall kantdisjunkte veier likt. Startgrafene skilte seg ved ett lovlig valg av medflyttet nabo. Neste spørsmål er om en vei utenom gjør det lettere å bygge en ny rute mens trafikken går. [Illustrasjon](Documentation/Program/UC4Z_illustrated.html) · [Fagrapport](Documentation/Program/UC4Z_report.md) · [Protokoll](Documentation/Program/UC4Z_protocol.md)
