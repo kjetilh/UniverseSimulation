@@ -1,0 +1,146 @@
+{
+  "files": {
+    "UC4X_paths.jsonl.gz": "14105e4a1003191eaaf3f1a86ca5bf3d140f575a45115b9389d011aafec0c9cd",
+    "UC4X_starts.jsonl.gz": "e46ce0ff06ca9e4d2839bcec19be5e1beb67fc4dfdb3651c7350fb979f316689",
+    "UC4X_worlds.csv": "463b1f1ded287e8d3bbd8c91c9bbbfdf89c93434cf5069910442d799685f5777"
+  },
+  "per_arm": 4672,
+  "references": {
+    "null": {
+      "swap": 4672,
+      "swap_first": 0,
+      "swap_second": 0,
+      "undo": 4672,
+      "undo_first": 0,
+      "undo_second": 0
+    },
+    "positive": {
+      "swap": 4672,
+      "swap_first": 4672,
+      "swap_second": 4672,
+      "undo": 4672,
+      "undo_first": 4672,
+      "undo_second": 4672
+    },
+    "single": {
+      "swap": 4672,
+      "swap_first": 4672,
+      "swap_second": 0,
+      "undo": 4672,
+      "undo_first": 4672,
+      "undo_second": 0
+    }
+  },
+  "sources": {
+    "Documentation/Program/UC4X_protocol.md": "0c5a6d385edbf388f2fddca036767a3fa55fa007811deaa3554f4c84537061a1",
+    "Documentation/Program/UC4X_sampling.md": "7ba8fb565dc765215f367ed723bcfb5f9e8089c0ca03bf5a2621f6c030458a7d",
+    "Tools/local_change_candidate.py": "c4f63b6fea5835bd06fb25e6586e094508e2e2e006fda91fe2c88bb7eb218c44",
+    "Tools/local_growth_candidate.py": "a8860340714c113f2c58f935ebf09c811a89e122c746679b14f398a3f5c64d9c",
+    "Tools/local_growth_observer.py": "296cca14f66484a72c792bafc45cc4b4a805eaf20a54b2d3edacf9a55e4f8a46",
+    "Tools/observe_uc3_remnants.py": "c4d4b784fbd41be33550db122479f0fc6f0b287d3984ad41ee55c9e979a8e129",
+    "Tools/run_local_change_candidate.py": "d55a2f02332ca5232bf810ed1f3cbc1b5fd989fd7c3158d3b2d1f4d31cf3f586",
+    "Tools/run_local_growth_candidate.py": "6b7eaac053b5be98e2e7ab4126021575de64e62e13c79654b71c90140bd3e74e",
+    "Tools/run_uc3g.py": "fee63790e5aca082d94457a204b8ce073b2d90a7fabdb77fa7243e1ce7342083",
+    "Tools/run_uc4p.py": "8ca4617c7fed1a58ec3ea127aa884dfe8d652b810484a5ba56ad9e9d2e9a6630",
+    "Tools/run_uc4s.py": "e705da3670b69793af9e80d61ef303393c684b97cac5a5e805a05a0b1d4394d5",
+    "Tools/run_uc4t.py": "2fe2c8a9cbea6b4c382952e04cb816028a228a5f134a344cf44eb4a2db7d24bf",
+    "Tools/run_uc4x.py": "b8da7d0745ed540b61f85a3c3e9925197b481b9fdf0561deee0983bd119b4edf",
+    "Tools/sample_uc4w.py": "fd109ed4dd57f714f12ff583ea75b7b80eea70ce34cf159cd1494bdd730fbe66",
+    "Tools/sample_uc4x.py": "7520dc7a79e51de8cc4a169bfe5076875a74e9016369e436916cd5050d75cf7d",
+    "Tools/uc3g_followup.py": "180c20a7cca9a6d0fbc508af75e069080d0a8fcc134e9e41be5823373c425c3c",
+    "Tools/uc3g_match.py": "630ad01bf0e6629c4a3e484c3ab5ef84db18bf7c12c879b7bb6bb942598b6a0f",
+    "Tools/uc4e.py": "77090b0517ebc7deec9124d8ed9366a98b0d35ae1ffebbd6e5062239e78255b0",
+    "Tools/uc4e_later.py": "1d11bc37b9b0d90c96e4ea8f34de98fb19be76824dabaca55464f05a9a24d65f",
+    "Tools/uc4s_select.py": "13130520e6004b5e8ff98fdad2b0897bf0f410371e45f741e84c73b3ac5067cb",
+    "Tools/uc4u_observe.py": "bbb7754a854b733e4ead7dfea696f958b3715354201fc40a850d2eccb17762ee",
+    "Tools/uc4w_measure.py": "e0edf20f658f2ff80791cb1e3bfde0b6bccc494d1b4eab40807f451fb757863a",
+    "Tools/uc4w_stats.py": "77e6f18926b5d27a5e3f1911a374c44ae335764286641713b73c61d1298d6f62",
+    "Tools/uc4x_walk.py": "9b5cdf40e9851d95dcfea2a345e793e0a13c1331684daf9e5f6b96d71285f7f3",
+    "Tools/units_of_change_conformance.py": "65b2a4eda73fdbfd2c22bd2c4387f19cfa4314df1bdf1824a7fa6e81e617bc3e",
+    "Tools/verify_uc3g.py": "e7808dd1eaea4521ccad9149dcbcf9b2c73e47a75f586817b86d89bf0cbd3a79",
+    "Tools/verify_uc4e.py": "4fc572196bb7ed448adaf5d4298b5c979684579d443d7360b441bd7c7ff17951",
+    "Tools/verify_uc4e_later.py": "bd128e0b48777345fd8476789b621345f3d49353a1daa31f8743c0ee523843b3",
+    "Tools/verify_uc4p.py": "aded0dfc2243d2deed6da4af9dafd9d5442f30815154d9b212c08c97def7c8a9",
+    "Tools/verify_uc4r.py": "63cfa47ab24cf90713cf66e636941c5808f629cfb2714aecc64332df95e77ee0",
+    "Tools/verify_uc4s.py": "5488086cdd452a31aaa8dbf7ac76cbb585b5e9e9106ffa33fc27eb88872bc40d"
+  },
+  "tests": {
+    "first": {
+      "blocks": [
+        0.014705882352941176,
+        0.0117827868852459
+      ],
+      "diff": 0.01348458904109589,
+      "groups": [
+        21,
+        64,
+        15,
+        46
+      ],
+      "interval": [
+        0.0027825342465753423,
+        0.02461472602739726
+      ],
+      "p": 0.054908817775760344,
+      "signs": [
+        65,
+        37,
+        44
+      ],
+      "verdict": "unresolved"
+    },
+    "second": {
+      "blocks": [
+        0.0014705882352941176,
+        0.0010245901639344263
+      ],
+      "diff": 0.0012842465753424657,
+      "groups": [
+        21,
+        64,
+        15,
+        46
+      ],
+      "interval": [
+        -0.0014982876712328766,
+        0.004280821917808219
+      ],
+      "p": 0.42435622215270996,
+      "signs": [
+        15,
+        121,
+        10
+      ],
+      "verdict": "unresolved"
+    }
+  },
+  "totals": {
+    "swap_cut": 282,
+    "swap_first": 478,
+    "swap_hit12": 164,
+    "swap_hit24": 329,
+    "swap_linked": 83,
+    "swap_new1": 181,
+    "swap_new2": 9,
+    "swap_same": 0,
+    "swap_second": 18,
+    "swap_second_standing": 1,
+    "swap_sham": 49,
+    "swap_standing": 64,
+    "swap_two": 154,
+    "undo_cut": 258,
+    "undo_first": 415,
+    "undo_hit12": 158,
+    "undo_hit24": 274,
+    "undo_linked": 73,
+    "undo_new1": 180,
+    "undo_new2": 8,
+    "undo_same": 0,
+    "undo_second": 12,
+    "undo_second_standing": 2,
+    "undo_sham": 41,
+    "undo_standing": 52,
+    "undo_two": 133
+  },
+  "worlds": 146
+}

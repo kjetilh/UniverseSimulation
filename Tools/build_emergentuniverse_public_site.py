@@ -25,6 +25,25 @@ ROOT = Path(__file__).resolve().parents[1]
 
 DATASET_SPECS: list[dict[str, str]] = [
     *[
+        {"source": "Documentation/Program/UC4X_" + name,
+         "category": "uc4x_detours", "title": "UC4X " + title,
+         "description": "Actual crossings after two matched losses and a further cut on arrival."}
+        for name, title in (
+            ("report.md", "Results and limitations"),
+            ("illustrated.html", "Illustrated report in Norwegian"),
+            ("illustrated.pdf", "Illustrated PDF in Norwegian"),
+            ("protocol.md", "Preregistered design and decisions"),
+            ("sampling.md", "Locked fresh cohorts"),
+            ("starts.jsonl.gz", "Screening and paired starting graphs"),
+            ("paths.jsonl.gz", "Unit trajectories and controls"),
+            ("worlds.csv", "Paired outcomes by world"),
+            ("results.json", "Tests, references and digests"),
+            ("audit.json", "Independent trajectory recount"),
+            ("routes.json", "Exploratory analysis of routes and further damage"),
+            ("arrival.json", "All legal carries at observed cuttable arrivals"),
+        )
+    ],
+    *[
         {"source": "Documentation/Program/UC4W_" + name,
          "category": "uc4w_repair", "title": "UC4W " + title,
          "description": "Matched damage and changes in neighboring edges under UC3."}
@@ -3079,9 +3098,14 @@ def write_site(
   <header>
     <div class="eyebrow">Public research archive - generated {html.escape(generated_at)} - revision {html.escape(source_revision[:12])}</div>
     <h1>Emergent Universe Simulation</h1>
-    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4W tests local repair and protection on adjacent edges.</p>
+    <p class="lead">This archive examines whether local graph edits can produce higher-level organization. UC4X follows actual unit crossings after repeated damage.</p>
   </header>
   <main>
+    <section>
+      <h2>UC4X — can units cross again after a detour is cut?</h2>
+      <p>Both paired graphs lose protection. We follow individual hops and interrupt the last edge of the first successful detour.</p>
+      <p><a href="data/uc4x_detours/UC4X_illustrated.html">Illustrert rapport på norsk</a> · <a href="data/uc4x_detours/UC4X_illustrated.pdf">PDF</a> · <a href="data/uc4x_detours/UC4X_report.md">Results and data</a> · <a href="data/uc4x_detours/UC4X_protocol.md">Protocol</a></p>
+    </section>
     <section>
       <h2>UC4W — do robust structures recover and protect their neighbors?</h2>
       <p>We follow paired cores after matched damage and measure protection of fixed neighboring edges.</p>

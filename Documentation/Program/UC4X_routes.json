@@ -1,0 +1,96 @@
+{
+  "arms": {
+    "swap": {
+      "all_safe": 7,
+      "all_safe_hit": 0,
+      "arrived_broken_hit": 17,
+      "arrived_intact": 14,
+      "at_arrival": 22,
+      "by_first_actor": 22,
+      "cut": 282,
+      "different_last": 52,
+      "hit": 18,
+      "hit_both_standing": 0,
+      "hit_diff": 15,
+      "hit_from_bud": 0,
+      "hit_from_slide": 3,
+      "hit_last_hop": 14,
+      "hit_via_d": 2,
+      "intact": 64,
+      "intact_hit": 1,
+      "last_creation_bud": 7,
+      "last_creation_slide": 24,
+      "linked": 83,
+      "old_only": 28,
+      "outcome_last_hop": 65,
+      "via_d": 13,
+      "worlds_with_hits": 16
+    },
+    "undo": {
+      "all_safe": 2,
+      "all_safe_hit": 0,
+      "arrived_broken_hit": 12,
+      "arrived_intact": 8,
+      "at_arrival": 20,
+      "by_first_actor": 20,
+      "cut": 258,
+      "different_last": 47,
+      "hit": 12,
+      "hit_both_standing": 0,
+      "hit_diff": 10,
+      "hit_from_bud": 0,
+      "hit_from_slide": 2,
+      "hit_last_hop": 7,
+      "hit_via_d": 0,
+      "intact": 52,
+      "intact_hit": 0,
+      "last_creation_bud": 4,
+      "last_creation_slide": 22,
+      "linked": 73,
+      "old_only": 20,
+      "outcome_last_hop": 55,
+      "via_d": 8,
+      "worlds_with_hits": 11
+    }
+  },
+  "code": "ccc460fb462a375f4ae5c3e31b697538f50af37a41214a722615f46a60dfd21d",
+  "post_hoc": true,
+  "short_examples": [
+    [
+      28,
+      "x32-20388",
+      3,
+      "swap",
+      [
+        22,
+        10,
+        37
+      ],
+      [
+        37,
+        27,
+        47,
+        10,
+        22
+      ]
+    ],
+    [
+      29,
+      "x64-14909",
+      1,
+      "swap",
+      [
+        63,
+        69,
+        0
+      ],
+      [
+        0,
+        1,
+        35,
+        1,
+        63
+      ]
+    ]
+  ]
+}
