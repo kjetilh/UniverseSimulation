@@ -2,6 +2,10 @@
 
 Dette dokumentet er den korteste operative inngangen til dagens repo-state i `UniverseSimulation`.
 
+## UC4Y — trafikk gjennom gjentatte tap (2026-12-29)
+
+I UC4Y overlevde trafikken to sykluser omtrent dobbelt så ofte med to uavhengige veier som med én. I første prøve klarte 496 mot 245 av 14 272 forløp per variant to sykluser. I gjentakelsen var det 460 mot 224 av 13 952. Fordelen ved to sykluser besto begge testene. For tre sykluser var det 39 mot 13 i første prøve og 32 mot 16 i gjentakelsen. Fordelen ved tre sykluser er uavklart fordi den ikke besto den forhåndsbestemte fortegnstesten i gjentakelsen. Veiene kunne dele noder, men ingen forbindelser. Flere beholdt kontakt etter første tur. Neste test bør holde antall veier likt og variere om de deler en sårbar node. [Illustrasjon](Documentation/Program/UC4Y_illustrated.html) · [Fagrapport](Documentation/Program/UC4Y_report.md) · [Protokoll](Documentation/Program/UC4Y_protocol.md)
+
 ## UC4X — trafikk etter gjentatte tap (2026-12-29)
 
 UC4X fulgte faktiske omveier etter at begge variantene mistet vern. Av 4 672 forløp per variant ga bytte 478 første kryssinger og kontroll 415. Etter enda et kutt kom en ny kryssing i 18 av 4 672 med bytte og 12 av 4 672 i kontrollen. Ingen av de to testene påviste en fordel ved bytte. I alle 30 doble treff var det en annen enhet som fullførte den nye kryssingen. Bare én av de 30 første rutene sto hel ved ankomst. En etteranalyse viste at ankomsthoppet åpnet en reservevei i 21 av de 30 tilfellene. Neste prøve bør sammenligne lovlige ankomster som begge bevarer kontakt, men gir ulik reserve. [Illustrasjon](Documentation/Program/UC4X_illustrated.html) · [Fagrapport](Documentation/Program/UC4X_report.md) · [Protokoll](Documentation/Program/UC4X_protocol.md)

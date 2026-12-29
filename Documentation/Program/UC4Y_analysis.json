@@ -1,0 +1,1274 @@
+{
+  "code": "ad30225ed3c46f91c09e0c11b55994e60de0d3a4498de8ef632e3d0f9ff64943",
+  "replicated": {
+    "hit2": true,
+    "hit3": false
+  },
+  "samples": [
+    {
+      "all": {
+        "one": {
+          "contact1": 1824,
+          "contact2": 156,
+          "cross_given_contact1": 0.13432017543859648,
+          "cross_given_contact2": 0.08333333333333333,
+          "cut1": 1856,
+          "cut2": 163,
+          "forced1": 2772,
+          "forced2": 142,
+          "forced3": 5,
+          "hit1": 2772,
+          "hit2": 245,
+          "hit3": 13,
+          "retain1": 0.658008658008658,
+          "retain2": 0.636734693877551,
+          "same1": 2772,
+          "same2": 159,
+          "same3": 5,
+          "strict1": 2469,
+          "strict2": 183,
+          "strict3": 7,
+          "worlds1": 222,
+          "worlds2": 129,
+          "worlds3": 13
+        },
+        "two": {
+          "contact1": 3578,
+          "contact2": 348,
+          "cross_given_contact1": 0.13862493012856344,
+          "cross_given_contact2": 0.11206896551724138,
+          "cut1": 2404,
+          "cut2": 326,
+          "forced1": 3936,
+          "forced2": 243,
+          "forced3": 13,
+          "hit1": 3936,
+          "hit2": 496,
+          "hit3": 39,
+          "retain1": 0.9090447154471545,
+          "retain2": 0.7016129032258065,
+          "same1": 3936,
+          "same2": 316,
+          "same3": 19,
+          "strict1": 3582,
+          "strict2": 394,
+          "strict3": 29,
+          "worlds1": 223,
+          "worlds2": 176,
+          "worlds3": 33
+        },
+        "worlds": 223
+      },
+      "blocks": [
+        {
+          "one": {
+            "contact1": 903,
+            "contact2": 66,
+            "cross_given_contact1": 0.12513842746400886,
+            "cross_given_contact2": 0.07575757575757576,
+            "cut1": 902,
+            "cut2": 79,
+            "forced1": 1353,
+            "forced2": 69,
+            "forced3": 1,
+            "hit1": 1353,
+            "hit2": 113,
+            "hit3": 5,
+            "retain1": 0.6674057649667405,
+            "retain2": 0.584070796460177,
+            "same1": 1353,
+            "same2": 76,
+            "same3": 2,
+            "strict1": 1192,
+            "strict2": 77,
+            "strict3": 2,
+            "worlds1": 107,
+            "worlds2": 58,
+            "worlds3": 5
+          },
+          "two": {
+            "contact1": 1778,
+            "contact2": 172,
+            "cross_given_contact1": 0.14679415073115862,
+            "cross_given_contact2": 0.12209302325581395,
+            "cut1": 1210,
+            "cut2": 173,
+            "forced1": 1959,
+            "forced2": 133,
+            "forced3": 7,
+            "hit1": 1959,
+            "hit2": 261,
+            "hit3": 21,
+            "retain1": 0.9076059213884635,
+            "retain2": 0.6590038314176245,
+            "same1": 1959,
+            "same2": 166,
+            "same3": 11,
+            "strict1": 1782,
+            "strict2": 204,
+            "strict3": 16,
+            "worlds1": 108,
+            "worlds2": 90,
+            "worlds3": 17
+          },
+          "worlds": 108
+        },
+        {
+          "one": {
+            "contact1": 921,
+            "contact2": 90,
+            "cross_given_contact1": 0.14332247557003258,
+            "cross_given_contact2": 0.08888888888888889,
+            "cut1": 954,
+            "cut2": 84,
+            "forced1": 1419,
+            "forced2": 73,
+            "forced3": 4,
+            "hit1": 1419,
+            "hit2": 132,
+            "hit3": 8,
+            "retain1": 0.6490486257928119,
+            "retain2": 0.6818181818181818,
+            "same1": 1419,
+            "same2": 83,
+            "same3": 3,
+            "strict1": 1277,
+            "strict2": 106,
+            "strict3": 5,
+            "worlds1": 115,
+            "worlds2": 71,
+            "worlds3": 8
+          },
+          "two": {
+            "contact1": 1800,
+            "contact2": 176,
+            "cross_given_contact1": 0.13055555555555556,
+            "cross_given_contact2": 0.10227272727272728,
+            "cut1": 1194,
+            "cut2": 153,
+            "forced1": 1977,
+            "forced2": 110,
+            "forced3": 6,
+            "hit1": 1977,
+            "hit2": 235,
+            "hit3": 18,
+            "retain1": 0.9104704097116844,
+            "retain2": 0.7489361702127659,
+            "same1": 1977,
+            "same2": 150,
+            "same3": 8,
+            "strict1": 1800,
+            "strict2": 190,
+            "strict3": 13,
+            "worlds1": 115,
+            "worlds2": 86,
+            "worlds3": 16
+          },
+          "worlds": 115
+        }
+      ],
+      "example": {
+        "i": 12,
+        "one": {
+          "carry": 73,
+          "edges": [
+            [
+              1,
+              51
+            ],
+            [
+              6,
+              36
+            ],
+            [
+              6,
+              45
+            ],
+            [
+              15,
+              38
+            ],
+            [
+              15,
+              51
+            ],
+            [
+              15,
+              73
+            ],
+            [
+              28,
+              35
+            ],
+            [
+              35,
+              45
+            ],
+            [
+              36,
+              97
+            ],
+            [
+              38,
+              45
+            ],
+            [
+              38,
+              89
+            ],
+            [
+              45,
+              97
+            ],
+            [
+              89,
+              98
+            ],
+            [
+              97,
+              98
+            ]
+          ],
+          "phases": [
+            {
+              "attempts": 24,
+              "events": [
+                [
+                  0,
+                  "bud",
+                  6,
+                  100,
+                  45
+                ],
+                [
+                  1,
+                  "cut",
+                  98,
+                  97,
+                  null
+                ],
+                [
+                  1,
+                  "slide",
+                  97,
+                  45,
+                  36
+                ],
+                [
+                  1,
+                  "cut",
+                  45,
+                  36,
+                  null
+                ],
+                [
+                  1,
+                  "cut",
+                  36,
+                  6,
+                  null
+                ],
+                [
+                  0,
+                  "cut",
+                  100,
+                  6,
+                  null
+                ],
+                [
+                  1,
+                  "bud",
+                  6,
+                  101,
+                  45
+                ],
+                [
+                  1,
+                  "collapse",
+                  101,
+                  6,
+                  45
+                ],
+                [
+                  1,
+                  "bud",
+                  6,
+                  102,
+                  45
+                ],
+                [
+                  1,
+                  "collapse",
+                  102,
+                  45,
+                  6
+                ],
+                [
+                  1,
+                  "cut",
+                  45,
+                  6,
+                  null
+                ]
+              ],
+              "stop": "isolated"
+            }
+          ],
+          "units": [
+            6,
+            98
+          ]
+        },
+        "two": {
+          "carry": 36,
+          "edges": [
+            [
+              1,
+              51
+            ],
+            [
+              6,
+              45
+            ],
+            [
+              6,
+              73
+            ],
+            [
+              15,
+              36
+            ],
+            [
+              15,
+              38
+            ],
+            [
+              15,
+              51
+            ],
+            [
+              28,
+              35
+            ],
+            [
+              35,
+              45
+            ],
+            [
+              36,
+              97
+            ],
+            [
+              38,
+              45
+            ],
+            [
+              38,
+              89
+            ],
+            [
+              45,
+              97
+            ],
+            [
+              89,
+              98
+            ],
+            [
+              97,
+              98
+            ]
+          ],
+          "phases": [
+            {
+              "actor": 1,
+              "attempts": 9,
+              "contact": true,
+              "events": [
+                [
+                  0,
+                  "bud",
+                  6,
+                  100,
+                  73
+                ],
+                [
+                  1,
+                  "cut",
+                  98,
+                  97,
+                  null
+                ],
+                [
+                  1,
+                  "slide",
+                  97,
+                  45,
+                  36
+                ],
+                [
+                  1,
+                  "cut",
+                  45,
+                  36,
+                  null
+                ],
+                [
+                  1,
+                  "cut",
+                  36,
+                  15,
+                  null
+                ]
+              ],
+              "forced": false,
+              "route": [
+                45,
+                36,
+                15
+              ],
+              "stop": "hit",
+              "strict": true
+            },
+            {
+              "actor": 1,
+              "attempts": 36,
+              "contact": true,
+              "events": [
+                [
+                  0,
+                  "bud",
+                  100,
+                  101,
+                  73
+                ],
+                [
+                  0,
+                  "collapse",
+                  101,
+                  100,
+                  73
+                ],
+                [
+                  1,
+                  "slide",
+                  15,
+                  51,
+                  38
+                ],
+                [
+                  0,
+                  "collapse",
+                  100,
+                  6,
+                  73
+                ],
+                [
+                  1,
+                  "slide",
+                  51,
+                  1,
+                  38
+                ],
+                [
+                  0,
+                  "bud",
+                  6,
+                  102,
+                  45
+                ],
+                [
+                  0,
+                  "bud",
+                  102,
+                  103,
+                  45
+                ],
+                [
+                  0,
+                  "collapse",
+                  103,
+                  102,
+                  45
+                ],
+                [
+                  0,
+                  "cut",
+                  102,
+                  45,
+                  null
+                ],
+                [
+                  1,
+                  "slide",
+                  1,
+                  38,
+                  51
+                ],
+                [
+                  1,
+                  "bud",
+                  38,
+                  104,
+                  1
+                ],
+                [
+                  1,
+                  "collapse",
+                  104,
+                  1,
+                  38
+                ],
+                [
+                  0,
+                  "slide",
+                  45,
+                  35,
+                  97
+                ],
+                [
+                  0,
+                  "slide",
+                  35,
+                  97,
+                  45
+                ],
+                [
+                  0,
+                  "slide",
+                  97,
+                  35,
+                  45
+                ],
+                [
+                  0,
+                  "slide",
+                  35,
+                  45,
+                  97
+                ],
+                [
+                  0,
+                  "bud",
+                  45,
+                  105,
+                  97
+                ],
+                [
+                  1,
+                  "cut",
+                  1,
+                  38,
+                  null
+                ],
+                [
+                  1,
+                  "slide",
+                  38,
+                  45,
+                  51
+                ]
+              ],
+              "forced": true,
+              "route": [
+                15,
+                51,
+                1,
+                38,
+                104,
+                1,
+                38,
+                45
+              ],
+              "stop": "hit",
+              "strict": true
+            },
+            {
+              "actor": 0,
+              "attempts": 7,
+              "events": [
+                [
+                  0,
+                  "collapse",
+                  105,
+                  45,
+                  97
+                ],
+                [
+                  0,
+                  "slide",
+                  45,
+                  51,
+                  35
+                ],
+                [
+                  0,
+                  "cut",
+                  51,
+                  15,
+                  null
+                ]
+              ],
+              "route": [
+                45,
+                51,
+                15
+              ],
+              "stop": "hit",
+              "strict": true
+            }
+          ],
+          "units": [
+            6,
+            98
+          ]
+        },
+        "u": 15,
+        "v": 6,
+        "world": "y64-3144",
+        "x": 45
+      },
+      "handoffs": {
+        "one": {
+          "other2": 24,
+          "other3": 4,
+          "slide2": 142,
+          "slide3": 9,
+          "total2": 245,
+          "total3": 13,
+          "used2": 59,
+          "used3": 4
+        },
+        "two": {
+          "other2": 30,
+          "other3": 3,
+          "slide2": 243,
+          "slide3": 20,
+          "total2": 496,
+          "total3": 39,
+          "used2": 47,
+          "used3": 6
+        }
+      },
+      "multi_actor": {
+        "one": {
+          "contact1": 1380,
+          "contact2": 125,
+          "cross_given_contact1": 0.14057971014492754,
+          "cross_given_contact2": 0.096,
+          "cut1": 1437,
+          "cut2": 130,
+          "forced1": 2115,
+          "forced2": 115,
+          "forced3": 5,
+          "hit1": 2115,
+          "hit2": 194,
+          "hit3": 12,
+          "retain1": 0.6524822695035462,
+          "retain2": 0.6443298969072165,
+          "same1": 2115,
+          "same2": 108,
+          "same3": 4,
+          "strict1": 1888,
+          "strict2": 146,
+          "strict3": 7,
+          "worlds1": 171,
+          "worlds2": 97,
+          "worlds3": 12
+        },
+        "two": {
+          "contact1": 2720,
+          "contact2": 267,
+          "cross_given_contact1": 0.1448529411764706,
+          "cross_given_contact2": 0.1198501872659176,
+          "cut1": 1881,
+          "cut2": 263,
+          "forced1": 3040,
+          "forced2": 209,
+          "forced3": 12,
+          "hit1": 3040,
+          "hit2": 394,
+          "hit3": 32,
+          "retain1": 0.8947368421052632,
+          "retain2": 0.6776649746192893,
+          "same1": 3040,
+          "same2": 214,
+          "same3": 12,
+          "strict1": 2768,
+          "strict2": 306,
+          "strict3": 25,
+          "worlds1": 172,
+          "worlds2": 135,
+          "worlds3": 27
+        },
+        "worlds": 172
+      },
+      "natural": {
+        "one": 92,
+        "other": 49,
+        "two": 82
+      },
+      "same_degree": {
+        "one": {
+          "contact1": 272,
+          "contact2": 24,
+          "cross_given_contact1": 0.13970588235294118,
+          "cross_given_contact2": 0.041666666666666664,
+          "cut1": 252,
+          "cut2": 28,
+          "forced1": 380,
+          "forced2": 25,
+          "forced3": 1,
+          "hit1": 380,
+          "hit2": 38,
+          "hit3": 1,
+          "retain1": 0.7157894736842105,
+          "retain2": 0.631578947368421,
+          "same1": 380,
+          "same2": 21,
+          "same3": 0,
+          "strict1": 345,
+          "strict2": 25,
+          "strict3": 0,
+          "worlds1": 31,
+          "worlds2": 18,
+          "worlds3": 1
+        },
+        "two": {
+          "contact1": 534,
+          "contact2": 63,
+          "cross_given_contact1": 0.15355805243445692,
+          "cross_given_contact2": 0.12698412698412698,
+          "cut1": 341,
+          "cut2": 50,
+          "forced1": 581,
+          "forced2": 39,
+          "forced3": 2,
+          "hit1": 581,
+          "hit2": 82,
+          "hit3": 8,
+          "retain1": 0.919104991394148,
+          "retain2": 0.7682926829268293,
+          "same1": 581,
+          "same2": 49,
+          "same3": 1,
+          "strict1": 535,
+          "strict2": 68,
+          "strict3": 6,
+          "worlds1": 31,
+          "worlds2": 22,
+          "worlds3": 7
+        },
+        "worlds": 31
+      },
+      "separate_nodes": {
+        "one": {
+          "contact1": 1318,
+          "contact2": 120,
+          "cross_given_contact1": 0.1418816388467375,
+          "cross_given_contact2": 0.09166666666666666,
+          "cut1": 1411,
+          "cut2": 128,
+          "forced1": 2096,
+          "forced2": 109,
+          "forced3": 5,
+          "hit1": 2096,
+          "hit2": 187,
+          "hit3": 11,
+          "retain1": 0.6288167938931297,
+          "retain2": 0.6417112299465241,
+          "same1": 2096,
+          "same2": 116,
+          "same3": 5,
+          "strict1": 1874,
+          "strict2": 137,
+          "strict3": 6,
+          "worlds1": 175,
+          "worlds2": 97,
+          "worlds3": 11
+        },
+        "two": {
+          "contact1": 2957,
+          "contact2": 299,
+          "cross_given_contact1": 0.14474129184984783,
+          "cross_given_contact2": 0.11036789297658862,
+          "cut1": 1964,
+          "cut2": 283,
+          "forced1": 3262,
+          "forced2": 207,
+          "forced3": 11,
+          "hit1": 3262,
+          "hit2": 428,
+          "hit3": 33,
+          "retain1": 0.9064990803188228,
+          "retain2": 0.6985981308411215,
+          "same1": 3262,
+          "same2": 266,
+          "same3": 14,
+          "strict1": 2987,
+          "strict2": 349,
+          "strict3": 26,
+          "worlds1": 176,
+          "worlds2": 143,
+          "worlds3": 28
+        },
+        "worlds": 176
+      },
+      "shared_node": {
+        "one": {
+          "contact1": 506,
+          "contact2": 36,
+          "cross_given_contact1": 0.11462450592885376,
+          "cross_given_contact2": 0.05555555555555555,
+          "cut1": 445,
+          "cut2": 35,
+          "forced1": 676,
+          "forced2": 33,
+          "forced3": 0,
+          "hit1": 676,
+          "hit2": 58,
+          "hit3": 2,
+          "retain1": 0.7485207100591716,
+          "retain2": 0.6206896551724138,
+          "same1": 676,
+          "same2": 43,
+          "same3": 0,
+          "strict1": 595,
+          "strict2": 46,
+          "strict3": 1,
+          "worlds1": 47,
+          "worlds2": 32,
+          "worlds3": 2
+        },
+        "two": {
+          "contact1": 621,
+          "contact2": 49,
+          "cross_given_contact1": 0.10950080515297907,
+          "cross_given_contact2": 0.12244897959183673,
+          "cut1": 440,
+          "cut2": 43,
+          "forced1": 674,
+          "forced2": 36,
+          "forced3": 2,
+          "hit1": 674,
+          "hit2": 68,
+          "hit3": 6,
+          "retain1": 0.9213649851632048,
+          "retain2": 0.7205882352941176,
+          "same1": 674,
+          "same2": 50,
+          "same3": 5,
+          "strict1": 595,
+          "strict2": 45,
+          "strict3": 3,
+          "worlds1": 47,
+          "worlds2": 33,
+          "worlds3": 5
+        },
+        "worlds": 47
+      }
+    },
+    {
+      "all": {
+        "one": {
+          "contact1": 1719,
+          "contact2": 142,
+          "cross_given_contact1": 0.1303083187899942,
+          "cross_given_contact2": 0.11267605633802817,
+          "cut1": 1744,
+          "cut2": 149,
+          "forced1": 2668,
+          "forced2": 120,
+          "forced3": 4,
+          "hit1": 2668,
+          "hit2": 224,
+          "hit3": 16,
+          "retain1": 0.6443028485757122,
+          "retain2": 0.6339285714285714,
+          "same1": 2668,
+          "same2": 143,
+          "same3": 8,
+          "strict1": 2287,
+          "strict2": 151,
+          "strict3": 8,
+          "worlds1": 217,
+          "worlds2": 116,
+          "worlds3": 15
+        },
+        "two": {
+          "contact1": 3505,
+          "contact2": 322,
+          "cross_given_contact1": 0.1312410841654779,
+          "cross_given_contact2": 0.09937888198757763,
+          "cut1": 2318,
+          "cut2": 294,
+          "forced1": 3856,
+          "forced2": 222,
+          "forced3": 8,
+          "hit1": 3856,
+          "hit2": 460,
+          "hit3": 32,
+          "retain1": 0.9089730290456431,
+          "retain2": 0.7,
+          "same1": 3856,
+          "same2": 318,
+          "same3": 16,
+          "strict1": 3482,
+          "strict2": 363,
+          "strict3": 19,
+          "worlds1": 218,
+          "worlds2": 173,
+          "worlds3": 28
+        },
+        "worlds": 218
+      },
+      "blocks": [
+        {
+          "one": {
+            "contact1": 771,
+            "contact2": 64,
+            "cross_given_contact1": 0.13488975356679636,
+            "cross_given_contact2": 0.09375,
+            "cut1": 793,
+            "cut2": 71,
+            "forced1": 1192,
+            "forced2": 62,
+            "forced3": 1,
+            "hit1": 1192,
+            "hit2": 104,
+            "hit3": 6,
+            "retain1": 0.6468120805369127,
+            "retain2": 0.6153846153846154,
+            "same1": 1192,
+            "same2": 66,
+            "same3": 3,
+            "strict1": 1039,
+            "strict2": 75,
+            "strict3": 2,
+            "worlds1": 97,
+            "worlds2": 53,
+            "worlds3": 6
+          },
+          "two": {
+            "contact1": 1555,
+            "contact2": 141,
+            "cross_given_contact1": 0.1202572347266881,
+            "cross_given_contact2": 0.0851063829787234,
+            "cut1": 1063,
+            "cut2": 113,
+            "forced1": 1728,
+            "forced2": 74,
+            "forced3": 4,
+            "hit1": 1728,
+            "hit2": 187,
+            "hit3": 12,
+            "retain1": 0.8998842592592593,
+            "retain2": 0.7540106951871658,
+            "same1": 1728,
+            "same2": 137,
+            "same3": 7,
+            "strict1": 1561,
+            "strict2": 151,
+            "strict3": 8,
+            "worlds1": 97,
+            "worlds2": 80,
+            "worlds3": 12
+          },
+          "worlds": 97
+        },
+        {
+          "one": {
+            "contact1": 948,
+            "contact2": 78,
+            "cross_given_contact1": 0.12658227848101267,
+            "cross_given_contact2": 0.1282051282051282,
+            "cut1": 951,
+            "cut2": 78,
+            "forced1": 1476,
+            "forced2": 58,
+            "forced3": 3,
+            "hit1": 1476,
+            "hit2": 120,
+            "hit3": 10,
+            "retain1": 0.6422764227642277,
+            "retain2": 0.65,
+            "same1": 1476,
+            "same2": 77,
+            "same3": 5,
+            "strict1": 1248,
+            "strict2": 76,
+            "strict3": 6,
+            "worlds1": 120,
+            "worlds2": 63,
+            "worlds3": 9
+          },
+          "two": {
+            "contact1": 1950,
+            "contact2": 181,
+            "cross_given_contact1": 0.14,
+            "cross_given_contact2": 0.11049723756906077,
+            "cut1": 1255,
+            "cut2": 181,
+            "forced1": 2128,
+            "forced2": 148,
+            "forced3": 4,
+            "hit1": 2128,
+            "hit2": 273,
+            "hit3": 20,
+            "retain1": 0.9163533834586466,
+            "retain2": 0.663003663003663,
+            "same1": 2128,
+            "same2": 181,
+            "same3": 9,
+            "strict1": 1921,
+            "strict2": 212,
+            "strict3": 11,
+            "worlds1": 121,
+            "worlds2": 93,
+            "worlds3": 16
+          },
+          "worlds": 121
+        }
+      ],
+      "handoffs": {
+        "one": {
+          "other2": 28,
+          "other3": 0,
+          "slide2": 120,
+          "slide3": 10,
+          "total2": 224,
+          "total3": 16,
+          "used2": 53,
+          "used3": 4
+        },
+        "two": {
+          "other2": 26,
+          "other3": 0,
+          "slide2": 222,
+          "slide3": 14,
+          "total2": 460,
+          "total3": 32,
+          "used2": 54,
+          "used3": 5
+        }
+      },
+      "multi_actor": {
+        "one": {
+          "contact1": 1359,
+          "contact2": 111,
+          "cross_given_contact1": 0.12950699043414277,
+          "cross_given_contact2": 0.10810810810810811,
+          "cut1": 1378,
+          "cut2": 120,
+          "forced1": 2099,
+          "forced2": 102,
+          "forced3": 3,
+          "hit1": 2099,
+          "hit2": 176,
+          "hit3": 12,
+          "retain1": 0.6474511672224869,
+          "retain2": 0.6306818181818182,
+          "same1": 2099,
+          "same2": 95,
+          "same3": 4,
+          "strict1": 1807,
+          "strict2": 112,
+          "strict3": 6,
+          "worlds1": 172,
+          "worlds2": 89,
+          "worlds3": 11
+        },
+        "two": {
+          "contact1": 2726,
+          "contact2": 248,
+          "cross_given_contact1": 0.13206162876008803,
+          "cross_given_contact2": 0.08870967741935484,
+          "cut1": 1848,
+          "cut2": 242,
+          "forced1": 3028,
+          "forced2": 181,
+          "forced3": 7,
+          "hit1": 3028,
+          "hit2": 360,
+          "hit3": 22,
+          "retain1": 0.9002642007926024,
+          "retain2": 0.6888888888888889,
+          "same1": 3028,
+          "same2": 218,
+          "same3": 6,
+          "strict1": 2732,
+          "strict2": 284,
+          "strict3": 14,
+          "worlds1": 173,
+          "worlds2": 134,
+          "worlds3": 19
+        },
+        "worlds": 173
+      },
+      "natural": {
+        "one": 79,
+        "other": 61,
+        "two": 78
+      },
+      "same_degree": {
+        "one": {
+          "contact1": 236,
+          "contact2": 29,
+          "cross_given_contact1": 0.17372881355932204,
+          "cross_given_contact2": 0.20689655172413793,
+          "cut1": 235,
+          "cut2": 26,
+          "forced1": 385,
+          "forced2": 18,
+          "forced3": 1,
+          "hit1": 385,
+          "hit2": 41,
+          "hit3": 6,
+          "retain1": 0.612987012987013,
+          "retain2": 0.7073170731707317,
+          "same1": 385,
+          "same2": 26,
+          "same3": 3,
+          "strict1": 330,
+          "strict2": 29,
+          "strict3": 5,
+          "worlds1": 32,
+          "worlds2": 16,
+          "worlds3": 5
+        },
+        "two": {
+          "contact1": 548,
+          "contact2": 51,
+          "cross_given_contact1": 0.1386861313868613,
+          "cross_given_contact2": 0.058823529411764705,
+          "cut1": 311,
+          "cut2": 42,
+          "forced1": 599,
+          "forced2": 31,
+          "forced3": 1,
+          "hit1": 599,
+          "hit2": 76,
+          "hit3": 3,
+          "retain1": 0.9148580968280468,
+          "retain2": 0.6710526315789473,
+          "same1": 599,
+          "same2": 56,
+          "same3": 1,
+          "strict1": 546,
+          "strict2": 62,
+          "strict3": 1,
+          "worlds1": 32,
+          "worlds2": 29,
+          "worlds3": 2
+        },
+        "worlds": 32
+      },
+      "separate_nodes": {
+        "one": {
+          "contact1": 1253,
+          "contact2": 107,
+          "cross_given_contact1": 0.13168395849960096,
+          "cross_given_contact2": 0.12149532710280374,
+          "cut1": 1328,
+          "cut2": 111,
+          "forced1": 2037,
+          "forced2": 81,
+          "forced3": 3,
+          "hit1": 2037,
+          "hit2": 165,
+          "hit3": 13,
+          "retain1": 0.6151202749140894,
+          "retain2": 0.6484848484848484,
+          "same1": 2037,
+          "same2": 103,
+          "same3": 7,
+          "strict1": 1740,
+          "strict2": 113,
+          "strict3": 7,
+          "worlds1": 172,
+          "worlds2": 90,
+          "worlds3": 12
+        },
+        "two": {
+          "contact1": 2857,
+          "contact2": 266,
+          "cross_given_contact1": 0.13265663283164159,
+          "cross_given_contact2": 0.09774436090225563,
+          "cut1": 1885,
+          "cut2": 243,
+          "forced1": 3149,
+          "forced2": 179,
+          "forced3": 8,
+          "hit1": 3149,
+          "hit2": 379,
+          "hit3": 26,
+          "retain1": 0.9072721498888536,
+          "retain2": 0.7018469656992085,
+          "same1": 3149,
+          "same2": 260,
+          "same3": 13,
+          "strict1": 2843,
+          "strict2": 304,
+          "strict3": 15,
+          "worlds1": 173,
+          "worlds2": 138,
+          "worlds3": 23
+        },
+        "worlds": 173
+      },
+      "shared_node": {
+        "one": {
+          "contact1": 466,
+          "contact2": 35,
+          "cross_given_contact1": 0.12660944206008584,
+          "cross_given_contact2": 0.08571428571428572,
+          "cut1": 416,
+          "cut2": 38,
+          "forced1": 631,
+          "forced2": 39,
+          "forced3": 1,
+          "hit1": 631,
+          "hit2": 59,
+          "hit3": 3,
+          "retain1": 0.7385103011093502,
+          "retain2": 0.5932203389830508,
+          "same1": 631,
+          "same2": 40,
+          "same3": 1,
+          "strict1": 547,
+          "strict2": 38,
+          "strict3": 1,
+          "worlds1": 45,
+          "worlds2": 26,
+          "worlds3": 3
+        },
+        "two": {
+          "contact1": 648,
+          "contact2": 56,
+          "cross_given_contact1": 0.125,
+          "cross_given_contact2": 0.10714285714285714,
+          "cut1": 433,
+          "cut2": 51,
+          "forced1": 707,
+          "forced2": 43,
+          "forced3": 0,
+          "hit1": 707,
+          "hit2": 81,
+          "hit3": 6,
+          "retain1": 0.9165487977369166,
+          "retain2": 0.691358024691358,
+          "same1": 707,
+          "same2": 58,
+          "same3": 3,
+          "strict1": 639,
+          "strict2": 59,
+          "strict3": 4,
+          "worlds1": 45,
+          "worlds2": 35,
+          "worlds3": 5
+        },
+        "worlds": 45
+      }
+    }
+  ]
+}
