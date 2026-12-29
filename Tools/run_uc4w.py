@@ -73,17 +73,19 @@ def run_path(r,arm,z,j,mode,kind,i,removed):
 
 
 def main(d):
+    rep=sys.argv[2:]==['rep']
+    size=3200 if rep else 2048
     plans={}
     meta={}
     counts={}
     for block in (0,1):
         cases=list(map(json.loads,(d/f"UC4W_{block}_starts.jsonl").read_text().splitlines()))
-        assert len(cases)==4096
+        assert len(cases)==2*size
         counts[block]=dict(screened=len(cases),possible=sum(bool(r["tried"]) for r in cases),
                            selected=sum("chosen" in r for r in cases))
         for ix,r in enumerate(cases):
-            n=32 if ix<2048 else 64
-            i=2048*block+ix%2048
+            n=32 if ix<size else 64
+            i=(4100 if rep else 0)+size*block+ix%size
             w=r["world"]
             assert w==f"w{n}-{i:04d}" and r["seed"]==309015000000+10000*n+i
             if "chosen" in r:
@@ -109,6 +111,8 @@ def main(d):
             print(mode,c,flush=True)
     out=summarize(d,meta)
     sources=[ROOT/"Documentation/Program"/f"UC4W_{k}.md" for k in ("protocol","sampling")]
+    if rep:
+        sources.append(ROOT/'Documentation/Program/UC4W_replication.md')
     sources.append(Path(__file__).resolve())
     sources.extend(Path(m.__file__) for name,m in sys.modules.items() if
                    (name.startswith("Tools.") or name=="relational_universe_sim") and getattr(m,"__file__",None))

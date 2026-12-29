@@ -51,11 +51,13 @@ if __name__=="__main__":
         raise RuntimeError("Use assertions")
     d=Path(sys.argv[1])
     d.mkdir(exist_ok=False)
+    rep=sys.argv[2:]==['rep']
     for j in range(2):
         with (d/f"UC4W_{j}_starts.jsonl").open("x") as f:
             for n in (32,64):
                 count=0
-                for i in range(2048*j,2048*(j+1)):
+                indices=range(4100+3200*j,7300+3200*j) if rep else range(2048*j,2048*(j+1))
+                for i in indices:
                     r=one(n,i)
                     f.write(compact(r)+"\n")
                     count+=int("chosen" in r)
